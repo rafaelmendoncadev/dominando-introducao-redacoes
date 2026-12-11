@@ -1,0 +1,570 @@
+[
+  {
+    "id": "posicionamento-autor-01",
+    "topicId": "posicionamento-autor",
+    "difficulty": "facil",
+    "theme": "Desafios da saúde mental nas escolas",
+    "excerpt": "A escola brasileira prioriza historicamente o desempenho em provas e notas numéricas. Entretanto, o descaso com o acolhimento emocional dos estudantes agrava quadros de estresse e prejudica a própria aprendizagem.",
+    "prompt": "Qual palavra ou expressão evidencia mais claramente o posicionamento crítico do autor diante da realidade escolar?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A expressão 'escola brasileira' na frase inicial.",
+        "wrongExplanation": "'Escola brasileira' apenas situa a instituição e o país tratados, sem carregar avaliação crítica por si só."
+      },
+      {
+        "id": "b",
+        "text": "O termo 'provas e notas numéricas' como descrição de rotina.",
+        "wrongExplanation": "'Provas e notas numéricas' descreve instrumentos tradicionais de avaliação, enquanto a crítica se concentra no segundo período."
+      },
+      {
+        "id": "c",
+        "text": "O substantivo 'aprendizagem' isolado ao fim da frase.",
+        "wrongExplanation": "'Aprendizagem' nomeia um processo educacional neutro; o juízo negativo aparece nos termos que apontam falha e agravamento."
+      },
+      {
+        "id": "d",
+        "text": "O substantivo 'descaso' associado ao verbo 'agrava' e a 'prejudica'."
+      },
+      {
+        "id": "e",
+        "text": "O advérbio 'historicamente' utilizado no primeiro período.",
+        "wrongExplanation": "'Historicamente' situa temporalmente uma prática escolar, sem expressar sozinho a crítica central do autor."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "Termos avaliativos como 'descaso', 'agrava' e 'prejudica' revelam diretamente a postura crítica do autor contra a negligência ao bem-estar emocional dos alunos.",
+    "didacticTip": "Identifique o posicionamento do autor observando palavras avaliativas (modalizadores, adjetivos e verbos de impacto) presentes após a contextualização.",
+    "practicalExample": "A cobrança excessiva por notas eleva a ansiedade juvenil, expondo uma lacuna preocupante na atenção emocional das escolas brasileiras."
+  },
+  {
+    "id": "posicionamento-autor-02",
+    "topicId": "posicionamento-autor",
+    "difficulty": "facil",
+    "theme": "Combate ao capacitismo na sociedade brasileira",
+    "excerpt": "Embora a legislação brasileira proíba a discriminação contra pessoas com deficiência, atitudes capacitistas ainda naturalizam a exclusão desse grupo em espaços públicos e privados. Tal cenário evidencia um grave atraso social que precisa ser superado.",
+    "prompt": "Qual é o posicionamento assumido pelo autor nessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O autor defende que as leis atuais já eliminaram completamente a exclusão.",
+        "wrongExplanation": "O texto afirma exatamente o oposto: apesar das leis, atitudes capacitistas ainda naturalizam a exclusão."
+      },
+      {
+        "id": "b",
+        "text": "O autor condena o capacitismo como forma persistente de exclusão e atraso social."
+      },
+      {
+        "id": "c",
+        "text": "O autor mantém posição neutra, sem julgar se a exclusão é positiva ou negativa.",
+        "wrongExplanation": "Ao classificar o quadro como 'grave atraso social', o autor assume uma posição crítica nítida e nada neutra."
+      },
+      {
+        "id": "d",
+        "text": "O autor restringe a discussão exclusivamente à arquitetura de prédios particulares.",
+        "wrongExplanation": "O trecho menciona espaços públicos e privados de maneira ampla, criticando atitudes capacitistas em geral."
+      },
+      {
+        "id": "e",
+        "text": "O autor afirma que o preconceito ocorre apenas fora do território brasileiro.",
+        "wrongExplanation": "O parágrafo inicia situando explicitamente a legislação e a realidade brasileiras."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Ao apontar que o capacitismo 'naturaliza a exclusão' e configura um 'grave atraso social', o autor deixa explícita sua condenação crítica a essa prática discriminatória.",
+    "didacticTip": "Observe como verbos e adjetivos valorativos ('grave atraso', 'naturalizam a exclusão') revelam de que lado o autor se coloca no debate.",
+    "practicalExample": "Apesar dos avanços normativos, o capacitismo segue restringindo oportunidades de cidadania, o que revela a persistência de barreiras culturais excludentes."
+  },
+  {
+    "id": "posicionamento-autor-03",
+    "topicId": "posicionamento-autor",
+    "difficulty": "facil",
+    "theme": "Desafios da preservação da cultura indígena",
+    "excerpt": "Os povos indígenas contribuem há séculos para a formação cultural e ecológica do Brasil. No entanto, a invisibilização de seus saberes e a violação de seus direitos territoriais ainda marcam a realidade nacional.",
+    "prompt": "Qual conectivo marca a mudança do reconhecimento cultural para o posicionamento crítico do autor?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A expressão 'há séculos' no início do texto.",
+        "wrongExplanation": "'Há séculos' indica duração temporal dentro da frase inicial, sem realizar virada argumentativa."
+      },
+      {
+        "id": "b",
+        "text": "A preposição 'para' antes de 'a formação cultural'.",
+        "wrongExplanation": "'Para' apenas indica finalidade na primeira frase, sem contrapor ideias."
+      },
+      {
+        "id": "c",
+        "text": "A locução conjuntiva 'No entanto', que introduz a denúncia de invisibilização e violações."
+      },
+      {
+        "id": "d",
+        "text": "A conjunção aditiva 'e' entre os termos 'cultural' e 'ecológica'.",
+        "wrongExplanation": "A conjunção 'e' apenas soma duas contribuições positivas dos povos indígenas na frase de contexto."
+      },
+      {
+        "id": "e",
+        "text": "O advérbio 'ainda' isolado próximo ao final do parágrafo.",
+        "wrongExplanation": "'Ainda' reforça a persistência do problema, mas quem marca a virada lógica do contexto para a crítica é 'No entanto'."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "A locução adversativa 'No entanto' sinaliza a oposição entre o valor histórico dos povos indígenas e a injustiça atual denunciada pelo autor.",
+    "didacticTip": "Na leitura ou escrita de introduções, preste atenção aos conectivos adversativos ('no entanto', 'contudo', 'porém'), pois eles costumam abrir o posicionamento crítico.",
+    "practicalExample": "Ainda que a matriz indígena integre a identidade brasileira, a omissão estatal e os conflitos fundiários seguem ameaçando esses povos."
+  },
+  {
+    "id": "posicionamento-autor-04",
+    "topicId": "posicionamento-autor",
+    "difficulty": "facil",
+    "theme": "Impactos do excesso de trabalho na saúde do brasileiro",
+    "excerpt": "Muitos profissionais brasileiros cumprem jornadas prolongadas e permanecem conectados a mensagens corporativas mesmo fora do expediente. Em diversos setores, essa rotina tem sido adotada pelas empresas nos últimos anos.",
+    "prompt": "Por que NÃO é possível identificar claramente um posicionamento crítico do autor nesse trecho?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque o texto menciona mensagens corporativas em vez de citar cartas impressas.",
+        "wrongExplanation": "Mensagens corporativas são pertinentes ao contexto atual; a falha não é de atualização temática, mas de neutralidade."
+      },
+      {
+        "id": "b",
+        "text": "Porque o autor se limita a descrever uma prática recente sem avaliá-la criticamente."
+      },
+      {
+        "id": "c",
+        "text": "Porque o trecho faz muitas críticas agressivas às empresas brasileiras.",
+        "wrongExplanation": "O trecho não faz nenhuma crítica às empresas; ele apenas constata que essa rotina vem sendo adotada."
+      },
+      {
+        "id": "d",
+        "text": "Porque há excesso de palavras avaliativas como 'absurdo' e 'inaceitável'.",
+        "wrongExplanation": "Não há nenhuma palavra avaliativa como 'absurdo' ou 'inaceitável' no parágrafo apresentado."
+      },
+      {
+        "id": "e",
+        "text": "Porque o parágrafo contém três perguntas retóricas seguidas sem afirmação alguma.",
+        "wrongExplanation": "O trecho é formado por duas frases declarativas, sem nenhuma pergunta retórica."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "O parágrafo permanece puramente descritivo e expositivo: relata que há jornadas longas e conexão fora do expediente, mas não afirma se isso adoece, explora ou prejudica os trabalhadores.",
+    "didacticTip": "Não confunda descrever um problema com posicionar-se sobre ele; mostre explicitamente seus efeitos negativos ou suas causas críticas.",
+    "practicalExample": "A conexão constante fora do expediente banaliza a sobrecarga laboral no Brasil, comprometendo o descanso e a saúde mental dos trabalhadores."
+  },
+  {
+    "id": "posicionamento-autor-05",
+    "topicId": "posicionamento-autor",
+    "difficulty": "facil",
+    "theme": "Importância da vacinação contra doenças preveníveis",
+    "prompt": "Qual frase introdutória revela um posicionamento claro do autor em terceira pessoa, adequado ao gênero dissertativo-argumentativo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "As vacinas foram inventadas há bastante tempo e são aplicadas em postos de saúde.",
+        "wrongExplanation": "Trata-se apenas de uma informação histórica e descritiva neutra, sem posicionamento argumentativo."
+      },
+      {
+        "id": "b",
+        "text": "Eu fico muito preocupado quando vejo notícias sobre pessoas que não querem se vacinar.",
+        "wrongExplanation": "Embora expresse opinião, o uso da primeira pessoa e do sentimento pessoal foge ao padrão formal impessoal do gênero."
+      },
+      {
+        "id": "c",
+        "text": "Existem pessoas que defendem a vacinação e outras que preferem pensar diferente sobre o tema.",
+        "wrongExplanation": "Essa construção relativiza o assunto em cima do muro, sem assumir uma tese clara."
+      },
+      {
+        "id": "d",
+        "text": "Cada cidadão faz suas escolhas de saúde, e não cabe discutir isso em textos escolares.",
+        "wrongExplanation": "Essa frase recusa o próprio debate argumentativo sobre saúde coletiva."
+      },
+      {
+        "id": "e",
+        "text": "A queda da cobertura vacinal representa grave risco coletivo, alimentado pela desinformação digital."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "A frase mantém a impessoalidade da terceira pessoa e assume posição nítida ao qualificar a queda vacinal como 'grave risco coletivo' impulsionado pela desinformação.",
+    "didacticTip": "Você não precisa usar 'eu acho' para se posicionar; palavras precisas como 'risco coletivo', 'entrave' e 'negligência' já mostram sua postura.",
+    "practicalExample": "Embora a imunização seja conquista científica consolidada, o recuo nas taxas vacinais ameaça a saúde coletiva diante da circulação de boatos."
+  },
+  {
+    "id": "posicionamento-autor-06",
+    "topicId": "posicionamento-autor",
+    "difficulty": "intermediario",
+    "theme": "Desafios do acesso à justiça no Brasil",
+    "excerpt": "A igualdade perante a lei constitui princípio básico do Estado democrático. Contudo, para parcela expressiva da população brasileira de baixa renda, a lentidão processual e a falta de informação jurídica transformam esse direito em promessa distante, aprofundando desigualdades históricas.",
+    "prompt": "Qual é o posicionamento central defendido pelo autor ao contrastar o princípio legal e a realidade social?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A lei brasileira garante na prática acesso imediato e igualitário a todos os cidadãos.",
+        "wrongExplanation": "O texto contrapõe o princípio legal à realidade precária enfrentada pela população de baixa renda."
+      },
+      {
+        "id": "b",
+        "text": "O acesso à justiça no Brasil permanece desigual para os mais pobres devido a entraves burocráticos e informacionais."
+      },
+      {
+        "id": "c",
+        "text": "A igualdade jurídica não deveria existir como princípio de um Estado democrático.",
+        "wrongExplanation": "A primeira frase valoriza a igualdade perante a lei como princípio básico; a crítica recai sobre sua não efetivação."
+      },
+      {
+        "id": "d",
+        "text": "A população de baixa renda evita procurar a justiça apenas por desinteresse individual.",
+        "wrongExplanation": "O autor aponta causas estruturais ('lentidão processual' e 'falta de informação'), e não desinteresse individual."
+      },
+      {
+        "id": "e",
+        "text": "Os tribunais brasileiros funcionam sem qualquer lentidão desde a redemocratização.",
+        "wrongExplanation": "O parágrafo cita explicitamente a 'lentidão processual' como um dos entraves ao direito."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Ao chamar a igualdade jurídica de 'promessa distante' para a população pobre e citar lentidão e falta de informação, o autor posiciona-se criticamente contra a desigualdade no acesso à justiça.",
+    "didacticTip": "A metáfora precisa, como 'promessa distante', reforça o posicionamento crítico quando apoiada por causas reais concretas.",
+    "practicalExample": "Embora todos sejam iguais perante a lei, barreiras econômicas e insuficiência de defensorias públicas limitam o acesso efetivo à justiça no Brasil."
+  },
+  {
+    "id": "posicionamento-autor-07",
+    "topicId": "posicionamento-autor",
+    "difficulty": "intermediario",
+    "theme": "Efeitos da cultura do cancelamento nas redes sociais",
+    "excerpt": "As redes sociais ampliaram a possibilidade de denúncia contra discursos preconceituosos. Todavia, a chamada cultura do cancelamento frequentemente substitui o debate construtivo pelo linchamento virtual, o que banaliza punições desproporcionais e inibe o diálogo democrático.",
+    "prompt": "Como o autor equilibra seu posicionamento na passagem da primeira para a segunda frase?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Defende que toda denúncia nas redes sociais deve ser censurada para evitar conflitos.",
+        "wrongExplanation": "Na primeira frase, o autor reconhece positivamente a ampliação das denúncias contra preconceitos."
+      },
+      {
+        "id": "b",
+        "text": "Elogia o linchamento virtual como forma legítima de educar usuários na internet.",
+        "wrongExplanation": "O autor critica o linchamento virtual ao afirmar que ele banaliza punições e inibe o diálogo."
+      },
+      {
+        "id": "c",
+        "text": "Reconhece o potencial legítimo das denúncias digitais, mas critica os excessos punitivos que bloqueiam o diálogo."
+      },
+      {
+        "id": "d",
+        "text": "Ignora completamente os impactos sociais das redes e analisa apenas leis eleitorais.",
+        "wrongExplanation": "O texto não fala de leis eleitorais e foca diretamente as dinâmicas sociais das redes."
+      },
+      {
+        "id": "e",
+        "text": "Mostra indecisão, afirmando que o linchamento virtual pode ser bom ou ruim conforme o caso.",
+        "wrongExplanation": "O posicionamento contra o linchamento virtual é firme, qualificando-o como desproporcional e nocivo ao diálogo."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Esse equilíbrio argumentativo é marca de maturidade: o autor valida a importância de combater preconceitos, mas rejeita o linchamento virtual como método punitivo desproporcional.",
+    "didacticTip": "Reconhecer um aspecto legítimo antes de apresentar sua crítica evita discursos simplistas e torna seu posicionamento muito mais persuasivo.",
+    "practicalExample": "Ainda que a cobrança pública por responsabilidade tenha valor cívico, o linchamento virtual reduz questões complexas a ataques hostis e silencia o debate."
+  },
+  {
+    "id": "posicionamento-autor-08",
+    "topicId": "posicionamento-autor",
+    "difficulty": "intermediario",
+    "theme": "Desafios da preservação de bibliotecas e livrarias",
+    "excerpt": "Com o avanço dos conteúdos digitais, parte do público migrou para telas em busca de informação rápida. Ainda que os livros impressos e as livrarias físicas enfrentem dificuldades comerciais atualmente, muitas pessoas preferem ler textos curtos no celular em vez de comprar obras impressas.",
+    "prompt": "Qual defeito enfraquece o posicionamento do autor nesse parágrafo introdutório?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O uso da concessão 'Ainda que' na segunda frase sem construir uma tese crítica depois dela."
+      },
+      {
+        "id": "b",
+        "text": "A menção a conteúdos digitais como concorrentes dos livros impressos.",
+        "wrongExplanation": "Citar conteúdos digitais faz parte da contextualização pertinente do hábito contemporâneo de leitura."
+      },
+      {
+        "id": "c",
+        "text": "O emprego do verbo 'migrou' na terceira pessoa do singular.",
+        "wrongExplanation": "A concordância com 'parte do público' no singular está gramaticalmente correta e adequada ao registro formal."
+      },
+      {
+        "id": "d",
+        "text": "A ausência de menção ao número exato de páginas dos livros impressos.",
+        "wrongExplanation": "Número de páginas é detalhe irrelevante para o debate sobre hábitos de leitura e livrarias."
+      },
+      {
+        "id": "e",
+        "text": "O elogio exagerado às livrarias físicas como únicas fontes válidas de cultura.",
+        "wrongExplanation": "O texto não faz elogio exagerado às livrarias; ele apenas menciona suas dificuldades comerciais e descreve preferências de leitura."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "Depois de 'Ainda que as livrarias enfrentem dificuldades...', esperava-se uma contraposição valorizando seu papel cultural ou explicando causas estruturais da crise; em vez disso, o autor apenas constata uma preferência pelo celular.",
+    "didacticTip": "Ao usar estruturas concessivas ('embora', 'ainda que'), a oração principal seguinte precisa trazer o seu ponto de vista forte, não uma mera constatação óbvia.",
+    "practicalExample": "Ainda que a leitura digital ganhe espaço, o fechamento de livrarias e bibliotecas empobrece o acesso democrático ao livro devido ao alto custo editorial e à falta de fomento."
+  },
+  {
+    "id": "posicionamento-autor-09",
+    "topicId": "posicionamento-autor",
+    "difficulty": "intermediario",
+    "theme": "Desafios do combate à fome e insegurança nutricional",
+    "excerpt": "A persistência da fome em um país de ampla produção agropecuária expõe uma contradição social inaceitável. Esse quadro não resulta da falta de alimentos, mas da desigualdade na distribuição de renda e da fragilidade das redes de proteção social.",
+    "prompt": "Que recurso argumentativo evidencia o posicionamento firme do autor na segunda frase?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A recusa de uma explicação simplista ('não resulta da falta de alimentos') seguida pela causa estrutural defendida."
+      },
+      {
+        "id": "b",
+        "text": "A substituição da fome brasileira pela análise climática de desertos africanos.",
+        "wrongExplanation": "O parágrafo permanece integralmente focado na realidade brasileira, sem citar desertos africanos."
+      },
+      {
+        "id": "c",
+        "text": "A defesa de que a produção agropecuária nacional é insuficiente para alimentar a população.",
+        "wrongExplanation": "O autor afirma exatamente o contrário: há ampla produção agropecuária e o problema não é a falta de alimentos."
+      },
+      {
+        "id": "d",
+        "text": "O uso da palavra 'quadro' para evitar mencionar a desigualdade de renda no texto.",
+        "wrongExplanation": "A desigualdade na distribuição de renda é mencionada explicitamente logo na sequência."
+      },
+      {
+        "id": "e",
+        "text": "A abertura com uma pergunta sem resposta dirigida aos produtores rurais.",
+        "wrongExplanation": "Não existe pergunta alguma no trecho apresentado."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A estrutura 'não resulta de X, mas de Y' descarta um mito comum (escassez produtiva) e afirma categoricamente a posição crítica do autor sobre renda e proteção social.",
+    "didacticTip": "Contrapor uma explicação falsa ('não decorre apenas de...') à causa real que você defende dá grande força e precisão ao seu posicionamento.",
+    "practicalExample": "A insegurança alimentar no Brasil não advém de escassez produtiva, mas de desigualdades econômicas históricas e da fragilidade das políticas de distribuição."
+  },
+  {
+    "id": "posicionamento-autor-10",
+    "topicId": "posicionamento-autor",
+    "difficulty": "intermediario",
+    "theme": "Impactos da gentrificação nos grandes centros urbanos",
+    "excerpt": "Projetos de revitalização urbana costumam ser divulgados como melhorias inevitáveis para toda a cidade. Entretanto, quando acompanhados de valorização imobiliária acelerada sem proteção habitacional, tais processos promovem a expulsão silenciosa de moradores de baixa renda dos bairros centrais.",
+    "prompt": "Qual expressão sintetiza a avaliação crítica do autor sobre certos projetos de revitalização urbana?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A expressão 'melhorias inevitáveis', adotada pelo próprio autor como verdade absoluta.",
+        "wrongExplanation": "O autor atribui 'melhorias inevitáveis' ao discurso comum ('costumam ser divulgados como') justamente para criticá-lo em seguida."
+      },
+      {
+        "id": "b",
+        "text": "A palavra 'projetos' no início da frase, por indicar caráter técnico.",
+        "wrongExplanation": "'Projetos' apenas nomeia o objeto analisado, sem indicar por si só a crítica do autor."
+      },
+      {
+        "id": "c",
+        "text": "A expressão 'expulsão silenciosa de moradores de baixa renda', que denuncia o efeito excludente."
+      },
+      {
+        "id": "d",
+        "text": "O termo 'bairros centrais', que substitui a discussão sobre habitação.",
+        "wrongExplanation": "'Bairros centrais' apenas localiza o espaço afetado; a crítica está na expulsão dos moradores vulneráveis."
+      },
+      {
+        "id": "e",
+        "text": "A locução 'para toda a cidade', usada para comprovar consenso social absoluto.",
+        "wrongExplanation": "Essa locução compõe o discurso divulgado que o autor questiona logo depois com 'Entretanto'."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Ao descrever o fenômeno como 'expulsão silenciosa', o autor adota postura crítica explícita contra a remoção indireta de populações pobres gerada pela especulação sem garantia de moradia.",
+    "didacticTip": "Distancie-se criticamente de discursos oficiais usando expressões como 'costumam ser divulgados como' antes de revelar o impacto social negativo.",
+    "practicalExample": "Embora apresentadas como modernização urbana, reformas sem política habitacional agravam a segregação socioespacial ao encarecer o custo de vida nos centros."
+  },
+  {
+    "id": "posicionamento-autor-11",
+    "topicId": "posicionamento-autor",
+    "difficulty": "intermediario",
+    "theme": "Desafios do combate à automedicação no Brasil",
+    "excerpt": "A facilidade na compra de fármacos sem orientação profissional transformou a automedicação em hábito corriqueiro nos lares brasileiros. Essa prática imprudente mascara sintomas de doenças graves e sobrecarrega o sistema público de saúde, estimulada pela propaganda farmacêutica e pela dificuldade de acesso rápido a consultas.",
+    "prompt": "Em que termos se manifesta o posicionamento do autor diante da automedicação?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Como aprovação cautelosa, já que alivia filas nos hospitais públicos.",
+        "wrongExplanation": "O autor afirma exatamente o contrário: que a automedicação sobrecarrega o sistema público de saúde."
+      },
+      {
+        "id": "b",
+        "text": "Como crítica explícita à prática, caracterizada como 'imprudente' e prejudicial à saúde coletiva."
+      },
+      {
+        "id": "c",
+        "text": "Como relato indiferente sobre um costume cultural antigo sem consequências médicas.",
+        "wrongExplanation": "O texto aponta consequências médicas severas ao citar o mascaramento de sintomas de doenças graves."
+      },
+      {
+        "id": "d",
+        "text": "Como ataque exclusivo aos profissionais da medicina sem mencionar publicidade.",
+        "wrongExplanation": "O parágrafo critica a propaganda farmacêutica e a dificuldade de acesso a consultas, não os médicos."
+      },
+      {
+        "id": "e",
+        "text": "Como defesa da venda livre irrestrita de antibióticos em farmácias populares.",
+        "wrongExplanation": "Não há defesa da venda livre irrestrita; critica-se a facilidade de aquisição sem orientação profissional."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Classificar a automedicação como 'prática imprudente', associar a ela danos clínicos e responsabilizar propaganda e barreiras no atendimento evidencia posicionamento crítico nítido.",
+    "didacticTip": "Associe sempre a qualificação crítica ('imprudente', 'nociva') aos efeitos concretos do problema para que sua opinião tenha base lógica.",
+    "practicalExample": "A banalização do uso de medicamentos sem prescrição compromete diagnósticos precoces e reflete falhas tanto na regulação publicitária quanto na atenção primária."
+  },
+  {
+    "id": "posicionamento-autor-12",
+    "topicId": "posicionamento-autor",
+    "difficulty": "dificil",
+    "theme": "Impactos da mercantilização dos dados biométricos",
+    "excerpt": "Reconhecimento facial e biometria prometem agilizar acessos em bancos, aeroportos e escolas. Por um lado, defensores destacam maior praticidade cotidiana; por outro, críticos apontam riscos de vazamento permanente. Assim, percebe-se que a tecnologia apresenta aspectos positivos e negativos na sociedade atual.",
+    "prompt": "Qual diagnóstico explica com maior rigor por que esse parágrafo falha em termos de posicionamento argumentativo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O parágrafo cita escolas e bancos, setores que nunca empregam controle biométrico.",
+        "wrongExplanation": "Bancos, aeroportos e até escolas utilizam ou debatem biometria; o problema não é factual, mas argumentativo."
+      },
+      {
+        "id": "b",
+        "text": "O uso da expressão 'por outro' constitui erro gramatical grave na norma culta.",
+        "wrongExplanation": "A correlação 'por um lado... por outro' é gramaticalmente correta; o defeito está na falta de definição de tese."
+      },
+      {
+        "id": "c",
+        "text": "O autor adota postura indecisa ('aspectos positivos e negativos') sem assumir uma tese crítica sobre os riscos."
+      },
+      {
+        "id": "d",
+        "text": "A referência ao vazamento permanente impede o leitor de entender qualquer benefício da biometria.",
+        "wrongExplanation": "O benefício da praticidade é mencionado; o erro é terminar sem decidir qual argumento será defendido."
+      },
+      {
+        "id": "e",
+        "text": "O texto mistura posicionamento emocional em primeira pessoa com linguagem jurídica excessiva.",
+        "wrongExplanation": "Não há primeira pessoa nem linguagem jurídica excessiva; trata-se de neutralidade indecisa."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Listar 'aspectos positivos e negativos' e concluir que ambos existem deixa o autor sem tese definida; na dissertação argumentativa, reconhecer vantagens não dispensa firmar posição crítica sobre limites, riscos ou regulações.",
+    "didacticTip": "Evite fechar sua introdução dizendo que 'tudo tem lados bons e ruins'; assuma qual risco ou exigência ética precisa prevalecer no debate.",
+    "practicalExample": "Embora a biometria ofereça conveniência operacional, sua expansão irrestrita ameaça direitos individuais quando não há transparência nem salvaguardas contra vazamentos."
+  },
+  {
+    "id": "posicionamento-autor-13",
+    "topicId": "posicionamento-autor",
+    "difficulty": "dificil",
+    "theme": "Desafios da valorização da ciência no Brasil",
+    "excerpt": "O investimento contínuo em pesquisa científica sustenta a soberania e o desenvolvimento de qualquer país. No Brasil, contudo, cortes orçamentários recorrentes e o avanço de discursos negacionistas comprometem a produção de conhecimento, tornando urgente recuperar o prestígio social das instituições de pesquisa.",
+    "prompt": "Identifique o trecho em que o modalizador argumentativo reforça de forma explícita a tomada de posição do autor.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Na expressão 'tornando urgente recuperar o prestígio social', associada às causas apontadas."
+      },
+      {
+        "id": "b",
+        "text": "Apenas na preposição 'em' antes de 'pesquisa científica'.",
+        "wrongExplanation": "A preposição 'em' tem valor puramente relacional e não expressa julgamento ou posição do autor."
+      },
+      {
+        "id": "c",
+        "text": "No substantivo 'país', que substitui a necessidade de mencionar o Brasil.",
+        "wrongExplanation": "O Brasil é mencionado logo na abertura da segunda frase; 'país' na primeira funciona de modo geral."
+      },
+      {
+        "id": "d",
+        "text": "Na expressão 'pesquisa científica', por ser um termo neutro do vocabulário acadêmico.",
+        "wrongExplanation": "Termos técnicos neutros não funcionam como modalizadores avaliativos por si mesmos."
+      },
+      {
+        "id": "e",
+        "text": "Na conjunção aditiva 'e' que une 'cortes orçamentários' e 'discursos negacionistas'.",
+        "wrongExplanation": "A conjunção 'e' soma dois fatores negativos, mas o modalizador avaliativo de postura está em 'tornando urgente'."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "O adjetivo modalizador 'urgente', articulado à crítica aos cortes orçamentários e ao negacionismo, deixa inequívoco o engajamento argumentativo do autor em defesa da ciência.",
+    "didacticTip": "Modalizadores precisos (como 'urgente', 'insuficiente', 'preocupante') comunicam posicionamento forte sem exigir apelos sentimentais.",
+    "practicalExample": "Ainda que a ciência impulsione soluções nacionais, a instabilidade de financiamento e o negacionismo enfraquecem universidades e centros de pesquisa brasileiros."
+  },
+  {
+    "id": "posicionamento-autor-14",
+    "topicId": "posicionamento-autor",
+    "difficulty": "dificil",
+    "theme": "Precarização das periferias e acesso ao lazer",
+    "excerpt": "Enquanto regiões centrais concentram parques arborizados, teatros e ciclovias conservadas, bairros periféricos convivem frequentemente com a ausência de áreas públicas de convivência. Essa assimetria urbana naturaliza a exclusão do lazer como privilégio de classe, contrariando o direito constitucional à cidade.",
+    "prompt": "Por que a escolha da expressão 'privilégio de classe' em oposição a 'direito constitucional' demonstra domínio avançado de posicionamento autoral?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque substitui o tema do lazer por uma disputa partidária sem relação com cidades.",
+        "wrongExplanation": "O trecho permanece totalmente ligado ao espaço urbano e ao acesso desigual ao lazer."
+      },
+      {
+        "id": "b",
+        "text": "Porque condensa criticamente a desigualdade socioespacial, confrontando a realidade excludente com a garantia legal."
+      },
+      {
+        "id": "c",
+        "text": "Porque defende que o lazer deve permanecer restrito apenas às regiões centrais arborizadas.",
+        "wrongExplanation": "O autor critica exatamente essa restrição ao denunciar a contradição com o direito constitucional."
+      },
+      {
+        "id": "d",
+        "text": "Porque emprega vocabulário informal típico de conversas cotidianas entre vizinhos.",
+        "wrongExplanation": "'Assimetria urbana', 'privilégio de classe' e 'direito constitucional' pertencem ao registro formal culto."
+      },
+      {
+        "id": "e",
+        "text": "Porque evita atribuir qualquer sentido político ou social à distribuição de parques.",
+        "wrongExplanation": "Ao contrário, o autor evidencia diretamente o sentido social e de direito urbano na distribuição desigual de áreas de lazer."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Contrastar 'privilégio de classe' com 'direito constitucional' confere precisão conceitual à crítica do autor, deixando claro que a ausência de lazer periférico é uma injustiça social, não mero acaso.",
+    "didacticTip": "Contrastar termos opostos, como 'direito' versus 'privilégio', sintetiza com elegância e rigor o seu posicionamento crítico na introdução.",
+    "practicalExample": "A concentração de equipamentos culturais em áreas nobres converte o lazer em privilégio econômico, negando cidadania plena às periferias urbanas."
+  },
+  {
+    "id": "posicionamento-autor-15",
+    "topicId": "posicionamento-autor",
+    "difficulty": "dificil",
+    "theme": "Desafios da preservação da privacidade juvenil na internet",
+    "prompt": "Sobre a expressão do posicionamento do autor na introdução dissertativo-argumentativa, qual orientação está inteiramente correta?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deve manifestar-se em tom coloquial e emotivo, usando interjeições para convencer pela compaixão.",
+        "wrongExplanation": "Tom coloquial e interjeições rompem com a impessoalidade e a formalidade exigidas pela norma padrão dissertativa."
+      },
+      {
+        "id": "b",
+        "text": "Deve manter impessoalidade em terceira pessoa e expressar juízo crítico mediante modalizadores e relações causais."
+      },
+      {
+        "id": "c",
+        "text": "Deve ser ocultado até o final da redação para manter suspense e surpreender o leitor.",
+        "wrongExplanation": "Ocultar o posicionamento na introdução compromete o projeto de texto e impede o leitor de saber qual tese está sendo defendida."
+      },
+      {
+        "id": "d",
+        "text": "Deve apoiar-se na repetição insistente de 'eu concordo' ou 'eu discordo' em cada período.",
+        "wrongExplanation": "Marcas explícitas de primeira pessoa do singular devem ser evitadas na dissertação formal."
+      },
+      {
+        "id": "e",
+        "text": "Deve limitar-se a afirmar que há opiniões contrárias igualmente válidas sem optar por nenhuma.",
+        "wrongExplanation": "Permanecer neutro entre opiniões contrárias elimina a tese e enfraquece o caráter argumentativo do texto."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Na dissertação argumentativa, o posicionamento autoral combina impessoalidade formal (terceira pessoa) com escolhas lexicais avaliativas e conexões causais claras que firmam a tese.",
+    "didacticTip": "Lembre-se: impessoalidade não significa neutralidade; você deve defender um ponto de vista firme sem recorrer à primeira pessoa.",
+    "practicalExample": "A exposição constante de rotinas infantis por familiares nas redes sociais compromete a privacidade futura dos menores, exigindo maior responsabilidade ética digital."
+  }
+]

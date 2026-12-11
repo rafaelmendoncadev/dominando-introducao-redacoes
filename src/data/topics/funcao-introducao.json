@@ -1,0 +1,569 @@
+[
+  {
+    "id": "funcao-introducao-01",
+    "topicId": "funcao-introducao",
+    "difficulty": "facil",
+    "theme": "Desafios da saúde mental entre jovens no Brasil",
+    "excerpt": "Na contemporaneidade, o aumento dos transtornos de ansiedade entre adolescentes brasileiros tornou-se um problema de saúde pública. Nesse cenário, a cobrança acadêmica excessiva e a exposição constante às redes sociais consolidam-se como fatores centrais para o agravamento desse quadro.",
+    "prompt": "Considerando o gênero dissertativo-argumentativo, qual é a principal função desse parágrafo no texto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Apresentar o tema ao leitor e estabelecer o ponto de vista que norteará a argumentação."
+      },
+      {
+        "id": "b",
+        "text": "Comprovar, com dados estatísticos extensos, todas as causas da ansiedade juvenil.",
+        "wrongExplanation": "A comprovação aprofundada das causas com análise detalhada pertence aos parágrafos argumentativos seguintes, não à abertura do texto."
+      },
+      {
+        "id": "c",
+        "text": "Detalhar medidas práticas de atendimento psicológico nas escolas públicas do país.",
+        "wrongExplanation": "O detalhamento de soluções práticas para enfrentar o problema deve ocorrer ao final da redação, e não no parágrafo inicial."
+      },
+      {
+        "id": "d",
+        "text": "Narrar uma experiência pessoal do autor para gerar empatia imediata no leitor.",
+        "wrongExplanation": "A redação dissertativo-argumentativa exige impessoalidade e análise crítica do tema, evitando relatos pessoais de caráter narrativo."
+      },
+      {
+        "id": "e",
+        "text": "Resumir todos os argumentos e encerrar a reflexão sobre o bem-estar adolescente.",
+        "wrongExplanation": "O resumo final e o fechamento da discussão são papéis do último parágrafo da redação, enquanto a introdução abre o debate."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A introdução tem como papel central situar o leitor sobre o assunto abordado e explicitar a tese, isto é, o posicionamento que será defendido ao longo da redação.",
+    "didacticTip": "Ao revisar seu parágrafo inicial, confirme se ele responde a duas perguntas básicas: qual é o tema tratado e qual é a sua posição crítica diante dele.",
+    "practicalExample": "Embora a tecnologia facilite o cotidiano escolar, o uso desregulado das telas compromete o sono e a saúde emocional dos estudantes brasileiros."
+  },
+  {
+    "id": "funcao-introducao-02",
+    "topicId": "funcao-introducao",
+    "difficulty": "facil",
+    "theme": "Combate à desinformação nas mídias digitais",
+    "prompt": "Em uma redação dissertativo-argumentativa, por que a introdução é considerada um guia de leitura para quem avalia o texto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque lista todas as referências bibliográficas que serão consultadas durante a escrita.",
+        "wrongExplanation": "Uma redação escolar ou de vestibular não traz lista de referências bibliográficas; ela articula ideias e repertórios ao argumento."
+      },
+      {
+        "id": "b",
+        "text": "Porque anuncia o recorte temático e antecipa a tese que será sustentada na sequência."
+      },
+      {
+        "id": "c",
+        "text": "Porque substitui os demais parágrafos ao resolver o problema logo nas primeiras linhas.",
+        "wrongExplanation": "A introdução não resolve o problema nem esgota a discussão; ela apenas apresenta o recorte e o posicionamento inicial do autor."
+      },
+      {
+        "id": "d",
+        "text": "Porque descreve minuciosamente o funcionamento técnico dos algoritmos das plataformas.",
+        "wrongExplanation": "Descrições técnicas minuciosas não definem a função da introdução, pois desviam o foco do posicionamento argumentativo central."
+      },
+      {
+        "id": "e",
+        "text": "Porque tem a obrigação de empregar linguagem poética para entreter o leitor.",
+        "wrongExplanation": "A redação dissertativo-argumentativa prioriza clareza, objetividade e norma padrão, não o entretenimento por linguagem poética."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A introdução funciona como um mapa inicial: delimita o assunto e explicita a tese, permitindo que o leitor compreenda previamente qual caminho argumentativo o texto seguirá.",
+    "didacticTip": "Evite começar a defender detalhadamente seus exemplos na introdução; concentre-se em apresentar o assunto e firmar sua tese com clareza.",
+    "practicalExample": "A circulação de notícias falsas ameaça a democracia no Brasil, quadro impulsionado pela baixa educação midiática e pela busca por engajamento fácil."
+  },
+  {
+    "id": "funcao-introducao-03",
+    "topicId": "funcao-introducao",
+    "difficulty": "facil",
+    "theme": "Desafios da mobilidade urbana no Brasil",
+    "excerpt": "Nas grandes metrópoles brasileiras, o transporte coletivo precário e o excesso de veículos individuais dificultam o deslocamento diário da população. Diante disso, percebe-se que a crise da mobilidade urbana aprofunda desigualdades socioespaciais e reduz a qualidade de vida dos trabalhadores.",
+    "prompt": "No trecho lido, de que modo a introdução cumpre adequadamente o seu papel dissertativo-argumentativo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ao apresentar um relato fictício sobre um trabalhador preso no trânsito.",
+        "wrongExplanation": "O parágrafo não conta uma história fictícia nem apresenta personagens; ele analisa uma realidade coletiva de forma impessoal."
+      },
+      {
+        "id": "b",
+        "text": "Ao oferecer apenas definições de dicionário sobre o significado de transporte.",
+        "wrongExplanation": "Não há definição lexical isolada no trecho; o autor contextualiza um problema urbano e assume uma postura crítica diante dele."
+      },
+      {
+        "id": "c",
+        "text": "Ao situar o problema nas metrópoles brasileiras e afirmar que ele amplia desigualdades."
+      },
+      {
+        "id": "d",
+        "text": "Ao listar o orçamento detalhado necessário para construir novas linhas de metrô.",
+        "wrongExplanation": "Cálculos orçamentários e projetos técnicos detalhados não aparecem no trecho nem compõem a função típica da introdução."
+      },
+      {
+        "id": "e",
+        "text": "Ao convocar diretamente os leitores a abandonarem o uso de automóveis amanhã.",
+        "wrongExplanation": "O parágrafo não faz um apelo direto em tom de campanha ou ordem ao leitor, mantendo o registro dissertativo formal."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "A introdução cumpre sua função ao contextualizar a realidade urbana brasileira e formular uma tese clara, associando a precariedade do transporte às desigualdades socioespaciais.",
+    "didacticTip": "Para construir uma introdução funcional, garanta que o leitor entenda o cenário do problema e a relação crítica que você estabelece sobre ele.",
+    "practicalExample": "Embora a Constituição assegure o direito ao transporte, a priorização histórica das rodovias perpetua congestionamentos e marginaliza áreas periféricas."
+  },
+  {
+    "id": "funcao-introducao-04",
+    "topicId": "funcao-introducao",
+    "difficulty": "facil",
+    "theme": "Importância do saneamento básico para a cidadania",
+    "excerpt": "O acesso à água tratada e à coleta de esgoto é condição básica para a saúde humana. No entanto, milhões de brasileiros ainda vivem sem esses serviços essenciais. Essa realidade decorre tanto da negligência histórica do poder público quanto da desigualdade regional no país.",
+    "prompt": "Qual elemento demonstra que o parágrafo cumpre a função de iniciar uma dissertação argumentativa, e não apenas um texto informativo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A menção à água tratada e à coleta de esgoto na primeira frase.",
+        "wrongExplanation": "Citar água tratada e coleta de esgoto apenas apresenta o assunto, algo comum também a textos puramente expositivos ou jornalísticos."
+      },
+      {
+        "id": "b",
+        "text": "O uso de frases curtas organizadas em apenas três períodos.",
+        "wrongExplanation": "A quantidade de períodos por si só não define o caráter argumentativo; textos expositivos e narrativos também podem ter três períodos."
+      },
+      {
+        "id": "c",
+        "text": "A referência ao território brasileiro sem citar datas específicas.",
+        "wrongExplanation": "Localizar o tema no Brasil delimita o espaço da discussão, mas não configura sozinho um posicionamento argumentativo."
+      },
+      {
+        "id": "d",
+        "text": "A atribuição de causas ao problema, indicando negligência pública e desigualdade regional."
+      },
+      {
+        "id": "e",
+        "text": "A ausência de adjetivos avaliativos em todo o decorrer do parágrafo.",
+        "wrongExplanation": "O parágrafo utiliza termos avaliativos claros, como 'essenciais' e 'negligência', que reforçam a postura crítica do autor."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "Diferentemente de um texto meramente informativo, a introdução dissertativo-argumentativa interpreta o problema ao apontar causas defensáveis, como a negligência pública e a desigualdade regional.",
+    "didacticTip": "Não basta dizer que um problema existe; na introdução, indique por que ele ocorre ou quais consequências graves ele gera.",
+    "practicalExample": "Apesar dos avanços médicos contemporâneos, a falta de saneamento ainda expõe populações vulneráveis a doenças evitáveis devido à omissão estatal."
+  },
+  {
+    "id": "funcao-introducao-05",
+    "topicId": "funcao-introducao",
+    "difficulty": "facil",
+    "theme": "Valorização da leitura na formação estudantil",
+    "excerpt": "A leitura amplia o vocabulário e fortalece o senso crítico dos cidadãos. Por isso, escolas devem investir em bibliotecas bem equipadas. Além disso, em primeiro lugar, vale analisar como os projetos literários despertam o interesse dos alunos ao longo de quatro aulas semanais com debates detalhados sobre romances clássicos.",
+    "prompt": "Por que a segunda metade desse parágrafo compromete a função adequada da introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque menciona a escola e os alunos, elementos fora do universo escolar.",
+        "wrongExplanation": "Escola e alunos pertencem diretamente ao recorte temático sobre formação estudantil e são pertinentes ao assunto."
+      },
+      {
+        "id": "b",
+        "text": "Porque elogia os benefícios da leitura na frase inicial do parágrafo.",
+        "wrongExplanation": "Iniciar contextualizando os benefícios da leitura é uma estratégia válida para criar contraste ou base antes de delimitar a tese."
+      },
+      {
+        "id": "c",
+        "text": "Porque emprega linguagem formal compatível com a norma culta da língua.",
+        "wrongExplanation": "A linguagem formal é exigida no gênero dissertativo-argumentativo e não representa nenhum defeito na construção do texto."
+      },
+      {
+        "id": "d",
+        "text": "Porque inicia a redação sem apresentar nenhuma citação de filósofo.",
+        "wrongExplanation": "Citações filosóficas são apenas uma entre várias estratégias possíveis; sua ausência não torna uma introdução incorreta."
+      },
+      {
+        "id": "e",
+        "text": "Porque antecipa procedimentos operacionais e detalhamento típico de etapas posteriores."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "A introdução deve apresentar o tema e a tese de modo sintético, sem já iniciar a explicação operacional minuciosa ou o desenvolvimento detalhado da proposta.",
+    "didacticTip": "Mantenha na introdução uma visão panorâmica do tema e da tese, reservando os desdobramentos detalhados para os parágrafos seguintes.",
+    "practicalExample": "Embora a leitura seja essencial à formação cidadã, sua prática enfrenta obstáculos no Brasil em razão da precariedade de acervos e da baixa mediação escolar."
+  },
+  {
+    "id": "funcao-introducao-06",
+    "topicId": "funcao-introducao",
+    "difficulty": "intermediario",
+    "theme": "Invisibilidade do trabalho de cuidado no Brasil",
+    "excerpt": "Historicamente, as tarefas domésticas e o cuidado com crianças e idosos recaíram majoritariamente sobre as mulheres. Contudo, mesmo sendo indispensável para a economia, esse trabalho permanece invisibilizado no Brasil, cenário alimentado por padrões culturais machistas e pela ausência de políticas de apoio.",
+    "prompt": "De que maneira esse parágrafo articula as funções essenciais de uma introdução dissertativo-argumentativa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Parte de uma contextualização histórica, delimita a questão no Brasil e formula uma tese causal."
+      },
+      {
+        "id": "b",
+        "text": "Limita-se a descrever o cotidiano familiar sem estabelecer relação com o debate público.",
+        "wrongExplanation": "O texto relaciona o cuidado à economia e às políticas de apoio, inserindo o assunto no debate público e social."
+      },
+      {
+        "id": "c",
+        "text": "Apresenta uma tese neutra que evita atribuir responsabilidades culturais ou institucionais.",
+        "wrongExplanation": "O posicionamento é explícito e crítico ao mencionar padrões culturais machistas e ausência de políticas de apoio."
+      },
+      {
+        "id": "d",
+        "text": "Substitui a apresentação do tema por uma enumeração de leis trabalhistas vigentes.",
+        "wrongExplanation": "Nenhuma lei específica é enumerada no trecho; o autor contextualiza historicamente o papel atribuído às mulheres."
+      },
+      {
+        "id": "e",
+        "text": "Desenvolve exaustivamente cada causa antes mesmo de anunciar o problema central.",
+        "wrongExplanation": "As causas são apenas apontadas na tese de forma sintética, preparando o caminho sem esgotar a argumentação."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "O parágrafo cumpre integralmente as funções introdutórias: contextualiza historicamente o trabalho de cuidado, delimita sua invisibilidade no Brasil e apresenta duas causas que sustentam a tese.",
+    "didacticTip": "Equilibre sua introdução unindo contexto, tema delimitado e tese com causas claras, criando uma base sólida para o restante da redação.",
+    "practicalExample": "Ainda que o trabalho de cuidado sustente a rotina produtiva do país, sua desvalorização persiste diante da desigualdade de gênero e da omissão estatal."
+  },
+  {
+    "id": "funcao-introducao-07",
+    "topicId": "funcao-introducao",
+    "difficulty": "intermediario",
+    "theme": "Democratização do acesso à cultura e ao cinema",
+    "excerpt": "O cinema desempenha papel relevante na ampliação do repertório cultural da sociedade. No Brasil, porém, o alto custo dos ingressos e a concentração das salas em áreas nobres restringem esse direito a uma parcela reduzida da população.",
+    "prompt": "Considerando a função do parágrafo introdutório, qual expectativa legítima esse texto cria no leitor para a continuação da redação?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A análise de biografias de diretores estrangeiros premiados no século XX.",
+        "wrongExplanation": "A introdução trata da restrição do acesso ao cinema no Brasil, não da história artística de diretores estrangeiros."
+      },
+      {
+        "id": "b",
+        "text": "O aprofundamento dos fatores econômicos e geográficos que limitam o acesso ao cinema."
+      },
+      {
+        "id": "c",
+        "text": "A comparação entre o valor dos ingressos de teatro e de parques de diversão.",
+        "wrongExplanation": "Teatro e parques de diversão não são mencionados no recorte apresentado, que foca especificamente as salas de cinema."
+      },
+      {
+        "id": "d",
+        "text": "A narração da história da invenção dos projetores cinematográficos na França.",
+        "wrongExplanation": "A origem técnica do cinema não corresponde à tese apresentada sobre desigualdade de acesso cultural no Brasil."
+      },
+      {
+        "id": "e",
+        "text": "A defesa de que o consumo cultural deve ser responsabilidade exclusiva das famílias.",
+        "wrongExplanation": "O parágrafo problematiza barreiras econômicas e urbanas de acesso, não atribuindo a questão exclusivamente às famílias."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Como a introdução funciona como contrato de leitura, ao apontar o alto custo dos ingressos e a concentração espacial das salas, ela compromete o texto com a análise desses dois fatores.",
+    "didacticTip": "Tudo o que você anuncia como eixo da tese na introdução cria um compromisso de leitura; escolha apenas pontos que você saberá sustentar.",
+    "practicalExample": "Embora a arte seja garantida constitucionalmente como direito social, a elitização dos espaços culturais impede a democratização do cinema nas periferias."
+  },
+  {
+    "id": "funcao-introducao-08",
+    "topicId": "funcao-introducao",
+    "difficulty": "intermediario",
+    "theme": "Etarismo no mercado de trabalho brasileiro",
+    "excerpt": "O envelhecimento populacional brasileiro é um fenômeno demográfico consolidado nas últimas décadas. Apesar disso, muitos profissionais com mais de cinquenta anos enfrentam barreiras para permanecer ou retornar ao mercado de trabalho. Esse cenário evidencia o avanço do etarismo, impulsionado por preconceitos corporativos e pela falta de requalificação profissional.",
+    "prompt": "Qual frase do parágrafo realiza a transição da apresentação geral do assunto para o compromisso argumentativo da redação?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A primeira frase, porque apresenta um dado demográfico sobre o envelhecimento.",
+        "wrongExplanation": "A primeira frase contextualiza a mudança demográfica, mas ainda não formula o conflito nem a tese do autor."
+      },
+      {
+        "id": "b",
+        "text": "A segunda frase, apenas por mencionar a idade de cinquenta anos no contexto laboral.",
+        "wrongExplanation": "A segunda frase introduz o problema vivido pelos trabalhadores mais velhos, preparando o terreno para a tese explícita na frase final."
+      },
+      {
+        "id": "c",
+        "text": "A terceira frase, pois nomeia o etarismo e estabelece as causas que explicam sua persistência."
+      },
+      {
+        "id": "d",
+        "text": "A primeira frase, pois já critica diretamente as empresas pelo desemprego juvenil.",
+        "wrongExplanation": "A primeira frase não critica empresas nem menciona desemprego juvenil; ela trata do envelhecimento demográfico."
+      },
+      {
+        "id": "e",
+        "text": "Nenhuma das frases, já que o parágrafo apenas resume informações estatísticas.",
+        "wrongExplanation": "O parágrafo não é meramente estatístico; ele problematiza a exclusão laboral e assume uma tese causal clara."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "A terceira frase sintetiza o conceito central do problema (etarismo) e aponta seus fatores determinantes, firmando o compromisso argumentativo característico da introdução.",
+    "didacticTip": "Observe como o último período da introdução costuma consolidar a tese; use-o para deixar nítido o seu ponto de vista.",
+    "practicalExample": "O preconceito etário nas contratações contradiz o aumento da expectativa de vida no Brasil, reflexo de estereótipos sobre produtividade e baixa atualização trabalhista."
+  },
+  {
+    "id": "funcao-introducao-09",
+    "topicId": "funcao-introducao",
+    "difficulty": "intermediario",
+    "theme": "Desafios da segurança alimentar no Brasil",
+    "excerpt": "O Brasil figura entre os maiores produtores de alimentos do mundo. Por outro lado, milhões de famílias ainda convivem com a insegurança alimentar em diferentes regiões do país. Trata-se de uma contradição social grave que precisa ser analisada com atenção pela sociedade contemporânea.",
+    "prompt": "Do ponto de vista da função da introdução, qual limitação pode ser identificada no encerramento desse parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A primeira frase apresenta um contraste inválido com a realidade brasileira.",
+        "wrongExplanation": "O contraste entre grande produção agrícola e fome é pertinente e funciona bem como recurso de contextualização."
+      },
+      {
+        "id": "b",
+        "text": "O fechamento constata que o problema é grave, mas evita indicar um eixo argumentativo específico."
+      },
+      {
+        "id": "c",
+        "text": "O texto faz uso inadequado da primeira pessoa do singular ao opinar sobre a fome.",
+        "wrongExplanation": "O parágrafo mantém impessoalidade em terceira pessoa e não utiliza pronomes ou verbos na primeira pessoa do singular."
+      },
+      {
+        "id": "d",
+        "text": "A menção à sociedade contemporânea provoca fuga total do tema proposto.",
+        "wrongExplanation": "Referir-se à sociedade contemporânea é apenas genérico, mas não configura fuga do tema sobre segurança alimentar."
+      },
+      {
+        "id": "e",
+        "text": "O parágrafo apresenta excesso de termos jurídicos que impedem a leitura fluida.",
+        "wrongExplanation": "O vocabulário utilizado é simples, acessível e direto, sem excesso de jargões jurídicos."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Dizer apenas que a contradição é grave e 'precisa ser analisada' deixa a introdução genérica; falta explicitar quais causas ou implicações orientarão o texto.",
+    "didacticTip": "Substitua encerramentos vagos como 'precisa ser analisado' por causas ou consequências concretas do problema na sua tese.",
+    "practicalExample": "Embora o Brasil seja potência agrícola, a insegurança alimentar persiste em razão da desigualdade de renda e do desperdício na cadeia distributiva."
+  },
+  {
+    "id": "funcao-introducao-10",
+    "topicId": "funcao-introducao",
+    "difficulty": "intermediario",
+    "theme": "Impactos da inteligência artificial no ambiente escolar",
+    "prompt": "Ao iniciar uma redação sobre o uso da inteligência artificial nas escolas, qual postura melhor corresponde à função estratégica da introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Definir apenas o ano de criação do primeiro computador e encerrar o parágrafo sem tese.",
+        "wrongExplanation": "Restringir-se a um marco histórico sem relacioná-lo ao debate escolar deixa o texto meramente expositivo e sem direcionamento."
+      },
+      {
+        "id": "b",
+        "text": "Reconhecer os avanços da ferramenta e posicionar-se criticamente sobre seus desafios pedagógicos."
+      },
+      {
+        "id": "c",
+        "text": "Redigir uma lista numerada com dez aplicativos usados pelos estudantes atualmente.",
+        "wrongExplanation": "Listas enumerativas de aplicativos descaracterizam o parágrafo dissertativo-argumentativo contínuo e não constroem tese."
+      },
+      {
+        "id": "d",
+        "text": "Declarar apoio ou rejeição absoluta à tecnologia usando adjetivos emocionais e exclamações.",
+        "wrongExplanation": "Exclamações e adjetivação emocional enfraquecem a credibilidade argumentativa exigida pela norma dissertativa."
+      },
+      {
+        "id": "e",
+        "text": "Apresentar um diálogo imaginário entre um professor e um estudante sobre tarefas escolares.",
+        "wrongExplanation": "Diálogos ficcionais pertencem à tipologia narrativa ou dramática, não sendo adequados à introdução dissertativa."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Na introdução, é estratégico situar o fenômeno de forma equilibrada e, em seguida, delimitar um posicionamento crítico claro sobre os desafios ou impactos envolvidos.",
+    "didacticTip": "Em temas tecnológicos atuais, evite discursos extremos; contextualize o avanço e firme tese sobre as condições éticas e sociais de seu uso.",
+    "practicalExample": "A inteligência artificial amplia recursos didáticos, mas seu emprego acrítico compromete a autonomia intelectual quando faltam diretrizes pedagógicas claras."
+  },
+  {
+    "id": "funcao-introducao-11",
+    "topicId": "funcao-introducao",
+    "difficulty": "intermediario",
+    "theme": "Preservação dos biomas brasileiros e racismo ambiental",
+    "excerpt": "Eventos climáticos extremos têm atingido com maior intensidade bairros periféricos e comunidades tradicionais no Brasil. Esse fenômeno revela que os impactos ambientais não afetam todos os cidadãos de maneira igual, pois a vulnerabilidade socioeconômica e a precariedade urbana ampliam os riscos sofridos por grupos marginalizados.",
+    "prompt": "Qual aspecto comprova que a introdução acima cumpre o papel de delimitar o enfoque argumentativo do texto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A indicação de que os danos ambientais atingem desigualmente grupos em vulnerabilidade."
+      },
+      {
+        "id": "b",
+        "text": "O emprego da expressão 'no Brasil' como única informação relevante do parágrafo.",
+        "wrongExplanation": "Embora situe geograficamente o problema, o recorte nacional não é a única informação relevante; há também uma tese explicativa."
+      },
+      {
+        "id": "c",
+        "text": "A descrição climática minuciosa de todas as regiões hidrográficas brasileiras.",
+        "wrongExplanation": "O parágrafo não descreve regiões hidrográficas nem faz inventário geográfico detalhado."
+      },
+      {
+        "id": "d",
+        "text": "A apresentação de propostas financeiras para reconstruir áreas atingidas por chuvas.",
+        "wrongExplanation": "O texto não propõe medidas financeiras de reconstrução; ele interpreta as causas da desigualdade diante dos desastres."
+      },
+      {
+        "id": "e",
+        "text": "A utilização de linguagem coloquial para aproximar o tema da realidade periférica.",
+        "wrongExplanation": "O parágrafo emprega registro formal padrão, sem marcas de coloquialidade."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A introdução delimita o enfoque ao não tratar do meio ambiente de modo genérico, mas sim da desigualdade socioambiental ligada à vulnerabilidade econômica e à precariedade urbana.",
+    "didacticTip": "Sempre que o tema for amplo, use a introdução para especificar quem é mais afetado e quais mecanismos sociais explicam essa desigualdade.",
+    "practicalExample": "Embora a crise climática seja global, suas consequências recaem desproporcionalmente sobre populações periféricas devido à ocupação urbana desigual."
+  },
+  {
+    "id": "funcao-introducao-12",
+    "topicId": "funcao-introducao",
+    "difficulty": "dificil",
+    "theme": "Evasão escolar no Ensino Médio brasileiro",
+    "excerpt": "A Constituição Federal de 1988 assegura a educação como direito de todos e dever do Estado. Entretanto, a evasão escolar no Ensino Médio permanece expressiva no Brasil, sobretudo entre jovens de baixa renda que precisam conciliar estudo e trabalho. Diante dessa realidade, urge analisar como a fragilidade econômica das famílias e a desconexão do currículo escolar alimentam esse abandono.",
+    "prompt": "Avaliando as funções internas desse parágrafo introdutório, qual análise está mais precisa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O repertório jurídico inicial gera contradição lógica porque a lei citada não trata de educação.",
+        "wrongExplanation": "A Constituição de 1988 de fato consagra a educação como direito social e dever do Estado, criando contraste produtivo com a evasão."
+      },
+      {
+        "id": "b",
+        "text": "A introdução falha porque cita a necessidade de conciliar estudo e trabalho sem definir salário.",
+        "wrongExplanation": "Não é necessário citar valores salariais na introdução para que o argumento econômico inicial seja compreensível."
+      },
+      {
+        "id": "c",
+        "text": "O último período repete literalmente a primeira frase sem acrescentar nenhuma ideia nova.",
+        "wrongExplanation": "A primeira frase traz o princípio constitucional, enquanto a última especifica duas causas concretas da evasão escolar."
+      },
+      {
+        "id": "d",
+        "text": "O parágrafo articula norma constitucional, recorte da evasão no Ensino Médio e dois eixos causais."
+      },
+      {
+        "id": "e",
+        "text": "A referência ao Ensino Médio restringe demais o tema e impede qualquer argumentação social.",
+        "wrongExplanation": "Delimitar o recorte no Ensino Médio atende exatamente ao tema proposto e viabiliza uma argumentação focada."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "A introdução integra de forma orgânica a base constitucional, a delimitação do problema (evasão no Ensino Médio entre jovens de baixa renda) e dois eixos argumentativos definidos para o texto.",
+    "didacticTip": "Use o contraste entre um direito garantido e uma realidade precária para legitimar sua tese já no primeiro parágrafo.",
+    "practicalExample": "Embora a educação seja direito fundamental previsto na Carta Magna, a evasão no Ensino Médio persiste diante da vulnerabilidade familiar e da baixa atratividade escolar."
+  },
+  {
+    "id": "funcao-introducao-13",
+    "topicId": "funcao-introducao",
+    "difficulty": "dificil",
+    "theme": "Sedentarismo e saúde pública na juventude",
+    "excerpt": "Nos últimos anos, o sedentarismo cresceu entre crianças e adolescentes no Brasil. Esse hábito contribui para o aumento de doenças crônicas precoces. Por isso, é fundamental que as escolas ampliem as aulas de educação física e criem torneios interclasses semestrais, enquanto as prefeituras reformam praças e contratam preparadores físicos para os bairros.",
+    "prompt": "Sob a ótica da organização textual dissertativo-argumentativa, qual é o erro estrutural principal dessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Relacionar o sedentarismo juvenil ao surgimento precoce de doenças crônicas.",
+        "wrongExplanation": "Associar sedentarismo a riscos à saúde é pertinente ao tema e ajuda a justificar a relevância do debate."
+      },
+      {
+        "id": "b",
+        "text": "Situar o crescimento do sedentarismo entre crianças e adolescentes no Brasil.",
+        "wrongExplanation": "Delimitar o público afetado e o recorte espacial brasileiro é uma prática recomendada na introdução."
+      },
+      {
+        "id": "c",
+        "text": "Substituir a formulação da tese pela antecipação detalhada de medidas executivas."
+      },
+      {
+        "id": "d",
+        "text": "Utilizar o conector 'Por isso' após apresentar uma consequência do problema.",
+        "wrongExplanation": "O problema não está no uso isolado do conector, mas no conteúdo estratégico que ele introduz no parágrafo inicial."
+      },
+      {
+        "id": "e",
+        "text": "Mencionar tanto o ambiente escolar quanto os espaços urbanos no mesmo texto.",
+        "wrongExplanation": "Articular escola e espaços públicos é pertinente ao debate; o erro está na função assumida na abertura."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Ao detalhar medidas executivas (torneios, reforma de praças, contratação de profissionais) no lugar de estabelecer uma tese sobre as causas ou implicações do sedentarismo, a introdução perde sua função argumentativa inicial.",
+    "didacticTip": "Na introdução, explique o problema e defina sua tese; deixe as soluções detalhadas apenas para o encerramento da redação.",
+    "practicalExample": "O avanço do sedentarismo juvenil compromete a saúde pública futura, quadro favorecido pela sobrecarga de telas e pela escassez de áreas seguras de lazer."
+  },
+  {
+    "id": "funcao-introducao-14",
+    "topicId": "funcao-introducao",
+    "difficulty": "dificil",
+    "theme": "Inclusão de pessoas com deficiência no mercado de trabalho",
+    "excerpt": "A inclusão social constitui um dos pilares da cidadania contemporânea. Desde os tempos antigos, a humanidade convive com diferenças físicas e cognitivas entre os indivíduos. Hoje, esse assunto desperta discussões relevantes em diversos países, mostrando que a sociedade mudou muito ao longo dos séculos.",
+    "prompt": "Por que esse parágrafo não cumpre adequadamente a função de uma introdução voltada ao tema 'Desafios para a inclusão de pessoas com deficiência no mercado de trabalho brasileiro'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque emprega generalidades vagas sem delimitar o recorte laboral brasileiro nem firmar tese."
+      },
+      {
+        "id": "b",
+        "text": "Porque afirma que a inclusão social se relaciona com o exercício da cidadania.",
+        "wrongExplanation": "Associar inclusão social e cidadania é conceitualmente correto; o problema está na falta de especificidade do restante do parágrafo."
+      },
+      {
+        "id": "c",
+        "text": "Porque reconhece a existência histórica de diferenças físicas e cognitivas entre pessoas.",
+        "wrongExplanation": "Essa constatação, embora vaga, não é o único obstáculo; a falha decisiva é a ausência do recorte temático e da tese."
+      },
+      {
+        "id": "d",
+        "text": "Porque utiliza três períodos completos em vez de construir apenas uma frase longa.",
+        "wrongExplanation": "Dividir a introdução em três períodos claros é estruturalmente desejável; o defeito reside no conteúdo vago."
+      },
+      {
+        "id": "e",
+        "text": "Porque evita citar leis específicas logo na primeira palavra do parágrafo.",
+        "wrongExplanation": "Não existe obrigação de iniciar com leis; o parágrafo falha por não delimitar o tema nem defender um ponto de vista."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "O parágrafo permanece em afirmações amplas ('desde os tempos antigos', 'diversos países', 'mudou muito') sem mencionar o mercado de trabalho, o Brasil ou uma tese específica sobre os desafios de inclusão.",
+    "didacticTip": "Fuja de aberturas genéricas sobre 'a humanidade'; mencione todos os núcleos do tema e feche com uma tese precisa.",
+    "practicalExample": "Embora a legislação brasileira preveja cotas trabalhistas, a plena inclusão de pessoas com deficiência ainda esbarra no capacitismo e na falta de acessibilidade."
+  },
+  {
+    "id": "funcao-introducao-15",
+    "topicId": "funcao-introducao",
+    "difficulty": "dificil",
+    "theme": "Desafios para a valorização de comunidades tradicionais no Brasil",
+    "prompt": "Analise as funções atribuídas à introdução na redação dissertativo-argumentativa e assinale a única afirmação inteiramente correta.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sua função é provar estatisticamente todos os argumentos, dispensando o uso de tese explícita.",
+        "wrongExplanation": "A tese explícita é essencial na introdução, enquanto a comprovação extensiva por dados ocorre nos parágrafos argumentativos."
+      },
+      {
+        "id": "b",
+        "text": "Sua função exige apresentar o contexto, o recorte temático e um posicionamento crítico claro."
+      },
+      {
+        "id": "c",
+        "text": "Sua função restringe-se a copiar a frase-tema da prova para garantir que o leitor identifique o assunto.",
+        "wrongExplanation": "Apenas copiar a frase-tema não contextualiza nem constrói posicionamento crítico, tornando a introdução mecânica e empobrecida."
+      },
+      {
+        "id": "d",
+        "text": "Sua função permite iniciar com perguntas sem resposta, deixando que o leitor escolha a tese.",
+        "wrongExplanation": "Na dissertação argumentativa, a responsabilidade de assumir e defender uma tese clara é do autor, nunca transferida ao leitor."
+      },
+      {
+        "id": "e",
+        "text": "Sua função demanda neutralidade absoluta, evitando qualquer indicação de causas ou consequências.",
+        "wrongExplanation": "Neutralidade absoluta caracteriza textos puramente expositivos; a dissertação argumentativa exige posicionamento crítico desde a introdução."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Uma introdução eficaz integra contextualização produtiva, delimitação fiel do tema e formulação clara de tese, orientando com coerência o projeto de texto.",
+    "didacticTip": "Pense na introdução como um triângulo invertido: comece pelo contexto amplo, afunile para o recorte do tema e conclua com a tese pontual.",
+    "practicalExample": "A proteção às comunidades tradicionais garante diversidade cultural e equilíbrio ecológico, mas enfrenta entraves diante da grilagem e da fragilidade fiscalizatória."
+  }
+]

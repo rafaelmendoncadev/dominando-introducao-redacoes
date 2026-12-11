@@ -1,0 +1,572 @@
+[
+  {
+    "id": "correcao-reestruturacao-01",
+    "topicId": "correcao-reestruturacao",
+    "difficulty": "facil",
+    "theme": "Desafios para a preservação da Amazônia brasileira",
+    "excerpt": "Desde os tempos mais remotos da humanidade, o homem sempre precisou da natureza para sobreviver. Hoje em dia, a gente vê que a Amazônia está sofrendo muito e isso é um problemão para todo mundo.",
+    "prompt": "Qual reescrita corrige adequadamente o clichê inicial, a informalidade ('a gente vê', 'problemão') e a tese vaga desse trecho?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Na atualidade de hoje, nós percebemos que a Floresta Amazônica enfrenta vários perigos graves que preocupam bastante os cidadãos.",
+        "wrongExplanation": "Mantém pleonasmo ('atualidade de hoje'), primeira pessoa subjetiva ('nós percebemos') e tese vaga ('vários perigos graves')."
+      },
+      {
+        "id": "b",
+        "text": "Desde que o mundo é mundo, as florestas são essenciais, mas atualmente a Amazônia passa por dificuldades muito ruins na sociedade.",
+        "wrongExplanation": "Conserva o clichê 'Desde que o mundo é mundo' e expressão coloquial imprecisa ('dificuldades muito ruins')."
+      },
+      {
+        "id": "c",
+        "text": "Eu acredito que a preservação da Amazônia é super importante para o planeta, pois o desmatamento prejudica bastante a vida de todos.",
+        "wrongExplanation": "Emprega primeira pessoa do singular ('Eu acredito'), gíria ('super importante') e generalidade argumentativa."
+      },
+      {
+        "id": "d",
+        "text": "Embora a Floresta Amazônica seja patrimônio ambiental essencial ao equilíbrio climático, sua preservação no Brasil enfrenta impasses graves, impulsionados pela exploração predatória e pela fiscalização insuficiente."
+      },
+      {
+        "id": "e",
+        "text": "A Amazônia fica no norte do Brasil e tem muitas árvores importantes, porém algumas pessoas destroem a mata sem pensar no amanhã.",
+        "wrongExplanation": "Apresenta tom simplório e vago ('muitas árvores importantes', 'sem pensar no amanhã'), sem tese estruturada."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "A reescrita correta substitui o clichê universal por uma contextualização ligada diretamente à Amazônia, emprega registro formal impessoal e fecha com tese analítica clara indicando duas causas concretas.",
+    "didacticTip": "Ao reestruturar uma introdução fraca, corte aberturas genéricas ('desde os tempos remotos') e comece já contextualizando o elemento central do tema.",
+    "practicalExample": "Embora a Floresta Amazônica seja patrimônio estratégico para a biodiversidade global, o avanço do desmatamento no Brasil persiste diante da expansão ilegal de terras e da fragilidade da vigilância ambiental."
+  },
+  {
+    "id": "correcao-reestruturacao-02",
+    "topicId": "correcao-reestruturacao",
+    "difficulty": "facil",
+    "theme": "O combate ao sedentarismo entre crianças e adolescentes",
+    "excerpt": "O uso excessivo de telas diminuiu as brincadeiras ao ar livre na infância. Entretanto, o sedentarismo juvenil cresce no Brasil porque as famílias e as escolas falham no estímulo à atividade física.",
+    "prompt": "Qual correção coesiva torna mais lógica a relação entre a primeira e a segunda frase desse parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Substituir 'Entretanto' por 'Apesar disso', mantendo o sentido de oposição.",
+        "wrongExplanation": "A segunda frase não se opõe à primeira; ela apresenta uma consequência e ampliação do problema da redução de brincadeiras."
+      },
+      {
+        "id": "b",
+        "text": "Trocar 'Entretanto' por 'Contudo', já que os dois períodos expressam ideias opostas.",
+        "wrongExplanation": "Diminuição de brincadeiras ao ar livre e crescimento do sedentarismo caminham na mesma direção argumentativa, não em oposição."
+      },
+      {
+        "id": "c",
+        "text": "Inserir 'Todavia' antes de 'porque' para destacar o papel das famílias e das escolas.",
+        "wrongExplanation": "'Todavia' indica adversidade e quebraria a relação causal expressa por 'porque'."
+      },
+      {
+        "id": "d",
+        "text": "Remover qualquer conectivo e separar as frases com ponto e vírgula.",
+        "wrongExplanation": "Eliminar o conectivo prejudicaria a fluidez e a explicitação da relação lógica entre os períodos."
+      },
+      {
+        "id": "e",
+        "text": "Substituir 'Entretanto' por 'Nesse contexto' ou 'Consequentemente', pois a segunda frase desdobra a causa mencionada na primeira."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "'Entretanto' indica contradição, mas o crescimento do sedentarismo é consequência direta da redução das brincadeiras ao ar livre. Conectivos como 'Nesse contexto' ou 'Consequentemente' restabelecem a coerência lógica.",
+    "didacticTip": "Confira sempre se o conectivo entre a frase 1 e a frase 2 da introdução corresponde à relação real entre elas: contraste pede 'Contudo', continuação ou consequência pede 'Nesse cenário' ou 'Logo'.",
+    "practicalExample": "O avanço do entretenimento digital reduziu drasticamente as atividades físicas recreativas na infância. Nesse contexto, o sedentarismo entre crianças e adolescentes consolida-se no Brasil, agravado pela rotina sedentária familiar e pela infraestrutura escolar limitada."
+  },
+  {
+    "id": "correcao-reestruturacao-03",
+    "topicId": "correcao-reestruturacao",
+    "difficulty": "facil",
+    "theme": "Desafios da mobilidade para ciclistas nas grandes cidades",
+    "excerpt": "Será que os ciclistas têm segurança nas ruas brasileiras? Afinal, todo mundo sabe que o trânsito é perigoso e muitas cidades não têm ciclovias adequadas. Você não concorda que isso precisa mudar?",
+    "prompt": "Qual reestruturação elimina as perguntas diretas ao leitor e a informalidade, transformando o trecho em introdução dissertativa adequada?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Embora a bicicleta represente alternativa sustentável de deslocamento, a insegurança dos ciclistas nas cidades brasileiras persiste devido à escassez de ciclovias e à imprudência no tráfego urbano."
+      },
+      {
+        "id": "b",
+        "text": "Eu acho que os ciclistas correm muito perigo hoje em dia, então as prefeituras deviam construir ciclovias logo para evitar acidentes nas ruas.",
+        "wrongExplanation": "Mantém primeira pessoa ('Eu acho'), coloquialismo ('hoje em dia') e antecipação simplista de solução ('deviam construir logo')."
+      },
+      {
+        "id": "c",
+        "text": "Você já percebeu como falta espaço para bicicletas nas grandes avenidas? Por isso, o trânsito urbano merece atenção especial de toda a população.",
+        "wrongExplanation": "Conserva diálogo direto com o leitor ('Você já percebeu?') e tese vaga ('merece atenção especial')."
+      },
+      {
+        "id": "d",
+        "text": "Andar de bicicleta é saudável, porém quem pedala na rua sofre bastante com carros passando rápido e sem respeito nenhum pelos outros.",
+        "wrongExplanation": "Emprega linguagem oral e vaga ('sofre bastante', 'sem respeito nenhum'), imprópria ao gênero formal."
+      },
+      {
+        "id": "e",
+        "text": "A falta de ciclovias é um problema antigo no país todo, sendo que cada motorista deveria dirigir com mais calma para não machucar ninguém.",
+        "wrongExplanation": "Apresenta fórmula vaga e conselho moral ('deveria dirigir com mais calma') em vez de tese analítica."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A reestruturação correta converte as perguntas em afirmação impessoal formal, contrapõe o potencial sustentável da bicicleta à insegurança real e apresenta duas causas objetivas para o problema.",
+    "didacticTip": "Ao revisar rascunhos com perguntas como 'Você concorda?' ou 'Será que?', reescreva-as como declarações assertivas em terceira pessoa.",
+    "practicalExample": "Embora a bicicleta seja um transporte econômico e sustentável, a mobilidade de ciclistas nas metrópoles brasileiras segue ameaçada pela carência de infraestrutura cicloviária e pela baixa fiscalização viária."
+  },
+  {
+    "id": "correcao-reestruturacao-04",
+    "topicId": "correcao-reestruturacao",
+    "difficulty": "facil",
+    "theme": "O impacto das queimadas na saúde respiratória da população",
+    "excerpt": "O Brasil sofre todo ano com incêndios florestais e queimadas urbanas que liberam fumaça tóxica no ar. Portanto, as queimadas fazem muito mal e são um desafio gigantesco para o país.",
+    "prompt": "Qual revisão substitui a tese vaga final por uma formulação analítica consistente, mantendo o restante da introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Substituir a segunda frase por 'Logo, a fumaça das queimadas prejudica todo mundo que respira ar poluído atualmente.'",
+        "wrongExplanation": "Essa troca apenas repete a ideia óbvia de prejuízo com registro informal ('todo mundo')."
+      },
+      {
+        "id": "b",
+        "text": "Substituir a segunda frase por 'Esse cenário agrava doenças respiratórias na população, consequência da impunidade diante de crimes ambientais e da precariedade no monitoramento preventivo.'"
+      },
+      {
+        "id": "c",
+        "text": "Substituir a segunda frase por 'Assim, é muito triste ver o meio ambiente destruído e as pessoas doentes nos hospitais.'",
+        "wrongExplanation": "Adota tom emotivo subjetivo ('muito triste') sem apresentar eixos argumentativos."
+      },
+      {
+        "id": "d",
+        "text": "Substituir a segunda frase por 'Desse modo, as queimadas têm aspectos negativos que precisam ser pensados por todos nós.'",
+        "wrongExplanation": "Continua vaga ('aspectos negativos', 'precisam ser pensados') e inclui primeira pessoa ('por todos nós')."
+      },
+      {
+        "id": "e",
+        "text": "Substituir a segunda frase por 'Dessa forma, apagar os incêndios rapidamente é a única coisa que importa para o Brasil.'",
+        "wrongExplanation": "É simplista, coloquial ('única coisa') e reduz a introdução a uma ordem imediata."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A revisão correta conecta o fenômeno das queimadas ao recorte específico do tema (doenças respiratórias na população) e aponta duas causas estruturais claras (impunidade e monitoramento preventivo precário).",
+    "didacticTip": "Quando corrigir uma tese fraca como 'é um desafio gigantesco', explicite o dano específico do tema e duas razões pelas quais ele persiste.",
+    "practicalExample": "Anualmente, queimadas rurais e urbanas encobrem cidades brasileiras com fumaça tóxica. Esse quadro agrava enfermidades respiratórias em grupos vulneráveis, reflexo da impunidade ambiental e da insuficiência de prevenção."
+  },
+  {
+    "id": "correcao-reestruturacao-05",
+    "topicId": "correcao-reestruturacao",
+    "difficulty": "facil",
+    "theme": "A importância da vacinação infantil na prevenção de doenças",
+    "excerpt": "A vacinação infantil reduziu doenças graves ao longo do século XX. O tema da queda na cobertura vacinal precisa de atenção urgente. Apesar disso, a hesitação de parte dos pais cresce no Brasil por desinformação digital.",
+    "prompt": "Observando a ordem das ideias, qual reestruturação organiza melhor a progressão lógica desse parágrafo introdutório?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Colocar a frase 'O tema precisa de atenção urgente' na abertura do parágrafo, antes de mencionar o século XX.",
+        "wrongExplanation": "Abrir afirmando que um tema genérico 'precisa de atenção' não contextualiza o assunto e quebra o contraste histórico."
+      },
+      {
+        "id": "b",
+        "text": "Repetir a primeira frase no final do parágrafo para dar ênfase aos avanços do século XX.",
+        "wrongExplanation": "Repetir a contextualização ao final deixaria a introdução circular e sem fechamento de tese."
+      },
+      {
+        "id": "c",
+        "text": "Manter o avanço histórico na abertura, remover a frase solta e vaga intermediária ('O tema... precisa de atenção urgente') e articular diretamente o contraste da queda vacinal com suas causas."
+      },
+      {
+        "id": "d",
+        "text": "Substituir a última frase por 'Muitas mães e pais esquecem a carteira de vacinação em casa hoje em dia.'",
+        "wrongExplanation": "Essa troca substituiria uma causa relevante (desinformação digital) por uma suposição trivial e informal."
+      },
+      {
+        "id": "e",
+        "text": "Eliminar a menção ao século XX para iniciar o texto diretamente com a palavra 'Apesar disso'.",
+        "wrongExplanation": "Iniciar o parágrafo com 'Apesar disso' criaria erro de coesão, pois não haveria ideia anterior a ser contrastada."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "A frase intermediária interrompe a conexão direta entre o êxito histórico das vacinas e a queda recente causada pela desinformação. Ao removê-la, 'Apesar disso' (ou 'Contudo') liga diretamente os dois períodos com fluidez.",
+    "didacticTip": "Evite frases de preenchimento no interior da introdução ('O tema precisa de atenção'); passe direto da contextualização para a problematização e tese.",
+    "practicalExample": "Ao longo do século XX, a vacinação infantil erradicou ou conteve doenças graves no Brasil. Contudo, a queda recente na cobertura vacinal ameaça esse avanço, impulsionada pela desinformação digital e pela falsa sensação de segurança."
+  },
+  {
+    "id": "correcao-reestruturacao-06",
+    "topicId": "correcao-reestruturacao",
+    "difficulty": "intermediario",
+    "theme": "Desafios para a garantia do direito ao lazer nas cidades brasileiras",
+    "excerpt": "A Constituição de 1988, em seu artigo 6º, assegura o lazer como direito social. Muitas praças públicas estão abandonadas e faltam parques nas periferias brasileiras. Desse modo, as famílias acabam ficando sem opções gratuitas de convivência nos fins de semana.",
+    "prompt": "Qual melhoria torna esse parágrafo mais coeso, contrastivo e analítico na formulação da tese?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trocar 'artigo 6º' por 'artigo 1º' da Constituição e retirar a palavra 'brasileiras'.",
+        "wrongExplanation": "O artigo 6º da Constituição Federal é justamente o que lista os direitos sociais, incluindo o lazer; trocar para o artigo 1º seria incorreto."
+      },
+      {
+        "id": "b",
+        "text": "Remover a referência à Constituição para que o texto comece direto falando de fins de semana.",
+        "wrongExplanation": "A referência ao artigo 6º é um excelente repertório inicial; basta conectá-la bem à realidade desigual."
+      },
+      {
+        "id": "c",
+        "text": "Substituir 'Muitas praças públicas estão abandonadas' por 'Os shoppings são caros demais para todo mundo'.",
+        "wrongExplanation": "A troca inseriria coloquialismo ('todo mundo') e reduziria a análise dos espaços públicos urbanos."
+      },
+      {
+        "id": "d",
+        "text": "Inserir conectivo adversativo ('Contudo') antes da segunda frase para marcar o contraste entre lei e realidade, além de explicitar na tese causas como má gestão urbana e desigualdade territorial."
+      },
+      {
+        "id": "e",
+        "text": "Unir todas as frases com a conjunção 'e' para formar um único período longo sem vírgulas.",
+        "wrongExplanation": "Unir tudo com 'e' sem pontuação empobreceria a coesão e prejudicaria a legibilidade do parágrafo."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "Entre a garantia constitucional do lazer (frase 1) e o abandono de praças e parques (frase 2), falta um marcador de oposição ('Contudo'). Além disso, explicitar má gestão e desigualdade territorial transforma a constatação final em tese.",
+    "didacticTip": "Sempre que abrir a introdução citando uma lei ou direito garantido, use um conector adversativo logo na segunda frase para evidenciar o abismo entre a norma e a prática.",
+    "practicalExample": "Embora o artigo 6º da Constituição de 1988 assegure o lazer como direito social, a população periférica brasileira enfrenta a escassez e o abandono de praças e parques, reflexo da desigualdade territorial e da má gestão dos espaços públicos."
+  },
+  {
+    "id": "correcao-reestruturacao-07",
+    "topicId": "correcao-reestruturacao",
+    "difficulty": "intermediario",
+    "theme": "O impacto do descarte irregular de plásticos nos oceanos",
+    "excerpt": "O filósofo Aristóteles afirmava que o ser humano é um animal político destinado à vida na pólis. No Brasil, milhões de toneladas de plástico atingem rios e oceanos, poluindo ecossistemas marinhos e prejudicando a fauna aquática.",
+    "prompt": "Como reestruturar essa introdução para corrigir a desconexão do repertório inicial?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Manter Aristóteles e adicionar que ele já estudava a poluição por plásticos na Grécia Antiga.",
+        "wrongExplanation": "Isso seria um erro histórico grave, pois plásticos sintéticos não existiam na Grécia Antiga."
+      },
+      {
+        "id": "b",
+        "text": "Manter a citação isolada e escrever na segunda frase 'Independentemente de Aristóteles, o plástico polui o mar'.",
+        "wrongExplanation": "Essa expressão evidenciaria ainda mais que o repertório foi colado sem necessidade."
+      },
+      {
+        "id": "c",
+        "text": "Trocar 'animal político' por 'animal ecológico', atribuindo um conceito inventado a Aristóteles.",
+        "wrongExplanation": "Inventar ou distorcer conceitos atribuídos a filósofos viola o rigor conceitual exigido na redação."
+      },
+      {
+        "id": "d",
+        "text": "Suprimir a segunda frase inteira para desenvolver apenas a teoria política de Aristóteles.",
+        "wrongExplanation": "Falar só da teoria aristotélica provocaria fuga total do tema sobre poluição plástica nos oceanos."
+      },
+      {
+        "id": "e",
+        "text": "Substituir a referência desconexa por um repertório ligado ao meio ambiente (como o artigo 225 da Constituição de 1988) ou articular explicitamente a vida em comunidade à responsabilidade coletiva pelo descarte sustentável, fechando com tese."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "Citar 'animal político' de Aristóteles sem conexão com poluição marinha torna o repertório improdutivo. É preciso substituí-lo por referência ambiental pertinente ou criar ponte lógica clara entre vida em sociedade e responsabilidade ecológica, somando tese.",
+    "didacticTip": "Se o repertório escolhido exigir esforço artificial para se ligar ao tema, troque-o por outro diretamente conectado à área temática (ambiental, educacional ou constitucional).",
+    "practicalExample": "Embora a Constituição de 1988 assegure o direito ao meio ambiente ecologicamente equilibrado, o descarte irregular de plásticos ainda degrada rios e oceanos no Brasil, consequência do consumismo descartável e da insuficiência da logística reversa."
+  },
+  {
+    "id": "correcao-reestruturacao-08",
+    "topicId": "correcao-reestruturacao",
+    "difficulty": "intermediario",
+    "theme": "Desafios da prevenção à gravidez na adolescência no Brasil",
+    "excerpt": "A gravidez na adolescência traz desafios sociais e educacionais para jovens brasileiras, pois muitas acabam interrompendo os estudos cedo demais e enfrentam preconceito ou falta de apoio para cuidar dos filhos.",
+    "prompt": "Esse trecho apresenta apenas uma frase longa sem repertório nem separação entre contextualização e tese. Qual reestruturação em três períodos é mais eficaz?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O Estatuto da Criança e do Adolescente assegura proteção integral e direito à educação. Contudo, a persistência da gravidez precoce no Brasil compromete a trajetória escolar de muitas jovens, cenário agravado pela desinformação sexual e pela desigualdade de acesso à saúde reprodutiva."
+      },
+      {
+        "id": "b",
+        "text": "Adolescentes engravidam cedo no Brasil. Isso acontece em todo lugar. As escolas deveriam dar aulas diferentes para resolver tudo logo.",
+        "wrongExplanation": "Essa versão fragmenta demais o texto, usa afirmação vaga ('acontece em todo lugar') e antecipa solução simplista."
+      },
+      {
+        "id": "c",
+        "text": "Na minha opinião, engravidar jovem é difícil porque atrapalha a escola. A família tem culpa. O governo também precisa ajudar bastante essas meninas.",
+        "wrongExplanation": "Adota primeira pessoa, linguagem informal e frases desconexas sem estrutura argumentativa formal."
+      },
+      {
+        "id": "d",
+        "text": "Desde a antiguidade, jovens formam famílias cedo. Hoje em dia, a internet mostra muitas coisas erradas, então tudo ficou bem complicado para a juventude.",
+        "wrongExplanation": "Recorre a clichê temporal e expressões vagas ('muitas coisas erradas', 'bem complicado'), fugindo do foco."
+      },
+      {
+        "id": "e",
+        "text": "A adolescência é uma fase de estudos. Porém, quando uma jovem tem filho, ela enfrenta preconceito nas ruas, mostrando que a sociedade julga demais os outros.",
+        "wrongExplanation": "Permanece superficial, sem repertório e sem delimitar causas estruturais da gravidez na adolescência."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A reestruturação correta organiza a introdução em passos claros: repertório legal pertinente (ECA), conectivo contrastivo ('Contudo'), delimitação do impacto no Brasil e tese com duas causas concretas (desinformação sexual e acesso desigual à saúde reprodutiva).",
+    "didacticTip": "Estruture a introdução em três momentos nítidos: apresentação/repertório, conexão com a realidade do tema e frase-tese com causas claras.",
+    "practicalExample": "O Estatuto da Criança e do Adolescente prevê o pleno desenvolvimento juvenil e a permanência escolar. Entretanto, a gravidez na adolescência ainda interrompe projetos de vida no Brasil, reflexo da fragilidade da educação sexual e das barreiras ao planejamento familiar."
+  },
+  {
+    "id": "correcao-reestruturacao-09",
+    "topicId": "correcao-reestruturacao",
+    "difficulty": "intermediario",
+    "theme": "O papel da escola na prevenção ao uso de cigarros eletrônicos entre jovens",
+    "excerpt": "Embora proibidos no Brasil, os cigarros eletrônicos se espalharam entre estudantes por causa dos sabores doces e da moda nas redes sociais. Por isso, a escola precisa ensinar sobre seus perigos, pois muitos alunos acham que não fazem mal à saúde.",
+    "prompt": "Qual ajuste reestrutura a segunda frase para evitar que a introdução soe como prescrição imediata ('a escola precisa ensinar') e assuma uma tese analítica?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trocar 'a escola precisa ensinar' por 'os diretores devem proibir a entrada de mochilas nas salas de aula'.",
+        "wrongExplanation": "Essa troca intensifica ainda mais a antecipação de regra disciplinar pontual em vez de apresentar tese."
+      },
+      {
+        "id": "b",
+        "text": "Reescrever como: 'Nesse cenário, a popularização desses dispositivos no ambiente juvenil evidencia a insuficiência da prevenção educativa nas escolas e a influência do apelo midiático que minimiza seus riscos à saúde.'"
+      },
+      {
+        "id": "c",
+        "text": "Alterar para: 'Sendo assim, fumar cigarro eletrônico é muito ruim e todo jovem deveria parar imediatamente.'",
+        "wrongExplanation": "Torna o texto moralista, coloquial ('muito ruim') e ainda mais vago."
+      },
+      {
+        "id": "d",
+        "text": "Modificar para: 'Portanto, os pais também precisam vigiar seus filhos o tempo inteiro em casa.'",
+        "wrongExplanation": "Desvia do foco no papel da escola e mantém tom prescritivo sem explicar o problema."
+      },
+      {
+        "id": "e",
+        "text": "Substituir por: 'Dessa forma, o tema do cigarro eletrônico é extremamente preocupante para todos os jovens brasileiros.'",
+        "wrongExplanation": "Reduz o fechamento da introdução a um lugar-comum vazio ('extremamente preocupante')."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A reescrita correta transforma a recomendação ('a escola precisa ensinar') em diagnóstico crítico alinhado ao tema: aponta a lacuna na prevenção educativa escolar e a banalização midiática dos riscos como causas do avanço dos dispositivos entre jovens.",
+    "didacticTip": "Troque verbos de obrigação na tese ('precisa fazer', 'deve ensinar') por diagnósticos analíticos ('evidencia a insuficiência de...', 'decorre da falta de...').",
+    "practicalExample": "Embora comercializados ilegalmente no país, os cigarros eletrônicos ganharam adesão expressiva entre adolescentes brasileiros. Tal fenômeno revela a fragilidade da prevenção educativa nas escolas diante da estética atrativa promovida nas redes digitais."
+  },
+  {
+    "id": "correcao-reestruturacao-10",
+    "topicId": "correcao-reestruturacao",
+    "difficulty": "intermediario",
+    "theme": "Desafios da preservação das línguas e saberes indígenas no Brasil",
+    "excerpt": "Os povos indígenas habitavam o território antes de 1500 e têm grande importância na cultura brasileira. No entanto, hoje suas línguas estão ameaçadas e o governo não ajuda como deveria, o que atrapalha a história do país.",
+    "prompt": "Qual revisão melhora simultaneamente a precisão vocabular, a impessoalidade crítica e a especificidade da tese?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Os índios moram aqui há muito tempo e falam idiomas bonitos, mas atualmente quase ninguém liga para essa cultura importante.",
+        "wrongExplanation": "Empobrece o vocabulário ('índios', 'idiomas bonitos', 'ninguém liga') e mantém tese vaga."
+      },
+      {
+        "id": "b",
+        "text": "Antes de 1500, existiam muitas tribos no Brasil; hoje em dia, todas enfrentam problemas difíceis por causa da tecnologia moderna.",
+        "wrongExplanation": "Usa 'hoje em dia', generaliza ('problemas difíceis') e atribui o problema vagamente à 'tecnologia moderna'."
+      },
+      {
+        "id": "c",
+        "text": "Apesar de os povos originários constituírem a base da diversidade cultural brasileira, a preservação de suas línguas e saberes enfrenta grave ameaça no país, consequência do apagamento histórico e da escassez de políticas educacionais diferenciadas."
+      },
+      {
+        "id": "d",
+        "text": "Na minha opinião, os povos indígenas merecem respeito desde 1500, portanto preservar suas línguas é um dever de todo cidadão consciente.",
+        "wrongExplanation": "Inclui primeira pessoa ('Na minha opinião') e encerra com apelo genérico sem explicar as causas da ameaça."
+      },
+      {
+        "id": "e",
+        "text": "Os povos originários têm culturas antigas muito legais, porém o descaso das pessoas faz com que essas tradições sumam aos poucos.",
+        "wrongExplanation": "Apresenta adjetivação informal ('muito legais') e explicação simplista ('descaso das pessoas')."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "A revisão correta substitui expressões imprecisas ('não ajuda como deveria', 'atrapalha a história') por conceitos consistentes ('apagamento histórico', 'políticas educacionais diferenciadas'), mantendo paralelismo e registro culto.",
+    "didacticTip": "Substitua acusações vagas como 'o governo não ajuda' por nomes exatos de lacunas institucionais, como 'escassez de políticas educacionais diferenciadas'.",
+    "practicalExample": "Embora a Constituição de 1988 assegure o respeito às línguas e tradições dos povos originários, o risco de desaparecimento desses saberes persiste no Brasil, sustentado pelo avanço sobre territórios tradicionais e pela oferta insuficiente de educação escolar indígena."
+  },
+  {
+    "id": "correcao-reestruturacao-11",
+    "topicId": "correcao-reestruturacao",
+    "difficulty": "intermediario",
+    "theme": "Os impactos da solidão e do isolamento social na terceira idade",
+    "excerpt": "A população idosa brasileira cresce rapidamente devido à queda da natalidade e ao aumento da expectativa de vida. Além disso, muitos idosos vivem sozinhos e sentem solidão profunda, fator que agrava quadros depressivos e fragiliza sua saúde.",
+    "prompt": "Qual pequeno ajuste reestrutura melhor a relação lógica entre as duas frases e transforma o final em tese mais completa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trocar 'Além disso' por 'Por outro lado' para mostrar que expectativa de vida e solidão se excluem.",
+        "wrongExplanation": "'Por outro lado' não estabelece bem a transição causal/contrastiva esperada aqui, pois o envelhecimento traz justamente o desafio do isolamento."
+      },
+      {
+        "id": "b",
+        "text": "Substituir a primeira frase por 'Eu acho que todo idoso merece companhia em casa.'",
+        "wrongExplanation": "Trocar um dado demográfico válido por opinião pessoal em primeira pessoa pioraria muito a introdução."
+      },
+      {
+        "id": "c",
+        "text": "Remover qualquer referência à saúde mental para citar apenas aposentadorias e pensões.",
+        "wrongExplanation": "Retirar saúde e solidão causaria fuga ao tema proposto sobre isolamento social na terceira idade."
+      },
+      {
+        "id": "d",
+        "text": "Substituir 'Além disso' por 'Nesse cenário, contudo,' e explicitar na frase final que o isolamento decorre da fragilização dos vínculos familiares e da carência de espaços públicos de convivência."
+      },
+      {
+        "id": "e",
+        "text": "Encerrar o parágrafo com a pergunta: 'Por que deixamos os idosos tão solitários atualmente?'",
+        "wrongExplanation": "Terminar com pergunta em primeira pessoa do plural ('deixamos') enfraqueceria a objetividade e a definição da tese."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "O conector 'Além disso' apenas soma fatos, enquanto 'Nesse cenário, contudo,' marca a tensão entre viver mais tempo e viver isolado. Acrescentar as duas causas (vínculos familiares e espaços de convivência) consolida uma tese completa.",
+    "didacticTip": "Observe se 'Além disso' está mascarando uma tensão que ficaria mais nítida com 'Nesse cenário, contudo,' e verifique se a tese já aponta as causas do fenômeno.",
+    "practicalExample": "O aumento da expectativa de vida ampliou a população idosa no Brasil. Nesse cenário, contudo, a solidão na terceira idade consolida-se como grave desafio de saúde pública, impulsionada pela fragilização dos laços familiares e pela escassez de centros de convivência."
+  },
+  {
+    "id": "correcao-reestruturacao-12",
+    "topicId": "correcao-reestruturacao",
+    "difficulty": "dificil",
+    "theme": "Desafios da reinserção social de jovens egressos de medidas socioeducativas",
+    "excerpt": "O Estatuto da Criança e do Adolescente garante proteção integral aos jovens brasileiros, visando à sua formação cidadã. Entretanto, a sociedade brasileira ainda sofre com a violência urbana cotidiana, motivo pelo qual a criminalidade juvenil assusta os moradores das grandes metrópoles.",
+    "prompt": "Qual diagnóstico aponta corretamente a falha de foco desse texto e como reestruturá-lo para atender ao tema proposto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O texto não precisa de reestruturação, pois violência urbana e reinserção social são equivalentes na redação.",
+        "wrongExplanation": "Falar de medo da criminalidade urbana tangencia o recorte específico da reinserção após cumprimento de medida socioeducativa."
+      },
+      {
+        "id": "b",
+        "text": "Deve-se retirar a menção ao ECA, pois esse estatuto não trata de adolescentes em conflito com a lei.",
+        "wrongExplanation": "O ECA trata diretamente tanto da proteção integral quanto das medidas socioeducativas aplicadas a adolescentes."
+      },
+      {
+        "id": "c",
+        "text": "Basta trocar 'grandes metrópoles' por 'cidades do interior' para que a tese fique perfeitamente alinhada ao tema.",
+        "wrongExplanation": "Alterar o espaço urbano não corrige a ausência do foco na reinserção de egressos."
+      },
+      {
+        "id": "d",
+        "text": "Convém substituir a segunda frase por 'Logo, esses jovens não querem mudar de vida porque não respeitam a lei.'",
+        "wrongExplanation": "Essa frase introduziria preconceito determinista e violaria a análise crítica equilibrada."
+      },
+      {
+        "id": "e",
+        "text": "A segunda frase desvia para o medo da criminalidade urbana; deve ser reestruturada para focar os obstáculos à reinserção dos jovens egressos, como o estigma social e a falta de escolarização e qualificação profissional."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "A primeira frase apresenta bem o ECA, mas a segunda foge do tema ao falar de 'violência urbana' e 'medo dos moradores'. A reestruturação correta traz o foco de volta para os entraves à reinserção (estigma e déficit educacional/profissional).",
+    "didacticTip": "Quando um parágrafo começa alinhado ao tema e desvia na segunda frase, preserve a abertura válida e reconstrua a problematização sobre as palavras-chave exatas.",
+    "practicalExample": "O Estatuto da Criança e do Adolescente atribui caráter educativo às medidas socioeducativas. Contudo, a reinserção social de jovens egressos no Brasil ainda esbarra no estigma excludente e na carência de oportunidades escolares e profissionais."
+  },
+  {
+    "id": "correcao-reestruturacao-13",
+    "topicId": "correcao-reestruturacao",
+    "difficulty": "dificil",
+    "theme": "Os efeitos da cultura do cancelamento no debate público digital",
+    "excerpt": "A liberdade de expressão é um pilar democrático fundamental para o debate de ideias. Porém, nas redes sociais, muitas pessoas cancelam qualquer opinião divergente sem diálogo, o que eu considero prejudicial, pois ninguém pode errar hoje em dia e isso gera medo e ódio na internet.",
+    "prompt": "Qual alternativa reestrutura Integralmente esse trecho, eliminando subjetividade ('eu considero'), coloquialismos e generalizações ('ninguém pode errar', 'hoje em dia'), sem perder a força crítica?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Embora a liberdade de expressão sustente o debate democrático, a cultura do cancelamento nas redes sociais tem substituído o diálogo crítico pelo linchamento virtual, fenômeno impulsionado pela intolerância à divergência e pela dinâmica polarizada das plataformas digitais."
+      },
+      {
+        "id": "b",
+        "text": "A liberdade de expressão existe na internet, mas o cancelamento atrapalha tudo porque todo mundo xinga quem pensa diferente atualmente.",
+        "wrongExplanation": "Mantém coloquialismos ('atrapalha tudo', 'todo mundo xinga') e imprecisão argumentativa."
+      },
+      {
+        "id": "c",
+        "text": "Na minha opinião, cancelar pessoas na internet é errado, porque o debate público precisa de respeito e menos brigas digitais entre os usuários.",
+        "wrongExplanation": "Conserva primeira pessoa ('Na minha opinião') e registro simples demais ('menos brigas digitais')."
+      },
+      {
+        "id": "d",
+        "text": "As redes sociais deveriam proibir comentários ofensivos, pois a liberdade de expressão não permite que ninguém critique outras pessoas publicamente.",
+        "wrongExplanation": "Distorce o conceito de liberdade de expressão e antecipa proibição simplista em vez de formular tese."
+      },
+      {
+        "id": "e",
+        "text": "Desde o surgimento da democracia grega, o diálogo é essencial, porém na atualidade contemporânea as pessoas perderam a paciência para conversar online.",
+        "wrongExplanation": "Usa redundância ('atualidade contemporânea') e explicação psicologizante vaga ('perderam a paciência')."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A reestruturação correta preserva a tensão original entre liberdade de expressão e cancelamento digital, mas eleva o léxico ('linchamento virtual', 'dinâmica polarizada'), remove a primeira pessoa e formula uma tese precisa sobre causas individuais e estruturais.",
+    "didacticTip": "Ao reescrever parágrafos marcados por opiniões pessoais e expressões absolutas ('ninguém pode errar'), traduza o incômodo pessoal em análise dos mecanismos sociais e digitais do fenômeno.",
+    "practicalExample": "Embora a liberdade de expressão seja alicerce democrático, a cultura do cancelamento no ambiente digital converte divergências em hostilidade coletiva, alimentada pela polarização algorítmica e pela recusa ao diálogo plural."
+  },
+  {
+    "id": "correcao-reestruturacao-14",
+    "topicId": "correcao-reestruturacao",
+    "difficulty": "dificil",
+    "theme": "Desafios para o combate ao trabalho análogo à escravidão no Brasil contemporâneo",
+    "excerpt": "A abolição formal da escravatura no Brasil ocorreu em 1888 com a assinatura da Lei Áurea. Por conseguinte, esse problema histórico deveria ter acabado naquela época, mas infelizmente ainda existem trabalhadores explorados em condições degradantes, mostrando que algumas empresas só pensam em lucro fácil e falta fiscalização adequada.",
+    "prompt": "Identifique a dupla falha presente na segunda frase ('Por conseguinte... falta fiscalização adequada') e qual opção a corrige com rigor:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A Lei Áurea não foi assinada em 1888; corrigir a data para 1891 resolve todas as falhas da introdução.",
+        "wrongExplanation": "A Lei Áurea foi de fato assinada em 13 de maio de 1888; o erro do período é coesivo e estilístico."
+      },
+      {
+        "id": "b",
+        "text": "O conectivo 'Por conseguinte' (conclusivo) contradiz o raciocínio histórico esperado ('Contudo'/'Embora'), e o fechamento recorre a subjetividade ('infelizmente') e simplismo ('só pensam em lucro fácil'). Corrigir para: 'Contudo, a persistência do trabalho análogo à escravidão no país evidencia tanto a impunidade diante da exploração laboral quanto a insuficiência da fiscalização estatal.'"
+      },
+      {
+        "id": "c",
+        "text": "O verbo 'existem' está no plural incorretamente e deveria ser substituído por 'tem muitos trabalhadores'.",
+        "wrongExplanation": "Em 'existem trabalhadores', a concordância plural está perfeita, ao passo que 'tem' impessoal seria informal."
+      },
+      {
+        "id": "d",
+        "text": "O parágrafo deve eliminar toda referência ao período histórico de 1888 para não parecer antigo.",
+        "wrongExplanation": "A alusão à abolição formal em 1888 é um contraste histórico altamente produtivo quando bem conectado à atualidade."
+      },
+      {
+        "id": "e",
+        "text": "Basta substituir 'lucro fácil' por 'ganhar dinheiro rápido' para tornar a frase adequada à norma-padrão.",
+        "wrongExplanation": "'Ganhar dinheiro rápido' é igualmente informal e não corrige o erro do conectivo 'Por conseguinte'."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A transição entre a abolição formal de 1888 e a permanência do trabalho escravo contemporâneo é de oposição ('Contudo'), nunca de conclusão ('Por conseguinte'). A reescrita também elimina 'infelizmente' e 'lucro fácil', consolidando uma tese formal sólida.",
+    "didacticTip": "Ao fazer alusão histórica na introdução, nunca use conectivo conclusivo para apresentar uma contradição atual; use operadores adversativos ou concessivos.",
+    "practicalExample": "Embora a assinatura da Lei Áurea em 1888 tenha extinguido formalmente o regime escravista, a persistência do trabalho análogo à escravidão no Brasil contemporâneo revela a vulnerabilidade socioeconômica de trabalhadores e a fragilidade da fiscalização."
+  },
+  {
+    "id": "correcao-reestruturacao-15",
+    "topicId": "correcao-reestruturacao",
+    "difficulty": "dificil",
+    "theme": "A sub-representação de pessoas negras em cargos de liderança no Brasil",
+    "excerpt": "Embora a população negra represente a maioria dos brasileiros, sua presença em cargos de direção empresarial e institucional permanece reduzida. Essa desigualdade é injusta e reflete o passado escravista, mas também a falta de oportunidades, a discriminação nos processos seletivos, a desigualdade educacional e o racismo estrutural, além de exigir políticas afirmativas urgentes das empresas.",
+    "prompt": "Para transformar esse segundo período sobrecarregado em uma tese clara, coesa e estritamente adequada ao encerramento da introdução, qual reescrita é superior?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Essa realidade injusta mostra que todo mundo tem problemas parecidos no trabalho, embora o passado colonial tenha deixado marcas que só o tempo vai apagar no país.",
+        "wrongExplanation": "Dilui a gravidade do racismo estrutural em generalização vaga ('todo mundo tem problemas parecidos') e fatalismo ('só o tempo vai apagar')."
+      },
+      {
+        "id": "b",
+        "text": "Para resolver isso já, todas as companhias precisam contratar metade de diretores negros até o próximo ano, garantindo justiça social imediata.",
+        "wrongExplanation": "Antecipa meta executiva simplista em vez de formular uma tese analítica sobre as raízes da sub-representação."
+      },
+      {
+        "id": "c",
+        "text": "Essa assimetria decorre, sobretudo, da persistência do racismo estrutural e da reprodução de barreiras educacionais e corporativas que restringem a ascensão profissional da população negra."
+      },
+      {
+        "id": "d",
+        "text": "Logo, existem muitos fatores diferentes como história, escola, preconceito, seleção de RH e políticas corporativas que precisam ser analisados juntos depois.",
+        "wrongExplanation": "Mantém enumeração dispersa de cinco elementos e usa promessa vaga ('analisados juntos depois')."
+      },
+      {
+        "id": "e",
+        "text": "Portanto, percebe-se que a discriminação no trabalho é muito errada e contraria o desejo de igualdade de todos os cidadãos brasileiros atualmente.",
+        "wrongExplanation": "Reduz a tese a um julgamento óbvio ('é muito errada') sem especificar as causas estruturais do problema."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "A reescrita correta condensa a lista excessiva de cinco itens dispersos e a antecipação de medida em dois eixos articulados e abrangentes (racismo estrutural e barreiras educacionais/corporativas), mantendo elegância formal e concisão.",
+    "didacticTip": "Quando sua tese acumular mais de três causas soltas e já tentar propor medidas, sintetize os fatores em dois eixos principais que organizem o argumento.",
+    "practicalExample": "Embora pessoas negras constituam a maioria da população brasileira, sua sub-representação em cargos de liderança ainda é expressiva, reflexo da herança do racismo estrutural e da desigualdade histórica no acesso à qualificação e à ascensão corporativa."
+  }
+]

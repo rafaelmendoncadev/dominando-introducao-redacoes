@@ -1,0 +1,568 @@
+[
+  {
+    "id": "formulacao-tese-01",
+    "topicId": "formulacao-tese",
+    "difficulty": "facil",
+    "theme": "Impactos do uso excessivo das redes sociais na saúde mental juvenil",
+    "excerpt": "Com a popularização das redes sociais, novas formas de comunicação passaram a fazer parte do cotidiano dos jovens brasileiros. Entretanto, o uso excessivo dessas plataformas pode prejudicar a saúde mental dos adolescentes, especialmente devido à comparação social e à busca constante por aprovação.",
+    "prompt": "Qual trecho representa a tese defendida pelo autor?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A popularização das redes sociais.",
+        "wrongExplanation": "Esse trecho apenas contextualiza um fenômeno tecnológico ocorrido na sociedade, sem expressar uma avaliação crítica ou ponto de vista."
+      },
+      {
+        "id": "b",
+        "text": "As novas formas de comunicação.",
+        "wrongExplanation": "Trata-se de uma constatação descritiva do contexto inicial, e não do posicionamento argumentativo central defendido no parágrafo."
+      },
+      {
+        "id": "c",
+        "text": "O uso excessivo das plataformas pode prejudicar a saúde mental dos adolescentes."
+      },
+      {
+        "id": "d",
+        "text": "O cotidiano dos jovens brasileiros.",
+        "wrongExplanation": "Esse fragmento indica apenas o público e o contexto em que o fenômeno ocorre, sem formular nenhum juízo argumentativo."
+      },
+      {
+        "id": "e",
+        "text": "A existência das plataformas digitais.",
+        "wrongExplanation": "A mera menção à existência dessas plataformas é um dado neutro que não revela a defesa de uma ideia ou relação crítica."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "A tese expressa a ideia central defendida pelo autor: após o conectivo adversativo 'Entretanto', o texto afirma criticamente que o uso excessivo das redes prejudica a saúde mental adolescente, apontando ainda causas desse impacto.",
+    "didacticTip": "Procure na introdução a afirmação que pode ser defendida com argumentos e que costuma vir após conectivos de oposição como 'entretanto', 'contudo' ou 'porém'.",
+    "practicalExample": "Embora a internet aproxime pessoas distantes, a superexposição às redes sociais fragiliza o equilíbrio emocional juvenil ao estimular comparações irreais."
+  },
+  {
+    "id": "formulacao-tese-02",
+    "topicId": "formulacao-tese",
+    "difficulty": "facil",
+    "theme": "Desafios da mobilidade sustentável nas cidades",
+    "prompt": "Qual alternativa apresenta uma tese argumentativa bem formulada para o tema 'Mobilidade urbana sustentável no Brasil'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O transporte público existe em várias capitais brasileiras desde o século passado.",
+        "wrongExplanation": "Essa frase traz apenas um fato histórico neutro, sem assumir posicionamento crítico nem explicar causas ou consequências."
+      },
+      {
+        "id": "b",
+        "text": "Eu acho que os ônibus e trens deveriam ser bem mais rápidos e confortáveis hoje.",
+        "wrongExplanation": "O uso da primeira pessoa ('Eu acho') enfraquece a impessoalidade formal e transforma a tese em preferência pessoal vaga."
+      },
+      {
+        "id": "c",
+        "text": "A mobilidade urbana é um assunto muito comentado nos jornais atualmente.",
+        "wrongExplanation": "Afirmar que o assunto é comentado não expressa nenhuma opinião crítica sobre o problema nem orienta a argumentação."
+      },
+      {
+        "id": "d",
+        "text": "A dependência de automóveis individuais e o baixo investimento em modais limpos travam a mobilidade sustentável no Brasil."
+      },
+      {
+        "id": "e",
+        "text": "Bicicletas, metrôs e veículos elétricos são exemplos de meios de locomoção.",
+        "wrongExplanation": "Essa frase limita-se a listar exemplos de transportes, sem formular nenhuma avaliação problematizadora sobre o tema."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "Uma boa tese afirma uma posição clara em terceira pessoa e indica os fatores que sustentam essa visão: aqui, a dependência de carros particulares e a falta de investimento em modais limpos.",
+    "didacticTip": "Teste sua frase de tese perguntando: ela apenas descreve um fato ou apresenta uma relação de causa, crítica ou consequência defensável?",
+    "practicalExample": "Apesar do potencial dos transportes coletivos, a prioridade histórica dada ao automóvel particular perpetua congestionamentos e emissões poluentes nas cidades brasileiras."
+  },
+  {
+    "id": "formulacao-tese-03",
+    "topicId": "formulacao-tese",
+    "difficulty": "facil",
+    "theme": "Importância da preservação da Amazônia",
+    "excerpt": "A Floresta Amazônica abriga uma das maiores biodiversidades do planeta. Ainda assim, o desmatamento ilegal cresce na região. Esse cenário alarmante resulta da fiscalização insuficiente e da busca predatória por lucro imediato em terras públicas.",
+    "prompt": "Qual ideia compõe a tese estruturada no encerramento desse parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O desmatamento na Amazônia é impulsionado pela fiscalização falha e pela exploração econômica predatória."
+      },
+      {
+        "id": "b",
+        "text": "A Floresta Amazônica possui grande variedade de espécies animais e vegetais.",
+        "wrongExplanation": "Essa informação aparece na primeira frase apenas como contextualização geográfica e biológica, não como tese."
+      },
+      {
+        "id": "c",
+        "text": "Todos os moradores da região Norte atuam na preservação ambiental contínua.",
+        "wrongExplanation": "Essa afirmação não aparece no texto nem representa o posicionamento crítico defendido sobre o avanço do desmatamento."
+      },
+      {
+        "id": "d",
+        "text": "A biodiversidade mundial independe da conservação das florestas tropicais.",
+        "wrongExplanation": "O texto não nega a relevância ecológica das florestas; pelo contrário, inicia destacando a biodiversidade amazônica."
+      },
+      {
+        "id": "e",
+        "text": "O crescimento econômico de qualquer país exige a derrubada de áreas nativas.",
+        "wrongExplanation": "O parágrafo critica exatamente a busca predatória por lucro imediato, sem defendê-la como necessidade econômica."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A frase final articula o problema (crescimento do desmatamento ilegal) a duas causas definidas pelo autor (fiscalização insuficiente e exploração predatória), constituindo a tese.",
+    "didacticTip": "Construir a tese indicando duas causas ou dois efeitos do problema facilita o planejamento lógico de toda a redação.",
+    "practicalExample": "Embora a Amazônia seja vital para o equilíbrio climático, o avanço do desmatamento decorre da impunidade ambiental e da grilagem de terras."
+  },
+  {
+    "id": "formulacao-tese-04",
+    "topicId": "formulacao-tese",
+    "difficulty": "facil",
+    "theme": "Desafios do combate ao bullying nas escolas",
+    "excerpt": "O ambiente escolar deve ser um espaço de acolhimento e aprendizagem. Contudo, casos recorrentes de bullying comprometem o desempenho acadêmico e o bem-estar de muitos estudantes. A naturalização da agressividade entre pares e a ausência de mediação pedagógica efetiva perpetuam essa violência.",
+    "prompt": "De que modo o autor formula sua tese no terceiro período do parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Relatando uma briga específica presenciada em uma escola estadual.",
+        "wrongExplanation": "Não há relato pessoal nem episódio particular no texto; o autor analisa causas gerais do fenômeno."
+      },
+      {
+        "id": "b",
+        "text": "Apontando as causas que explicam por que o bullying se mantém no espaço escolar."
+      },
+      {
+        "id": "c",
+        "text": "Definindo a origem da palavra bullying na língua inglesa.",
+        "wrongExplanation": "Nenhuma definição etimológica ou tradução aparece no parágrafo apresentado."
+      },
+      {
+        "id": "d",
+        "text": "Afirmando que o bullying faz parte natural e inevitável da adolescência.",
+        "wrongExplanation": "O autor critica justamente a 'naturalização da agressividade', opondo-se à ideia de que ela seja inevitável."
+      },
+      {
+        "id": "e",
+        "text": "Ignorando o papel da instituição escolar na prevenção dos conflitos.",
+        "wrongExplanation": "Ao citar a ausência de mediação pedagógica efetiva, o autor inclui diretamente a responsabilidade da escola."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A tese explicita dois fatores determinantes para a continuidade do problema (naturalização da violência e falha na mediação pedagógica), oferecendo foco claro para a argumentação.",
+    "didacticTip": "Quando um problema social parece comum, uma ótima tese explica quais práticas culturais e institucionais o mantêm vivo.",
+    "practicalExample": "Embora a escola deva promover convivência saudável, o bullying persiste diante da banalização de ofensas e da escassa escuta socioemocional."
+  },
+  {
+    "id": "formulacao-tese-05",
+    "topicId": "formulacao-tese",
+    "difficulty": "facil",
+    "theme": "Impactos do trabalho infantil no Brasil",
+    "excerpt": "O trabalho infantil viola o direito à infância e à educação garantido pela legislação brasileira. Por esse motivo, milhares de crianças abandonam a sala de aula precocemente.",
+    "prompt": "Se um estudante quiser transformar esse trecho em uma introdução com tese mais completa, o que precisa acrescentar ao final?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uma explicação sobre o que significam as palavras 'infância' e 'escola'.",
+        "wrongExplanation": "Definir palavras básicas e conhecidas não acrescenta valor argumentativo nem constrói posicionamento."
+      },
+      {
+        "id": "b",
+        "text": "A afirmação de que a infância é uma fase muito bonita na vida humana.",
+        "wrongExplanation": "Comentários sentimentais e vagos não funcionam como tese dissertativo-argumentativa."
+      },
+      {
+        "id": "c",
+        "text": "A indicação da idade mínima para aposentadoria de trabalhadores adultos.",
+        "wrongExplanation": "Idade de aposentadoria de adultos foge completamente do recorte do trabalho infantil."
+      },
+      {
+        "id": "d",
+        "text": "Uma expressão em primeira pessoa como 'na minha opinião, isso é muito triste'.",
+        "wrongExplanation": "Inserir primeira pessoa e julgamento emocional informal prejudica a qualidade argumentativa da tese."
+      },
+      {
+        "id": "e",
+        "text": "Os fatores socioeconômicos e culturais que perpetuam a exploração do trabalho infantil no país."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "O trecho já cita a violação legal e uma consequência (evasão), mas fica incompleto como tese por não indicar o que explica a persistência do trabalho infantil, como pobreza familiar e naturalização cultural.",
+    "didacticTip": "Sempre que você notar que sua introdução apenas cita o problema e um efeito, acrescente os fatores que o causam para fortalecer a tese.",
+    "practicalExample": "O trabalho infantil compromete o futuro educacional brasileiro, realidade alimentada pela vulnerabilidade financeira das famílias e pela tolerância social a práticas informais."
+  },
+  {
+    "id": "formulacao-tese-06",
+    "topicId": "formulacao-tese",
+    "difficulty": "intermediario",
+    "theme": "Democratização do acesso à energia limpa",
+    "excerpt": "O Brasil possui grande potencial para gerar energia solar e eólica. Todavia, a transição energética ainda exclui famílias de baixa renda dos benefícios econômicos dessa tecnologia, o que evidencia a necessidade de políticas de incentivo e de ampliação do crédito acessível.",
+    "prompt": "Como a tese desse parágrafo orienta o projeto argumentativo do autor?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Propõe analisar por que a transição energética exclui populações de baixa renda e quais barreiras políticas e financeiras existem."
+      },
+      {
+        "id": "b",
+        "text": "Defende que o Brasil não possui condições climáticas adequadas para fontes renováveis.",
+        "wrongExplanation": "A primeira frase afirma exatamente o oposto: que o país tem grande potencial para energia solar e eólica."
+      },
+      {
+        "id": "c",
+        "text": "Restringe a discussão ao funcionamento físico de painéis fotovoltaicos em laboratórios.",
+        "wrongExplanation": "O texto não aborda física de painéis; trata da desigualdade social e financeira no acesso à energia limpa."
+      },
+      {
+        "id": "d",
+        "text": "Afirma que todas as famílias brasileiras já utilizam energia solar em suas residências.",
+        "wrongExplanation": "O parágrafo problematiza justamente a exclusão das famílias de baixa renda dos benefícios dessa transição."
+      },
+      {
+        "id": "e",
+        "text": "Elimina a perspectiva social do tema ao focar somente em exportação de petróleo.",
+        "wrongExplanation": "Petróleo não é citado no trecho; o foco é exclusivamente social e econômico na transição energética limpa."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A tese articula o potencial natural brasileiro à exclusão socioeconômica, apontando dois caminhos analíticos (incentivos públicos e acesso ao crédito) para explicar essa desigualdade.",
+    "didacticTip": "Uma tese bem formulada deixa evidente qual recorte social do problema será debatido e sob quais dimensões (econômica, política ou cultural).",
+    "practicalExample": "Embora o Brasil disponha de matriz energética privilegiada, o alto custo inicial de sistemas solares restringe a energia limpa às camadas mais ricas."
+  },
+  {
+    "id": "formulacao-tese-07",
+    "topicId": "formulacao-tese",
+    "difficulty": "intermediario",
+    "theme": "Desafios da segurança digital e golpes virtuais",
+    "prompt": "Qual das formulações abaixo confunde 'constatação factual' com 'tese argumentativa'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O crescimento dos golpes virtuais no Brasil decorre da baixa educação digital e da impunidade em fraudes eletrônicas.",
+        "wrongExplanation": "Essa frase apresenta tese argumentativa clara ao vincular o fenômeno a duas causas sociais e institucionais defensáveis."
+      },
+      {
+        "id": "b",
+        "text": "A popularização de transações digitais trouxe praticidade, mas ampliou vulnerabilidades diante da falta de prevenção.",
+        "wrongExplanation": "Essa formulação contrasta benefícios e vulnerabilidades, assumindo postura crítica sobre a falta de prevenção."
+      },
+      {
+        "id": "c",
+        "text": "A proteção de dados na internet exige regulação eficaz, já que o uso indevido de informações favorece fraudes.",
+        "wrongExplanation": "Há posicionamento argumentativo explícito defendendo a necessidade de regulação diante do risco de fraudes."
+      },
+      {
+        "id": "d",
+        "text": "Muitos brasileiros utilizam aplicativos bancários instalados em seus smartphones para pagar contas diariamente."
+      },
+      {
+        "id": "e",
+        "text": "A exclusão informacional torna idosos alvos frequentes de estelionatos digitais pela dificuldade de identificar armadilhas.",
+        "wrongExplanation": "A frase estabelece relação causal argumentativa entre exclusão informacional e vulnerabilidade a golpes."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "Dizer apenas que muitos brasileiros usam aplicativos bancários para pagar contas descreve um hábito cotidiano verificável, sem apresentar problema, crítica nem relação argumentativa.",
+    "didacticTip": "Nunca encerre sua introdução com uma frase que seja apenas um fato óbvio do dia a dia; transforme o fato em ponto de partida para uma análise crítica.",
+    "practicalExample": "Apesar da conveniência dos bancos digitais, o avanço de fraudes virtuais evidencia lacunas na proteção de dados e na orientação dos usuários."
+  },
+  {
+    "id": "formulacao-tese-08",
+    "topicId": "formulacao-tese",
+    "difficulty": "intermediario",
+    "theme": "Valorização do professor na educação básica",
+    "excerpt": "A educação transforma realidades e reduz desigualdades históricas. Apesar disso, a desvalorização da carreira docente no Brasil compromete a qualidade do ensino básico, reflexo de salários pouco atrativos e da sobrecarga enfrentada nas salas de aula.",
+    "prompt": "Quais dois eixos argumentativos são explicitados pela tese desse parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A transformação de realidades e a história da pedagogia no século XIX.",
+        "wrongExplanation": "A história da pedagogia no século XIX não aparece no texto, e a transformação de realidades está apenas na frase inicial."
+      },
+      {
+        "id": "b",
+        "text": "A remuneração insuficiente e a sobrecarga de trabalho dos docentes."
+      },
+      {
+        "id": "c",
+        "text": "A construção de universidades públicas e o aumento de cursos a distância.",
+        "wrongExplanation": "O parágrafo aborda o ensino básico e a carreira docente, sem mencionar universidades ou ensino a distância."
+      },
+      {
+        "id": "d",
+        "text": "A redução de desigualdades no exterior e a falta de livros digitais.",
+        "wrongExplanation": "Nenhum país estrangeiro nem livro digital é citado no parágrafo apresentado."
+      },
+      {
+        "id": "e",
+        "text": "A extinção das escolas rurais e o excesso de férias escolares.",
+        "wrongExplanation": "Escolas rurais e férias escolares não fazem parte das ideias expostas no trecho."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Na expressão 'reflexo de salários pouco atrativos e da sobrecarga enfrentada nas salas de aula', o autor explicita os dois eixos causais da tese sobre a desvalorização docente.",
+    "didacticTip": "Estruture sua tese com dois núcleos bem definidos (como remuneração e condições de trabalho) para manter foco claro em toda a redação.",
+    "practicalExample": "Embora o magistério sustente a formação cidadã, a carreira docente sofre desprestígio no Brasil devido à baixa atratividade salarial e ao desgaste cotidiano."
+  },
+  {
+    "id": "formulacao-tese-09",
+    "topicId": "formulacao-tese",
+    "difficulty": "intermediario",
+    "theme": "Impactos da poluição dos mares por microplásticos",
+    "excerpt": "A presença de microplásticos nos oceanos representa uma ameaça silenciosa ao equilíbrio ambiental e à saúde humana. Contudo, muitas pessoas ainda utilizam sacolas plásticas todos os dias, e por isso esse tema é importante para o mundo todo.",
+    "prompt": "Por que a formulação final da tese nesse parágrafo é considerada frágil para uma redação do 2º ano do Ensino Médio?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque menciona a relação entre microplásticos e saúde humana logo no começo.",
+        "wrongExplanation": "Relacionar microplásticos a ambiente e saúde humana é pertinente; a fraqueza reside no encerramento vago."
+      },
+      {
+        "id": "b",
+        "text": "Porque emprega o conectivo 'Contudo' em um contexto de afirmação positiva.",
+        "wrongExplanation": "Embora o encadeamento entre as duas frases seja fraco, o erro central da tese está em terminar com 'esse tema é importante'."
+      },
+      {
+        "id": "c",
+        "text": "Porque substitui uma causa ou posicionamento específico pelo chavão genérico 'esse tema é importante'."
+      },
+      {
+        "id": "d",
+        "text": "Porque cita sacolas plásticas em vez de analisar exclusivamente motores marítimos.",
+        "wrongExplanation": "O consumo de plásticos descartáveis dialoga com o problema dos microplásticos; o problema é a falta de aprofundamento na tese."
+      },
+      {
+        "id": "e",
+        "text": "Porque apresenta duas linhas inteiras dedicadas apenas a dados químicos.",
+        "wrongExplanation": "Não há dados químicos no parágrafo; trata-se de uma redação curta e genérica no fechamento."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Dizer que 'esse tema é importante para o mundo todo' não apresenta tese argumentativa, pois todo tema de redação já é pressupostamente relevante; falta apontar causas ou implicações críticas.",
+    "didacticTip": "Elimine frases como 'esse assunto é muito importante hoje em dia'; substitua-as pela explicação do porquê o problema persiste.",
+    "practicalExample": "A contaminação marinha por microplásticos ameaça cadeias alimentares inteiras, problema agravado pela produção desenfreada de descartáveis e pela baixa logística de reciclagem."
+  },
+  {
+    "id": "formulacao-tese-10",
+    "topicId": "formulacao-tese",
+    "difficulty": "intermediario",
+    "theme": "Desafios da preservação da cultura popular regional",
+    "excerpt": "Manifestações culturais regionais, como festas folclóricas e artesanato tradicional, preservam a memória coletiva brasileira. Entretanto, a padronização cultural promovida pela indústria de massa e a falta de incentivo público ameaçam a continuidade dessas expressões locais.",
+    "prompt": "Qual característica torna a tese desse parágrafo coerente e defensável?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ela atribui a ameaça à cultura popular a dois processos concretos: massificação cultural e ausência de fomento."
+      },
+      {
+        "id": "b",
+        "text": "Ela afirma que todas as expressões artísticas modernas devem ser proibidas no país.",
+        "wrongExplanation": "O texto critica a padronização que sufoca manifestações locais, mas não prega proibição da arte moderna."
+      },
+      {
+        "id": "c",
+        "text": "Ela transfere o debate brasileiro para tradições medievais de outros continentes.",
+        "wrongExplanation": "O trecho foca explicitamente a memória coletiva brasileira e suas expressões locais."
+      },
+      {
+        "id": "d",
+        "text": "Ela recusa reconhecer qualquer valor histórico nas festas folclóricas e no artesanato.",
+        "wrongExplanation": "A primeira frase afirma exatamente que essas manifestações preservam a memória coletiva brasileira."
+      },
+      {
+        "id": "e",
+        "text": "Ela usa linguagem figurada obscura que oculta o posicionamento do autor.",
+        "wrongExplanation": "A linguagem é direta, clara e formal, deixando o posicionamento plenamente compreensível."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A tese estabelece relação de causa e risco defensável ao apontar duas forças concretas (padronização da indústria cultural e escassez de incentivo público) que enfraquecem a cultura regional.",
+    "didacticTip": "Boas teses evitam culpados abstratos e apontam processos sociais ou econômicos claros que explicam a crise abordada.",
+    "practicalExample": "Ainda que as manifestações regionais fortaleçam a identidade nacional, sua sobrevivência enfrenta entraves diante da mercantilização cultural e do baixo apoio institucional."
+  },
+  {
+    "id": "formulacao-tese-11",
+    "topicId": "formulacao-tese",
+    "difficulty": "intermediario",
+    "theme": "Desafios do combate à solidão na juventude contemporânea",
+    "prompt": "Ao formular uma tese sobre o aumento da solidão entre jovens na era hiperconectada, qual construção evita contradição lógica e afirma um argumento produtivo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Os jovens nunca se comunicam por celular hoje, e isso explica por que ninguém tem amigos presenciais.",
+        "wrongExplanation": "Afirmar que jovens nunca se comunicam por celular contradiz a própria premissa da era hiperconectada."
+      },
+      {
+        "id": "b",
+        "text": "A solidão é um sentimento individual impossível de ser relacionado a transformações sociais ou digitais.",
+        "wrongExplanation": "Negar qualquer relação social ou digital esvazia a possibilidade de argumentar sobre o tema proposto."
+      },
+      {
+        "id": "c",
+        "text": "A hiperconectividade substituiu vínculos presenciais profundos por interações superficiais, ampliando o isolamento emocional juvenil."
+      },
+      {
+        "id": "d",
+        "text": "Todas as pessoas que usam redes sociais sentem exatamente a mesma solidão intensa todos os dias.",
+        "wrongExplanation": "Generalizações absolutas ('todas as pessoas', 'exatamente a mesma') são fáceis de refutar e enfraquecem a credibilidade da tese."
+      },
+      {
+        "id": "e",
+        "text": "A juventude brasileira possui mais acesso à internet do que gerações antigas do século XIX.",
+        "wrongExplanation": "Essa frase constata uma obviedade histórica sem formular tese sobre a solidão juvenil."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "A tese explica o paradoxo do tema (muita conexão digital, mas maior solidão) ao distinguir a quantidade de contatos virtuais da qualidade dos vínculos afetivos presenciais.",
+    "didacticTip": "Em temas paradoxais, use sua tese para explicar a contradição aparente entre duas ideias e evite generalizações absolutas como 'sempre' ou 'todos'.",
+    "practicalExample": "Embora multiplicam-se as conexões digitais, o esvaziamento dos espaços de convivência presencial intensifica a solidão entre adolescentes brasileiros."
+  },
+  {
+    "id": "formulacao-tese-12",
+    "topicId": "formulacao-tese",
+    "difficulty": "dificil",
+    "theme": "Desafios para reduzir a evasão universitária no Brasil",
+    "excerpt": "O ingresso no ensino superior ampliou-se nas últimas décadas no Brasil mediante políticas de acesso. Contudo, a permanência estudantil enfrenta entraves severos, fazendo com que milhares de universitários abandonem seus cursos antes da conclusão devido à necessidade de trabalhar e à insuficiência de assistência estudantil.",
+    "prompt": "Analise a tese formulada nesse parágrafo e indique qual afirmação descreve corretamente sua qualidade argumentativa.",
+    "options": [
+      {
+        "id": "a",
+        "text": "É inconsistente porque confunde expansão do acesso universitário com obrigatoriedade de ensino infantil.",
+        "wrongExplanation": "O texto não menciona ensino infantil; ele distingue claramente políticas de acesso de condições de permanência universitária."
+      },
+      {
+        "id": "b",
+        "text": "É imprecisa porque não escolhe um lado, limitando-se a elogiar as universidades sem apontar problemas.",
+        "wrongExplanation": "O autor critica explicitamente os entraves à permanência estudantil e aponta duas causas claras para a evasão."
+      },
+      {
+        "id": "c",
+        "text": "É sólida porque diferencia ingresso de permanência e vincula a evasão a barreiras financeiras e institucionais."
+      },
+      {
+        "id": "d",
+        "text": "É falha porque utiliza as palavras 'milhares de universitários', tornando o texto informal.",
+        "wrongExplanation": "A expressão 'milhares de universitários' pertence ao registro formal padrão e não compromete a seriedade da tese."
+      },
+      {
+        "id": "e",
+        "text": "É redundante porque repete exatamente a mesma informação nas duas frases do parágrafo.",
+        "wrongExplanation": "A primeira frase aborda o avanço no ingresso, e a segunda apresenta a crise da permanência e suas causas."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Distinguir democratização do acesso (conquista) de garantia de permanência (desafio atual) demonstra maturidade analítica e fundamenta uma tese precisa sobre causas econômicas e institucionais.",
+    "didacticTip": "Quando o tema envolver avanços parciais, mostre o que já melhorou e concentre sua tese no gargalo que ainda impede a efetivação plena do direito.",
+    "practicalExample": "Embora políticas de ingresso tenham democratizado a universidade, a evasão persiste diante da precariedade da assistência estudantil e da pressão laboral."
+  },
+  {
+    "id": "formulacao-tese-13",
+    "topicId": "formulacao-tese",
+    "difficulty": "dificil",
+    "theme": "Impactos da publicidade infantil no consumo",
+    "excerpt": "Crianças estão cada vez mais expostas a conteúdos digitais patrocinados e estratégias persuasivas de marketing. Entretanto, a regulação publicitária é um assunto complexo que envolve empresas, famílias, escolas e o Estado em diferentes esferas.",
+    "prompt": "Por que o encerramento desse parágrafo não constitui uma tese dissertativa eficaz?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque menciona empresas, famílias e Estado, atores que não têm relação com publicidade infantil.",
+        "wrongExplanation": "Esses setores realmente se relacionam ao tema; o erro está na falta de definição de um posicionamento crítico sobre eles."
+      },
+      {
+        "id": "b",
+        "text": "Porque o autor foge de uma tomada de posição clara ao apenas afirmar que o assunto é 'complexo' e envolve vários setores."
+      },
+      {
+        "id": "c",
+        "text": "Porque a primeira frase já responde exaustivamente a todas as perguntas sobre o marketing digital.",
+        "wrongExplanation": "A primeira frase apenas contextualiza a exposição infantil ao marketing, sem apresentar tese argumentativa."
+      },
+      {
+        "id": "d",
+        "text": "Porque utiliza a palavra 'Entretanto' para iniciar uma frase sobre publicidade infantil.",
+        "wrongExplanation": "O problema central não é a conjunção adversativa isolada, e sim a ausência de um argumento assertivo no conteúdo da frase."
+      },
+      {
+        "id": "e",
+        "text": "Porque proíbe implicitamente o uso de qualquer tecnologia educacional pelas crianças.",
+        "wrongExplanation": "O trecho não fala de tecnologia educacional nem defende proibições tecnológicas."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Dizer que um tema 'é complexo' e 'envolve vários setores' soa analítico na aparência, mas evita assumir uma posição crítica clara sobre os efeitos da publicidade ou as falhas na proteção infantil.",
+    "didacticTip": "Evite expressões evasivas como 'é um tema complexo que divide opiniões'; deixe explícita qual consequência negativa ou falha estrutural você vai defender.",
+    "practicalExample": "A exposição infantil a anúncios dissimulados nas redes estimula o consumismo precoce, quadro agravado pela vulnerabilidade cognitiva das crianças e pela fiscalização falha."
+  },
+  {
+    "id": "formulacao-tese-14",
+    "topicId": "formulacao-tese",
+    "difficulty": "dificil",
+    "theme": "Desafios do combate ao desperdício de água tratada",
+    "excerpt": "Apesar da abundância hídrica de certas regiões brasileiras, perdas significativas de água tratada ocorrem diariamente entre a captação e o consumo final. Esse problema decorre da infraestrutura obsoleta nas redes de distribuição e da cultura de uso irresponsável desse recurso essencial.",
+    "prompt": "Considerando a relação entre tese e coerência temática, qual crítica seria injusta ou incorreta sobre esse parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O parágrafo apresenta uma tese objetiva com duas frentes explicativas bem delimitadas.",
+        "wrongExplanation": "Essa afirmação está correta: infraestrutura obsoleta e uso irresponsável formam duas frentes claras da tese."
+      },
+      {
+        "id": "b",
+        "text": "A primeira frase cria um contraste produtivo entre disponibilidade natural e desperdício.",
+        "wrongExplanation": "Essa avaliação também está correta, pois a abundância hídrica contrasta diretamente com a perda de água tratada."
+      },
+      {
+        "id": "c",
+        "text": "A tese articula tanto falhas estruturais do sistema quanto comportamentos sociais cotidianos.",
+        "wrongExplanation": "Essa leitura está correta: combina rede de distribuição (estrutural) e cultura de uso (comportamental)."
+      },
+      {
+        "id": "d",
+        "text": "A introdução está sem tese porque não traz opinião em primeira pessoa nem proposta de multas."
+      },
+      {
+        "id": "e",
+        "text": "O vocabulário utilizado mantém clareza, formalidade e precisão ao tratar do recurso hídrico.",
+        "wrongExplanation": "Essa avaliação é justa e verdadeira: o texto é claro, formal e preciso."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "Afirmar que falta tese por ausência de primeira pessoa ou de propostas de multa é um erro conceitual: a dissertação exige terceira pessoa impessoal e reserva medidas práticas para o encerramento.",
+    "didacticTip": "Não confunda tese forte com uso de 'eu defendo' ou com sugestões de punição; a tese se mostra pela força crítica do diagnóstico apresentado.",
+    "practicalExample": "Embora o Brasil detenha vastas reservas hídricas, o desperdício de água tratada persiste devido a vazamentos em redes antigas e hábitos urbanos pouco sustentáveis."
+  },
+  {
+    "id": "formulacao-tese-15",
+    "topicId": "formulacao-tese",
+    "difficulty": "dificil",
+    "theme": "Desafios da valorização dos povos quilombolas no Brasil",
+    "prompt": "Qual critério distingue rigorosamente uma tese bem formulada de um simples resumo do tema na introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A tese utiliza obrigatoriamente mais de cinco adjetivos elogiosos ao país.",
+        "wrongExplanation": "Excesso de adjetivos elogiosos compromete a objetividade crítica e não caracteriza uma tese argumentativa."
+      },
+      {
+        "id": "b",
+        "text": "A tese assume um ponto de vista crítico e explicita causas ou implicações que exigem comprovação argumentativa."
+      },
+      {
+        "id": "c",
+        "text": "A tese reproduz apenas o enunciado da proposta sem inserir nenhum juízo interpretativo.",
+        "wrongExplanation": "Reproduzir o enunciado sem juízo interpretativo é justamente o erro de resumir ou parafrasear o tema sem tese."
+      },
+      {
+        "id": "d",
+        "text": "A tese evita estabelecer relações de causa e consequência para manter a imparcialidade jornalística.",
+        "wrongExplanation": "Imparcialidade jornalística impede a argumentação; o texto dissertativo-argumentativo depende de relações causais e posicionamento."
+      },
+      {
+        "id": "e",
+        "text": "A tese sempre apresenta uma pergunta sem resposta para estimular a curiosidade do corretor.",
+        "wrongExplanation": "Perguntas abertas sem posicionamento transferem a definição da tese ao leitor em vez de afirmá-la."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Diferentemente de resumir o assunto, formular uma tese significa adotar uma interpretação crítica do problema, indicando causas ou consequências que precisarão ser sustentadas ao longo da redação.",
+    "didacticTip": "Sempre que escrever sua última frase da introdução, confirme se ela afirma algo defensável por argumentos ('por quê' ou 'com que impacto').",
+    "practicalExample": "Apesar do reconhecimento constitucional às comunidades quilombolas, a garantia de seus territórios esbarra na morosidade fundiária e na invisibilidade social histórica."
+  }
+]

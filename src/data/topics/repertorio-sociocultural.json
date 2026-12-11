@@ -1,0 +1,568 @@
+[
+  {
+    "id": "repertorio-sociocultural-01",
+    "topicId": "repertorio-sociocultural",
+    "difficulty": "facil",
+    "theme": "Combate à fome e à insegurança alimentar no Brasil",
+    "prompt": "Em uma introdução de redação dissertativo-argumentativa, o que caracteriza um repertório sociocultural legitimado?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uma referência respaldada em áreas do conhecimento, obras artísticas, legislação ou fatos históricos verificáveis."
+      },
+      {
+        "id": "b",
+        "text": "Qualquer provérbio popular ou opinião pessoal repetida cotidianamente nas redes sociais.",
+        "wrongExplanation": "Provérbios populares e opiniões pessoais sem embasamento pertencem ao senso comum e não configuram repertório sociocultural legitimado."
+      },
+      {
+        "id": "c",
+        "text": "A cópia literal de frases inteiras retiradas dos textos motivadores da proposta de redação.",
+        "wrongExplanation": "Copiar os textos motivadores demonstra falta de repertório próprio e não atende à exigência de mobilização externa de saberes."
+      },
+      {
+        "id": "d",
+        "text": "Um relato inventado sobre um conhecido fictício usado como se fosse uma pesquisa estatística.",
+        "wrongExplanation": "Exemplos inventados e dados fictícios não possuem respaldo científico ou cultural e comprometem a credibilidade argumentativa."
+      },
+      {
+        "id": "e",
+        "text": "Uma afirmação genérica como 'segundo estudos recentes', sem citar fonte, área ou autor reconhecido.",
+        "wrongExplanation": "Fórmulas vagas sem autoria nem instituição verificável tornam a informação imprecisa e sem legitimação."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "Repertório sociocultural legitimado é aquele apoiado em saberes consolidados (filosofia, sociologia, história, literatura, direito, ciência) com fonte ou conceito identificável e verídico.",
+    "didacticTip": "Sempre que abrir a introdução com uma referência externa, certifique-se de que ela pertence a uma área reconhecida do conhecimento e evite fórmulas vagas como 'dizem os especialistas'.",
+    "practicalExample": "No livro 'Quarto de Despejo', Carolina Maria de Jesus registra a dura rotina da fome nas favelas paulistanas. Décadas depois, a insegurança alimentar ainda persiste no Brasil devido à desigualdade socioeconômica e ao encarecimento dos alimentos básicos."
+  },
+  {
+    "id": "repertorio-sociocultural-02",
+    "topicId": "repertorio-sociocultural",
+    "difficulty": "facil",
+    "theme": "Persistência da fome e da pobreza urbana no Brasil",
+    "excerpt": "[REPERTÓRIO INICIAL]. De maneira alarmante, décadas depois, a insegurança alimentar continua a atingir famílias nas periferias brasileiras, sustentada pela concentração de renda e pela fragilidade das redes de proteção social.",
+    "prompt": "Para abrir a introdução acima sobre a persistência da pobreza e da fome nas periferias brasileiras, qual repertório substitui [REPERTÓRIO INICIAL] com maior pertinência temática direta?",
+    "options": [
+      {
+        "id": "a",
+        "text": "As regras do sistema feudal europeu sobre a divisão de terras entre suseranos e vassalos.",
+        "wrongExplanation": "Embora seja um fato histórico real, o feudalismo medieval europeu está distante da realidade urbana e periférica brasileira contemporânea."
+      },
+      {
+        "id": "b",
+        "text": "A obra 'Quarto de Despejo', de Carolina Maria de Jesus, que retrata a marginalização e a fome na cidade de São Paulo."
+      },
+      {
+        "id": "c",
+        "text": "A invenção da imprensa de tipos móveis por Johannes Gutenberg na Alemanha do século XV.",
+        "wrongExplanation": "Esse marco histórico se relaciona à difusão de livros e informação, não à questão da fome e da pobreza urbana."
+      },
+      {
+        "id": "d",
+        "text": "A mitologia grega acerca da criação do labirinto de Creta por Dédalo e Ícaro.",
+        "wrongExplanation": "A narrativa mítica citada não possui conexão conceitual imediata com a vulnerabilidade alimentar nas periferias."
+      },
+      {
+        "id": "e",
+        "text": "A disputa espacial ocorrida entre Estados Unidos e União Soviética durante a Guerra Fria.",
+        "wrongExplanation": "A corrida espacial remete a avanços tecnológicos e geopolíticos, sem ligação direta com a pobreza urbana brasileira."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "O diário publicado por Carolina Maria de Jesus em 1960 aborda diretamente a fome, a exclusão urbana e a desigualdade social no Brasil, dialogando de forma orgânica com o tema.",
+    "didacticTip": "Antes de escolher um livro ou pensador para a introdução, teste se o conflito central da referência corresponde ao núcleo do tema proposto.",
+    "practicalExample": "Em 'Quarto de Despejo', Carolina Maria de Jesus evidencia como a fome condiciona o cotidiano da população periférica. De forma análoga, a insegurança alimentar no Brasil atual decorre da concentração de renda e da fragilidade de redes de proteção social."
+  },
+  {
+    "id": "repertorio-sociocultural-03",
+    "topicId": "repertorio-sociocultural",
+    "difficulty": "facil",
+    "theme": "Desafios da inclusão escolar de estudantes com deficiência",
+    "excerpt": "O filósofo Immanuel Kant afirmou que 'o ser humano é aquilo que a educação faz dele'. No Brasil, o debate sobre a inclusão escolar de pessoas com deficiência cresce a cada ano. Assim, é importante refletir sobre esse tema na sociedade atual.",
+    "prompt": "Qual é a principal falha no uso do repertório sociocultural nessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Immanuel Kant nunca refletiu sobre o papel da educação na formação humana.",
+        "wrongExplanation": "Kant realmente tratou da educação em suas reflexões pedagógicas, sendo essa frase atribuída ao seu pensamento filosófico."
+      },
+      {
+        "id": "b",
+        "text": "O repertório só pode ser colocado no centro do parágrafo, nunca na primeira frase.",
+        "wrongExplanation": "Iniciar a introdução com um repertório é uma das estratégias mais comuns e eficientes na redação dissertativo-argumentativa."
+      },
+      {
+        "id": "c",
+        "text": "A citação é lançada de modo solto, sem ser retomada nem articulada à exclusão de estudantes com deficiência."
+      },
+      {
+        "id": "d",
+        "text": "O trecho utiliza vocabulário excessivamente técnico que impede a compreensão da tese.",
+        "wrongExplanation": "A linguagem é simples e acessível; o problema está na falta de articulação lógica entre a citação e a problematização."
+      },
+      {
+        "id": "e",
+        "text": "Não se deve utilizar o verbo 'afirmou' ao introduzir pensadores iluministas na redação.",
+        "wrongExplanation": "O verbo 'afirmou' é perfeitamente adequado para introduzir falas ou ideias atribuídas a filósofos."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Para que o repertório seja produtivo, ele não pode ficar isolado na primeira frase: é preciso conectá-lo ao problema, mostrando como a falha na inclusão escolar impede a formação defendida por Kant.",
+    "didacticTip": "Nunca encerre o repertório sem uma ponte coesiva explícita (como 'Sob essa ótica' ou 'Contudo, essa máxima não se concretiza quando...') que o ligue à tese.",
+    "practicalExample": "Para Immanuel Kant, o ser humano é aquilo que a educação faz dele. Contudo, a exclusão de estudantes com deficiência revela que esse ideal formativo ainda falha no Brasil pela carência de acessibilidade e formação docente."
+  },
+  {
+    "id": "repertorio-sociocultural-04",
+    "topicId": "repertorio-sociocultural",
+    "difficulty": "facil",
+    "theme": "Garantia do direito à moradia digna nas grandes cidades",
+    "excerpt": "A Constituição Federal de 1988, em seu artigo 6º, assegura a moradia como direito social fundamental. Entretanto, a expansão de ocupações irregulares e o déficit habitacional revelam que essa garantia jurídica ainda não se efetiva para milhões de brasileiros, em razão da especulação imobiliária e da insuficiência de políticas habitacionais.",
+    "prompt": "De que maneira a Constituição Federal de 1988 foi utilizada como repertório nessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Como exemplo de legislação ultrapassada que não menciona direitos sociais básicos.",
+        "wrongExplanation": "O texto afirma exatamente o oposto: que a Constituição garante a moradia como direito social no artigo 6º."
+      },
+      {
+        "id": "b",
+        "text": "Como citação literária metafórica usada para enfeitar a abertura do parágrafo.",
+        "wrongExplanation": "A Constituição é um documento jurídico real, utilizado aqui com função argumentativa concreta, e não como adorno metafórico."
+      },
+      {
+        "id": "c",
+        "text": "Como justificativa para isentar o poder público de responsabilidades sobre habitação.",
+        "wrongExplanation": "Ao mostrar que o direito constitucional não se cumpre na prática, o texto evidencia justamente a lacuna na atuação estatal."
+      },
+      {
+        "id": "d",
+        "text": "Mediante a estratégia de contraste entre o direito garantido na lei e a realidade excludente."
+      },
+      {
+        "id": "e",
+        "text": "De forma improdutiva, pois leis nacionais não servem como repertório sociocultural.",
+        "wrongExplanation": "A Constituição Federal de 1988 e marcos legais reais são repertórios jurídicos legitimados e amplamente produtivos quando articulados à tese."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "O parágrafo contrapõe a previsão constitucional (artigo 6º) à realidade do déficit habitacional utilizando o conector 'Entretanto', tornando o repertório produtivo para fundamentar a crítica.",
+    "didacticTip": "Ao citar a Constituição de 1988 na introdução, evite apenas elogiar a lei; use uma conjunção adversativa ('Contudo', 'Todavia') para evidenciar o abismo entre norma e prática.",
+    "practicalExample": "Embora a Constituição Federal de 1988 reconheça a moradia como direito social no artigo 6º, a realidade urbana brasileira distancia-se desse preceito devido à especulação imobiliária e à omissão estatal."
+  },
+  {
+    "id": "repertorio-sociocultural-05",
+    "topicId": "repertorio-sociocultural",
+    "difficulty": "facil",
+    "theme": "Obsolescência programada e cultura do hiperconsumo",
+    "excerpt": "O sociólogo Zygmunt Bauman cunhou o conceito de 'modernidade líquida' para explicar a fluidez e a descartabilidade das relações e dos objetos na sociedade contemporânea. ______________________.",
+    "prompt": "Qual frase dá continuidade à introdução conectando produtivamente o repertório de Bauman ao tema do hiperconsumo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Por isso, a água potável deve ser preservada por todos os municípios brasileiros nos próximos anos.",
+        "wrongExplanation": "A frase interpreta 'líquida' no sentido literal de água, perdendo o conceito sociológico e fugindo do tema do hiperconsumo."
+      },
+      {
+        "id": "b",
+        "text": "Desse modo, percebe-se que a sociologia estuda apenas problemas antigos sem impacto no Brasil atual.",
+        "wrongExplanation": "Essa continuação nega a relevância do próprio repertório escolhido e não apresenta o tema da redação."
+      },
+      {
+        "id": "c",
+        "text": "Assim, todo produto fabricado hoje em dia tem qualidade superior aos itens produzidos no passado.",
+        "wrongExplanation": "A afirmação contradiz a ideia de descartabilidade e obsolescência programada associada ao tema."
+      },
+      {
+        "id": "d",
+        "text": "Logo, torna-se indispensável que os consumidores comprem apenas marcas nacionais sustentáveis.",
+        "wrongExplanation": "A frase salta diretamente para uma recomendação de consumo sem problematizar o hiperconsumo nem apresentar tese analítica."
+      },
+      {
+        "id": "e",
+        "text": "Sob essa ótica, a cultura do hiperconsumo estimula a substituição acelerada de bens, impulsionada pela obsolescência programada e pela publicidade massiva."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "A opção retoma a noção de descartabilidade própria da 'modernidade líquida' ('Sob essa ótica') e a articula diretamente à tese sobre o hiperconsumo e seus dois fatores motores.",
+    "didacticTip": "Mostre ao leitor exatamente qual palavra ou ideia do repertório se repete no tema atual (por exemplo, ligar 'descartabilidade' a 'substituição acelerada de bens').",
+    "practicalExample": "Para Zygmunt Bauman, a modernidade líquida transforma objetos e vínculos em itens descartáveis. Sob essa ótica, o hiperconsumo contemporâneo consolida-se pela obsolescência programada e pelo apelo publicitário constante."
+  },
+  {
+    "id": "repertorio-sociocultural-06",
+    "topicId": "repertorio-sociocultural",
+    "difficulty": "intermediario",
+    "theme": "Desafios da mobilidade urbana nas metrópoles brasileiras",
+    "excerpt": "O filósofo René Descartes declarou: 'Penso, logo existo'. No Brasil contemporâneo, a precariedade do transporte público nas grandes cidades prejudica o deslocamento diário dos trabalhadores. Tal entrave resulta da priorização histórica do transporte individual e da falta de investimentos em modais coletivos.",
+    "prompt": "Por que o repertório inicial dessa introdução é considerado um exemplo clássico de 'repertório de bolso' (uso forçado)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque a frase cartesiana trata da existência pela razão e não possui relação conceitual com mobilidade urbana."
+      },
+      {
+        "id": "b",
+        "text": "Porque René Descartes é um autor francês, e redações brasileiras só aceitam filósofos nacionais.",
+        "wrongExplanation": "Autores estrangeiros são plenamente aceitos como repertório; o problema está na falta de vínculo temático entre a máxima citada e o transporte público."
+      },
+      {
+        "id": "c",
+        "text": "Porque citações diretas entre aspas são proibidas em parágrafos introdutórios dissertativos.",
+        "wrongExplanation": "Citações diretas curtas e corretas são permitidas, desde que dialoguem de maneira orgânica com o recorte temático."
+      },
+      {
+        "id": "d",
+        "text": "Porque a segunda frase não apresenta o tema completo da mobilidade urbana nas metrópoles.",
+        "wrongExplanation": "A segunda frase delimita adequadamente o problema do transporte público nas grandes cidades; a falha está no repertório inicial desconexo."
+      },
+      {
+        "id": "e",
+        "text": "Porque a tese final falha ao mencionar a priorização histórica do transporte individual.",
+        "wrongExplanation": "A priorização do transporte rodoviário individual é um argumento pertinente para mobilidade urbana e não configura erro."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "'Repertório de bolso' ocorre quando o estudante decora uma citação famosa (como 'Penso, logo existo') e a insere na introdução sem vínculo real com o tema discutido.",
+    "didacticTip": "Se você puder trocar o tema da redação por qualquer outro e a sua citação inicial continuar 'encaixando' da mesma forma genérica, sinal de que é um repertório de bolso.",
+    "practicalExample": "Durante o século XX, a urbanização acelerada brasileira priorizou o modelo rodoviário em detrimento do transporte coletivo. Como reflexo desse processo, a mobilidade urbana nas metrópoles enfrenta hoje gargalos severos ligados à sobrecarga viária e ao subfinanciamento público."
+  },
+  {
+    "id": "repertorio-sociocultural-07",
+    "topicId": "repertorio-sociocultural",
+    "difficulty": "intermediario",
+    "theme": "Prevenção ao bullying e ao cyberbullying nas escolas",
+    "prompt": "Qual das aberturas abaixo apresenta repertório sociocultural legitimado e pertinente, evitando o uso de senso comum disfarçado de repertório?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Desde os tempos das cavernas, os seres humanos sempre gostaram de zombar dos colegas mais frágeis em qualquer grupo social.",
+        "wrongExplanation": "A afirmação recorre a uma generalização a-histórica ('desde os tempos das cavernas') sem respaldo científico ou histórico."
+      },
+      {
+        "id": "b",
+        "text": "De acordo com o Estatuto da Criança e do Adolescente (ECA), é dever da sociedade assegurar a dignidade e proteger jovens contra qualquer forma de violência e opressão."
+      },
+      {
+        "id": "c",
+        "text": "Um famoso ditado popular ensina que 'a palavra tem força', mostrando que ofensas sempre causam tristeza profunda.",
+        "wrongExplanation": "Ditados populares pertencem ao saber informal e não substituem repertório sociocultural legitimado."
+      },
+      {
+        "id": "d",
+        "text": "Segundo uma pesquisa muito comentada na internet, quase todos os jovens já sofreram humilhações virtuais na escola.",
+        "wrongExplanation": "Citar 'uma pesquisa muito comentada na internet' sem fonte, instituição ou dado verificável carece de legitimação."
+      },
+      {
+        "id": "e",
+        "text": "Na atualidade, todos os professores sabem que o respeito é a base da convivência e precisa ser ensinado diariamente.",
+        "wrongExplanation": "Trata-se de uma afirmação genérica de consenso opinativo, sem referência externa a área do conhecimento, lei ou obra."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "O Estatuto da Criança e do Adolescente (Lei nº 8.069/1990) é um marco legal brasileiro real e diretamente pertinente à proteção infantojuvenil contra violências como o bullying e o cyberbullying.",
+    "didacticTip": "Substitua fórmulas vagas ('desde a antiguidade', 'um ditado diz') por leis, obras ou conceitos verificáveis ligados diretamente ao grupo social tratado no tema.",
+    "practicalExample": "O Estatuto da Criança e do Adolescente assegura a proteção integral de jovens contra toda forma de violência e constrangimento. Contudo, o avanço do cyberbullying evidencia a persistência de agressões no ambiente escolar digitalizado."
+  },
+  {
+    "id": "repertorio-sociocultural-08",
+    "topicId": "repertorio-sociocultural",
+    "difficulty": "intermediario",
+    "theme": "Efeitos da hiperconectividade e do esgotamento mental entre jovens",
+    "excerpt": "Em 'Sociedade do Cansaço', o filósofo Byung-Chul Han analisa como a cobrança constante por desempenho e hiperconectividade transforma o indivíduo em explorador de si mesmo, gerando exaustão psíquica. [CONECTOR], o aumento de quadros de ansiedade e esgotamento entre jovens brasileiros evidencia a atualidade desse diagnóstico, agravado pela cultura da produtividade ininterrupta e pela exposição contínua às redes sociais.",
+    "prompt": "Qual expressão substitui [CONECTOR] com maior adequação lógica para tornar produtivo o vínculo entre o repertório e a realidade brasileira?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Em sentido totalmente oposto",
+        "wrongExplanation": "A segunda frase confirma e ilustra o diagnóstico de Byung-Chul Han no contexto brasileiro, não havendo oposição entre os dois períodos."
+      },
+      {
+        "id": "b",
+        "text": "Apesar dessa teoria ultrapassada",
+        "wrongExplanation": "O texto afirma logo depois que o cenário atual 'evidencia a atualidade desse diagnóstico', o que contradiz chamá-la de ultrapassada."
+      },
+      {
+        "id": "c",
+        "text": "Sob essa perspectiva"
+      },
+      {
+        "id": "d",
+        "text": "Em conclusão definitiva",
+        "wrongExplanation": "Não se conclui uma introdução antes mesmo de apresentar o tema e a tese; o conector precisa articular continuidade analítica."
+      },
+      {
+        "id": "e",
+        "text": "De maneira aleatória",
+        "wrongExplanation": "O conector indicaria ausência de relação lógica, contradizendo a articulação entre a obra filosófica e o problema juvenil."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "'Sob essa perspectiva' sinaliza relação de conformidade e continuidade teórica, aplicando diretamente a tese filosófica de Han à análise da realidade juvenil brasileira.",
+    "didacticTip": "Escolha o conector conforme a relação lógica: use 'Sob essa perspectiva' ou 'De modo análogo' quando o repertório confirma o problema; use 'Entretanto' ou 'Contudo' quando ele contrasta com a realidade.",
+    "practicalExample": "Em 'Sociedade do Cansaço', Byung-Chul Han aponta que o excesso de estímulos e metas produz sujeitos exaustos. Sob essa perspectiva, o adoecimento psíquico juvenil no Brasil reflete a pressão por rendimento constante e a hiperexposição digital."
+  },
+  {
+    "id": "repertorio-sociocultural-09",
+    "topicId": "repertorio-sociocultural",
+    "difficulty": "intermediario",
+    "theme": "Combate ao trabalho infantil no Brasil",
+    "prompt": "Em qual introdução há uma distorção conceitual ou atribuição equivocada do repertório sociocultural citado?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Na obra 'Cidadão de Papel', Gilberto Dimenstein destaca o descompasso entre garantias legais e realidade social no Brasil, cenário visível na persistência do trabalho infantil.",
+        "wrongExplanation": "A síntese do conceito central de Gilberto Dimenstein está fiel à obra e aplicada de modo pertinente ao tema."
+      },
+      {
+        "id": "b",
+        "text": "A Declaração Universal dos Direitos Humanos de 1948 estabelece a dignidade e a proteção à infância como princípios fundamentais, frequentemente violados pela exploração laboral precoce.",
+        "wrongExplanation": "A referência à Declaração de 1948 está historicamente correta e articulada com coerência à violação de direitos da infância."
+      },
+      {
+        "id": "c",
+        "text": "Durante a Revolução Industrial do século XVIII, a utilização de mão de obra infantil em fábricas britânicas evidenciou a precarização do trabalho sem regulação protetiva.",
+        "wrongExplanation": "O emprego do trabalho infantil nas fábricas da Primeira Revolução Industrial é um fato histórico verídico e bem contextualizado."
+      },
+      {
+        "id": "d",
+        "text": "O pedagogo Paulo Freire defendia que crianças pobres devem abandonar a escola cedo para trabalhar nas fábricas e aprender a realidade prática antes da alfabetização."
+      },
+      {
+        "id": "e",
+        "text": "O Estatuto da Criança e do Adolescente proíbe o trabalho infantil e assegura o direito prioritário à educação e ao desenvolvimento pleno.",
+        "wrongExplanation": "A referência ao ECA está correta e dialoga diretamente com a proteção integral contra o trabalho precoce."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "Paulo Freire defendia exatamente o oposto: a educação emancipadora e a leitura crítica do mundo como direito inalienável, nunca o abandono escolar pelo trabalho infantil.",
+    "didacticTip": "Nunca force um autor conhecido a dizer o contrário de sua teoria apenas para justificar um argumento; respeite o sentido original do conceito mobilizado.",
+    "practicalExample": "Para Paulo Freire, a educação deve promover a autonomia e a leitura crítica do mundo. Contudo, a persistência do trabalho infantil no Brasil interrompe essa trajetória formativa ao impor a subsistência imediata antes da escolarização."
+  },
+  {
+    "id": "repertorio-sociocultural-10",
+    "topicId": "repertorio-sociocultural",
+    "difficulty": "intermediario",
+    "theme": "Desigualdade no acesso ao saneamento básico no Brasil",
+    "excerpt": "Em 'Cidadão de Papel', o jornalista Gilberto Dimenstein analisa que o Brasil dispõe de leis avançadas, mas falha na efetivação concreta dos direitos para parcelas vulneráveis da população.",
+    "prompt": "Qual frase continua melhor esse repertório para fechar uma introdução sobre a desigualdade no acesso ao saneamento básico?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Isso prova que o Brasil não precisa aprovar nenhuma nova lei sobre meio ambiente ou saúde pública.",
+        "wrongExplanation": "A frase desvia o foco para a desnecessidade de leis e não aborda a desigualdade no saneamento básico nem os argumentos."
+      },
+      {
+        "id": "b",
+        "text": "Por essa razão, os jornalistas brasileiros escrevem muitos livros importantes sobre problemas urbanos.",
+        "wrongExplanation": "O comentário foca a profissão do autor citado em vez de aplicar o conceito à problemática do saneamento."
+      },
+      {
+        "id": "c",
+        "text": "Contudo, o saneamento básico já alcança todas as residências brasileiras de forma igualitária e satisfatória.",
+        "wrongExplanation": "A afirmação nega o próprio problema proposto pelo tema da redação e contradiz a realidade social."
+      },
+      {
+        "id": "d",
+        "text": "Desse modo, torna-se fundamental ler obras literárias nacionais durante o Ensino Médio.",
+        "wrongExplanation": "A conclusão foge completamente do tema do saneamento básico, tratando apenas da importância da leitura."
+      },
+      {
+        "id": "e",
+        "text": "Essa realidade manifesta-se na falta de acesso universal ao saneamento básico, perpetuada pela negligência estatal nas periferias e pela histórica desigualdade socioespacial."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "A continuação aplica o conceito de 'cidadania de papel' diretamente à exclusão no saneamento básico e antecipa dois eixos claros: negligência estatal e desigualdade socioespacial.",
+    "didacticTip": "Após apresentar o conceito do autor, use expressões como 'Essa realidade manifesta-se em...' para pousar o repertório diretamente no tema brasileiro.",
+    "practicalExample": "Em 'Cidadão de Papel', Gilberto Dimenstein evidencia o abismo entre a letra da lei e a prática cotidiana. Essa realidade manifesta-se na exclusão do saneamento básico, decorrente da negligência estatal e da segregação socioespacial."
+  },
+  {
+    "id": "repertorio-sociocultural-11",
+    "topicId": "repertorio-sociocultural",
+    "difficulty": "intermediario",
+    "theme": "Desafios do acesso à água potável e combate à desigualdade regional",
+    "excerpt": "No romance 'Vidas Secas', de Graciliano Ramos, a família de Fabiano enfrenta a aridez do sertão e o silenciamento social impostos pela vulnerabilidade extrema. Embora a obra pertença ao século XX, o acesso desigual à água potável ainda compromete a dignidade de populações rurais e periféricas no Brasil contemporâneo, devido à infraestrutura hídrica insuficiente e à má gestão dos recursos naturais.",
+    "prompt": "Como a obra literária 'Vidas Secas' atua estrategicamente na construção dessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Como paralelismo histórico-literário que evidencia a permanência da vulnerabilidade hídrica e social no país."
+      },
+      {
+        "id": "b",
+        "text": "Como resumo detalhado do enredo do romance para comprovar leitura obrigatória de vestibular.",
+        "wrongExplanation": "O trecho não resume capítulos do livro; cita apenas seu núcleo temático em uma frase para iluminar o problema atual."
+      },
+      {
+        "id": "c",
+        "text": "Como prova de que a escassez de água atinge exclusivamente a população da região Sudeste.",
+        "wrongExplanation": "O romance retrata o sertão nordestino, e a introdução amplia a crítica atual para populações rurais e periféricas sem restringir ao Sudeste."
+      },
+      {
+        "id": "d",
+        "text": "Como recurso estilístico dispensável, já que obras de ficção não possuem valor argumentativo.",
+        "wrongExplanation": "Obras literárias canônicas são repertórios socioculturais legitimados e muito valorizados quando articuladas criticamente ao tema."
+      },
+      {
+        "id": "e",
+        "text": "Como contraponto otimista para demonstrar que a seca foi totalmente superada nas últimas décadas.",
+        "wrongExplanation": "A introdução utiliza 'Embora' para mostrar justamente que a vulnerabilidade hídrica retratada na obra ainda persiste hoje."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A referência literária estabelece uma ponte temporal produtiva entre a ficção regionalista de Graciliano Ramos e a persistência contemporânea da desigualdade no acesso à água.",
+    "didacticTip": "Ao usar um livro ou filme na introdução, cite apenas o elemento central da obra em uma frase curta e passe logo para a realidade atual.",
+    "practicalExample": "Em 'Vidas Secas', Graciliano Ramos retrata como a escassez hídrica acentua a marginalização social. De modo análogo, a desigualdade no acesso à água potável persiste hoje pela precariedade de infraestrutura e pela gestão ineficiente dos recursos."
+  },
+  {
+    "id": "repertorio-sociocultural-12",
+    "topicId": "repertorio-sociocultural",
+    "difficulty": "dificil",
+    "theme": "Vigilância digital e proteção de dados pessoais",
+    "prompt": "Qual das introduções abaixo cumpre simultaneamente os três critérios de qualidade do repertório sociocultural: legitimidade, pertinência temática e uso produtivo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Na canção infantil 'Atirei o pau no gato', percebe-se a violência histórica. Portanto, o vazamento de dados pessoais na internet é um problema grave no Brasil atual.",
+        "wrongExplanation": "O repertório não tem pertinência temática com vigilância digital nem estabelece articulação produtiva com a tese."
+      },
+      {
+        "id": "b",
+        "text": "No romance '1984', George Orwell imagina um Estado que vigia constantemente os cidadãos. De forma análoga, a coleta abusiva de dados pessoais no ambiente digital brasileiro ameaça a privacidade, favorecida pela opacidade algorítmica e pela baixa educação digital."
+      },
+      {
+        "id": "c",
+        "text": "De acordo com vários sites confiáveis da internet, a privacidade digital desapareceu completamente nos últimos anos, motivo pelo qual todos os aplicativos devem ser proibidos.",
+        "wrongExplanation": "Não há repertório legitimado ('vários sites confiáveis'), além de apresentar conclusão exagerada e sem argumentos."
+      },
+      {
+        "id": "d",
+        "text": "O escritor George Orwell publicou o clássico romance '1984' após a Segunda Guerra Mundial. No Brasil, o uso de celulares aumentou muito nos últimos anos em todas as faixas etárias.",
+        "wrongExplanation": "Embora '1984' seja legitimado e pertinente ao tema de vigilância, o texto não explicita o conceito da obra nem o articula à proteção de dados."
+      },
+      {
+        "id": "e",
+        "text": "Segundo um filosofo anônimo do século XXI, quem não protege suas senhas acaba perdendo sua liberdade. Assim, a internet exige cuidado constante dos usuários.",
+        "wrongExplanation": "A referência a um 'filósofo anônimo' carece de legitimação e o fechamento permanece superficial."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A alternativa mobiliza uma obra literária reconhecida (legitimidade), centrada em vigilância e controle (pertinência), e aplica a analogia diretamente à coleta abusiva de dados e a dois argumentos claros (produtividade).",
+    "didacticTip": "Verifique seu repertório em três etapas: ele tem fonte reconhecida? dialoga com o núcleo do tema? foi explicitamente conectado à sua tese?",
+    "practicalExample": "Em '1984', George Orwell retrata uma sociedade submetida à vigilância permanente. De maneira semelhante, a exploração comercial de dados pessoais na rede vulnerabiliza a privacidade cidadã devido à opacidade das plataformas e à lacuna na educação digital."
+  },
+  {
+    "id": "repertorio-sociocultural-13",
+    "topicId": "repertorio-sociocultural",
+    "difficulty": "dificil",
+    "theme": "Políticas de preservação do patrimônio histórico e cultural brasileiro",
+    "excerpt": "Para a filósofa Hannah Arendt, a preservação do espaço público compartilhado é fundamental para a continuidade da memória coletiva e da cidadania. Entretanto, no Brasil contemporâneo, a degradação do patrimônio histórico decorre do fato de que prédios antigos atrapalham a modernização das cidades e deveriam ser substituídos por centros comerciais.",
+    "prompt": "Qual inconsistência compromete a relação entre o repertório sociocultural e a tese nesse parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hannah Arendt não é uma autora reconhecida para fundamentar discussões sobre espaço público.",
+        "wrongExplanation": "Hannah Arendt é uma das principais pensadoras políticas do século XX justamente sobre esfera pública e mundo comum."
+      },
+      {
+        "id": "b",
+        "text": "A palavra 'Entretanto' não pode ser usada para ligar uma ideia filosófica à realidade brasileira.",
+        "wrongExplanation": "O conector 'Entretanto' funciona perfeitamente para contrapor teoria e realidade; o erro está no conteúdo da tese defendida."
+      },
+      {
+        "id": "c",
+        "text": "A tese adota postura contrária à preservação, contradizendo o repertório de abertura e o próprio direcionamento do tema."
+      },
+      {
+        "id": "d",
+        "text": "A introdução erra por não informar o número de museus existentes nas capitais brasileiras.",
+        "wrongExplanation": "Estatísticas exatas não são obrigatórias na introdução quando o repertório filosófico é bem articulado."
+      },
+      {
+        "id": "e",
+        "text": "O conceito de memória coletiva não possui nenhuma afinidade com patrimônio histórico e cultural.",
+        "wrongExplanation": "Patrimônio histórico e memória coletiva são conceitos intimamente ligados; a contradição está em defender a destruição de prédios antigos."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Após abrir com Arendt valorizando a preservação do espaço compartilhado e da memória, a segunda frase defende que prédios antigos atrapalham e devem ser derrubados, gerando incoerência argumentativa e contradição com o próprio repertório.",
+    "didacticTip": "Cuide para que a sua tese e os argumentos anunciados estejam alinhados à lógica ética e dissertativa construída pelo repertório de abertura.",
+    "practicalExample": "Para Hannah Arendt, o cuidado com o espaço público preserva a memória coletiva. Contudo, o abandono do patrimônio histórico brasileiro evidencia a negligência com esse legado, agravada pelo subfinanciamento cultural e pela especulação imobiliária."
+  },
+  {
+    "id": "repertorio-sociocultural-14",
+    "topicId": "repertorio-sociocultural",
+    "difficulty": "dificil",
+    "theme": "Alienação pelo entretenimento digital e consumo passivo de informações",
+    "excerpt": "Na distopia 'Admirável Mundo Novo', de Aldous Huxley, a população é mantida em estado de passividade não pela censura violenta, mas pelo excesso de estímulos prazerosos e distrações contínuas. Ao transportar essa reflexão para a era dos vídeos curtos e algoritmos de recomendação, nota-se que a sobrecarga de entretenimento imediato fragiliza a atenção crítica, impulsionada pelo design viciante das plataformas e pela escassez de letramento midiático.",
+    "prompt": "Qual avaliação descreve com maior rigor o funcionamento do repertório sociocultural nessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O repertório falha porque 'Admirável Mundo Novo' trata exclusivamente de engenharia genética, sem relação com distração.",
+        "wrongExplanation": "Além da manipulação biológica, a obra de Huxley tem como eixo central justamente o controle social pelo prazer contínuo e pela alienação via entretenimento."
+      },
+      {
+        "id": "b",
+        "text": "A introdução compara livros de ficção com redes sociais reais, o que invalida a objetividade do gênero dissertativo.",
+        "wrongExplanation": "Analogias entre ficção distópica e fenômenos contemporâneos são estratégias reconhecidas e eficazes em textos dissertativo-argumentativos."
+      },
+      {
+        "id": "c",
+        "text": "O texto não articula o repertório à tese, pois deixa de mencionar os dois fatores que explicam o problema.",
+        "wrongExplanation": "O trecho encerra explicitando dois fatores claros: o design viciante das plataformas e a escassez de letramento midiático."
+      },
+      {
+        "id": "d",
+        "text": "O parágrafo emprega o conceito central da obra de Huxley de forma fiel e produtiva para iluminar os impactos contemporâneos do entretenimento algorítmico."
+      },
+      {
+        "id": "e",
+        "text": "A referência literária está deslocada porque não menciona censura estatal nem leis brasileiras.",
+        "wrongExplanation": "A própria obra destaca o controle pelo excesso de estímulos em vez da censura explícita, tornando a analogia ainda mais precisa para o tema."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "O autor sintetiza com fidelidade a distinção central de Huxley (controle pelo excesso de prazer e distração) e a projeta produtivamente sobre a dinâmica dos algoritmos atuais e seus dois eixos causais.",
+    "didacticTip": "Distopias literárias como 'Admirável Mundo Novo' e '1984' rendem excelentes introduções quando você destaca o mecanismo exato de controle da obra e mostra seu paralelo atual.",
+    "practicalExample": "Em 'Admirável Mundo Novo', Aldous Huxley retrata uma sociedade anestesiada pelo excesso de distrações. De modo semelhante, a hegemonia dos algoritmos de entretenimento imediato reduz o senso crítico, alimentada pela captura comercial da atenção e pela fragilidade da educação midiática."
+  },
+  {
+    "id": "repertorio-sociocultural-15",
+    "topicId": "repertorio-sociocultural",
+    "difficulty": "dificil",
+    "theme": "Valorização das comunidades tradicionais e povos originários no Brasil",
+    "excerpt": "De acordo com o texto de apoio da prova, existem comunidades tradicionais em diferentes biomas brasileiros que sofrem ameaças territoriais. Essa situação é grave e precisa ser enfrentada pelo país.",
+    "prompt": "Para aprimorar o rascunho acima em uma introdução sobre a proteção às comunidades tradicionais no Brasil, qual escolha substitui a mera paráfrase dos textos motivadores por um repertório sociocultural próprio?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reescrever com sinônimos um gráfico estatístico presente na coletânea da prova sem citar nenhuma fonte externa.",
+        "wrongExplanation": "Parafrasear dados da própria coletânea não acrescenta repertório sociocultural externo nem demonstra bagagem própria."
+      },
+      {
+        "id": "b",
+        "text": "Repetir a definição de comunidade tradicional retirada do primeiro texto de apoio mudando apenas a ordem das palavras.",
+        "wrongExplanation": "Mudar a ordem das palavras de um texto de apoio continua sendo paráfrase da coletânea, e não repertório externo."
+      },
+      {
+        "id": "c",
+        "text": "Inventar um percentual numérico alto sobre conflitos agrários para causar impacto emocional no início do parágrafo.",
+        "wrongExplanation": "Inventar estatísticas é uma falha grave que compromete a veracidade e a legitimidade do texto."
+      },
+      {
+        "id": "d",
+        "text": "Abrir a introdução com uma frase genérica afirmando que 'a mídia mostra todos os dias o sofrimento desses povos'.",
+        "wrongExplanation": "Referências vagas à 'mídia' sem fonte, obra ou conceito específico não constituem repertório legitimado."
+      },
+      {
+        "id": "e",
+        "text": "Mobilizar os artigos da Constituição Federal de 1988 que reconhecem a organização social e os direitos originários dos povos indígenas e relacioná-los às ameaças atuais."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "Trazer uma referência constitucional externa verificável (o reconhecimento constitucional dos direitos originários e da diversidade cultural na CF/1988) e articulá-la à tese configura repertório próprio e produtivo.",
+    "didacticTip": "Use os textos motivadores apenas para compreender o recorte do tema; na hora de fundamentar a abertura da introdução, busque referências do seu próprio repertório histórico, jurídico ou cultural.",
+    "practicalExample": "A Constituição Federal de 1988 reconhece a organização social, os costumes e os direitos originários dos povos indígenas sobre suas terras. Contudo, a proteção às comunidades tradicionais ainda enfrenta entraves no Brasil devido à morosidade na demarcação territorial e ao avanço de atividades ilegais."
+  }
+]

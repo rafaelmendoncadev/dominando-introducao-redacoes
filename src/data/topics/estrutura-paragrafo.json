@@ -1,0 +1,569 @@
+[
+  {
+    "id": "estrutura-paragrafo-01",
+    "topicId": "estrutura-paragrafo",
+    "difficulty": "facil",
+    "theme": "Desperdício de alimentos no Brasil",
+    "prompt": "Qual sequência representa a organização estrutural mais equilibrada e clássica de um parágrafo introdutório dissertativo-argumentativo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tese inicial sem contexto, seguida apenas por exemplos históricos soltos.",
+        "wrongExplanation": "Iniciar sem contexto e encerrar com exemplos soltos rompe a progressão lógica e deixa o fechamento da introdução sem tese."
+      },
+      {
+        "id": "b",
+        "text": "Contextualização do assunto, apresentação delimitada do tema e formulação da tese."
+      },
+      {
+        "id": "c",
+        "text": "Listagem de causas sem apresentar o tema, seguida de resumo final da redação.",
+        "wrongExplanation": "O leitor precisa primeiro entender qual é o tema tratado; além disso, o resumo final da redação pertence ao encerramento."
+      },
+      {
+        "id": "d",
+        "text": "Apenas um período extenso com cinco vírgulas e sem conectivos entre ideias.",
+        "wrongExplanation": "Um único período longo e sem conectivos dificulta a leitura, prejudica a clareza sintática e compromete a divisão funcional das partes."
+      },
+      {
+        "id": "e",
+        "text": "Citação isolada de um autor, sem ligação com o problema proposto na redação.",
+        "wrongExplanation": "Uma citação desconectada do problema não constrói estrutura introdutória funcional, pois falta a ponte para o tema e a tese."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A estrutura clássica em três movimentos (contextualização, apresentação/delimitação do tema e tese) garante progressão lógica do geral para o específico.",
+    "didacticTip": "Planeje sua introdução em três frases conectadas: uma para situar, uma para focalizar o tema e outra para defender sua tese.",
+    "practicalExample": "Embora o alimento seja essencial à dignidade humana, o desperdício atinge índices alarmantes no Brasil, problema agravado por falhas logísticas e hábitos de consumo."
+  },
+  {
+    "id": "estrutura-paragrafo-02",
+    "topicId": "estrutura-paragrafo",
+    "difficulty": "facil",
+    "theme": "Impactos do cyberbullying entre adolescentes",
+    "excerpt": "A popularização da internet transformou as relações sociais na juventude. (1) Nesse contexto, o cyberbullying consolidou-se como grave forma de violência psicológica entre estudantes brasileiros. (2) Esse fenômeno decorre tanto da sensação de anonimato nas redes quanto da baixa mediação educativa sobre convivência digital. (3)",
+    "prompt": "Na estrutura do parágrafo apresentado, qual função o segmento (2) desempenha entre as frases (1) e (3)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Retoma um período histórico antigo sem relação com a internet.",
+        "wrongExplanation": "O segmento (2) trata diretamente do cyberbullying no contexto digital atual, não de um período histórico antigo."
+      },
+      {
+        "id": "b",
+        "text": "Apresenta uma tese desconectada do assunto mencionado na primeira frase.",
+        "wrongExplanation": "A tese aparece no segmento (3), e o segmento (2) estabelece justamente a ligação coerente entre o contexto e essa tese."
+      },
+      {
+        "id": "c",
+        "text": "Delimita o problema específico do cyberbullying dentro do cenário digital apresentado."
+      },
+      {
+        "id": "d",
+        "text": "Encerra o parágrafo propondo punições judiciais para agressores virtuais.",
+        "wrongExplanation": "O segmento (2) não encerra o parágrafo nem propõe punições; ele apenas focaliza o tema específico da violência virtual."
+      },
+      {
+        "id": "e",
+        "text": "Repete palavra por palavra a informação já exposta no segmento (1).",
+        "wrongExplanation": "O segmento (1) aborda relações sociais na internet de modo amplo, enquanto o (2) especifica o problema do cyberbullying."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "O segundo período faz a ponte entre a contextualização ampla (relações sociais na internet) e a tese (causas do problema), delimitando exatamente o foco temático.",
+    "didacticTip": "Use o segundo período da introdução para ligar seu repertório inicial ao problema exato pedido pelo tema.",
+    "practicalExample": "As redes sociais ampliaram o alcance comunicativo juvenil. Nesse ambiente, o cyberbullying cresce em razão da impunidade virtual e da falta de orientação ética."
+  },
+  {
+    "id": "estrutura-paragrafo-03",
+    "topicId": "estrutura-paragrafo",
+    "difficulty": "facil",
+    "theme": "Acesso à água potável em regiões periféricas",
+    "excerpt": "A água potável é indispensável para a vida. No Brasil, muitas regiões sofrem sem acesso regular a esse recurso. Isso é ruim para a saúde. O problema precisa melhorar logo. A desigualdade social agrava esse quadro.",
+    "prompt": "Qual problema estrutural compromete a qualidade desse parágrafo introdutório?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uso de frases longas demais que ultrapassam dez linhas de texto.",
+        "wrongExplanation": "O parágrafo possui frases muito curtas e simples, não períodos longos e complexos."
+      },
+      {
+        "id": "b",
+        "text": "Presença de vocabulário técnico incompreensível para leitores escolares.",
+        "wrongExplanation": "As palavras usadas são extremamente simples e cotidianas, sem qualquer termo técnico complexo."
+      },
+      {
+        "id": "c",
+        "text": "Fuga total do tema por mencionar a falta de acesso à água no Brasil.",
+        "wrongExplanation": "O assunto tratado corresponde ao tema da água potável; a falha é de construção estrutural e coesiva."
+      },
+      {
+        "id": "d",
+        "text": "Segmentação excessiva em frases curtas e desconectadas, prejudicando a fluidez e a coesão."
+      },
+      {
+        "id": "e",
+        "text": "Inclusão de uma citação filosófica extensa antes da apresentação do problema.",
+        "wrongExplanation": "Não há nenhuma citação filosófica no parágrafo apresentado."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "Cinco períodos muito curtos sem conectivos adequados deixam o parágrafo fragmentado ('picotado') e enfraquecem a articulação lógica entre contexto, tema e tese.",
+    "didacticTip": "Evite parágrafos compostos por várias frases isoladas de poucas palavras; integre ideias relacionadas com conectivos de causa, oposição ou consequência.",
+    "practicalExample": "Embora a água potável seja essencial à saúde, milhões de brasileiros ainda enfrentam desabastecimento regular devido à desigualdade socioespacial."
+  },
+  {
+    "id": "estrutura-paragrafo-04",
+    "topicId": "estrutura-paragrafo",
+    "difficulty": "facil",
+    "theme": "Desafios da mobilidade para pessoas com deficiência",
+    "excerpt": "Embora a acessibilidade seja garantida por normas brasileiras, calçadas irregulares e transportes públicos sem adaptação ainda dificultam a locomoção de pessoas com deficiência nas cidades, cenário mantido pela falta de fiscalização urbana e pela baixa priorização de projetos inclusivos.",
+    "prompt": "Embora esse parágrafo apresente bom conteúdo, qual melhoria estrutural tornaria sua leitura mais clara e organizada?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Segmentá-lo em dois ou três períodos bem articulados para equilibrar contexto, tema e tese."
+      },
+      {
+        "id": "b",
+        "text": "Retirar todas as vírgulas para transformar o texto em uma frase direta.",
+        "wrongExplanation": "Remover vírgulas de um período longo violaria a pontuação da norma padrão e tornaria a leitura ainda mais confusa."
+      },
+      {
+        "id": "c",
+        "text": "Eliminar a referência à falta de fiscalização para encurtar o parágrafo pela metade.",
+        "wrongExplanation": "A referência à falta de fiscalização compõe a tese causal e enriquece o parágrafo; o ajuste necessário é de segmentação."
+      },
+      {
+        "id": "d",
+        "text": "Substituir o parágrafo por uma lista com marcadores de cada obstáculo urbano.",
+        "wrongExplanation": "Listas com marcadores quebram a estrutura contínua de prosa exigida na redação dissertativo-argumentativa."
+      },
+      {
+        "id": "e",
+        "text": "Acrescentar mais três orações subordinadas no mesmo período antes do ponto final.",
+        "wrongExplanation": "Adicionar mais orações ao mesmo período ampliaria o cansaço sintático em vez de organizar melhor as partes."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "Escrever toda a introdução em um único período longo sobrecarrega a leitura; dividi-la em dois ou três períodos distintos dá ritmo e destaca cada etapa estrutural.",
+    "didacticTip": "Se sua introdução inteira tiver apenas um ponto final, divida-a em dois ou três períodos para separar contexto, tema e tese.",
+    "practicalExample": "A legislação brasileira assegura o direito à acessibilidade urbana. Contudo, pessoas com deficiência ainda enfrentam barreiras cotidianas devido à omissão fiscalizatória."
+  },
+  {
+    "id": "estrutura-paragrafo-05",
+    "topicId": "estrutura-paragrafo",
+    "difficulty": "facil",
+    "theme": "Violência contra a mulher na sociedade brasileira",
+    "excerpt": "Em 1988, a Constituição Federal estabeleceu a igualdade de direitos entre homens e mulheres no Brasil. Apesar desse avanço jurídico, os altos índices de violência contra a mulher revelam uma persistente ferida social. Esse problema se sustenta tanto pela herança cultural patriarcal quanto pela subnotificação causada pelo medo de retaliações.",
+    "prompt": "Como estão distribuídas as três partes estruturais desse parágrafo introdutório?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1ª frase: tese; 2ª frase: conclusão; 3ª frase: repertório jurídico.",
+        "wrongExplanation": "A ordem está invertida nessa alternativa: o repertório jurídico abre o parágrafo na 1ª frase, não na 3ª."
+      },
+      {
+        "id": "b",
+        "text": "1ª frase: argumento secundário; 2ª frase: argumento principal; 3ª frase: título.",
+        "wrongExplanation": "A introdução não termina com título nem organiza argumentos desenvolvidos em sequência sem tese."
+      },
+      {
+        "id": "c",
+        "text": "1ª frase: tema delimitado; 2ª frase: repertório cultural; 3ª frase: recomendação prática.",
+        "wrongExplanation": "A 1ª frase traz o marco constitucional e a 3ª apresenta as causas que sustentam a tese, não uma recomendação prática."
+      },
+      {
+        "id": "d",
+        "text": "1ª frase: definição lexical; 2ª frase: tese; 3ª frase: exemplo narrativo.",
+        "wrongExplanation": "Não há definição de dicionário na 1ª frase nem narrativa na 3ª; há progressão lógica até a tese causal."
+      },
+      {
+        "id": "e",
+        "text": "1ª frase: contextualização jurídica; 2ª frase: apresentação do problema; 3ª frase: tese."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "A primeira frase traz o repertório constitucional, a segunda apresenta a contradição com a violência real (delimitação do tema) e a terceira formula a tese com dois fatores causais.",
+    "didacticTip": "Mantenha a tese preferencialmente no fechamento da introdução, pois essa posição cria gancho natural para a continuação do texto.",
+    "practicalExample": "Embora a igualdade de gênero seja garantida constitucionalmente, a violência contra a mulher persiste diante de padrões patriarcais e do receio de denunciar."
+  },
+  {
+    "id": "estrutura-paragrafo-06",
+    "topicId": "estrutura-paragrafo",
+    "difficulty": "intermediario",
+    "theme": "Poluição plástica nos oceanos e rios",
+    "excerpt": "O plástico revolucionou a indústria moderna por sua praticidade e baixo custo. Contudo, o descarte inadequado desse material provoca graves danos aos ecossistemas aquáticos brasileiros. Diante disso, a degradação de rios e oceanos decorre do consumo descartável exacerbado e da baixa eficiência da coleta seletiva.",
+    "prompt": "Qual recurso estrutural garante a progressão lógica entre o primeiro e o segundo período desse parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A repetição exata da palavra 'praticidade' no início da segunda frase.",
+        "wrongExplanation": "A palavra 'praticidade' não é repetida na segunda frase; a ligação ocorre por contraste argumentativo."
+      },
+      {
+        "id": "b",
+        "text": "A mudança brusca de assunto, passando da indústria para a alimentação humana.",
+        "wrongExplanation": "O texto não muda para alimentação humana; ele permanece focado no plástico e em seu impacto ambiental."
+      },
+      {
+        "id": "c",
+        "text": "O emprego do conector adversativo 'Contudo', que contrapõe benefícios industriais e danos ambientais."
+      },
+      {
+        "id": "d",
+        "text": "A introdução de uma pergunta retórica que encerra a discussão antes da tese.",
+        "wrongExplanation": "Não há nenhuma pergunta retórica no parágrafo apresentado."
+      },
+      {
+        "id": "e",
+        "text": "A troca da terceira pessoa pela primeira pessoa do plural para envolver o leitor.",
+        "wrongExplanation": "Todo o parágrafo mantém verbos e construções impessoais na terceira pessoa."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "O conector adversativo 'Contudo' articula a passagem estrutural da contextualização positiva (utilidade do plástico) para a problematização temática (poluição aquática).",
+    "didacticTip": "Quando abrir o parágrafo com um ponto positivo ou um direito garantido, use conectivos adversativos ('contudo', 'entretanto') para introduzir o problema.",
+    "practicalExample": "As embalagens plásticas facilitaram o comércio moderno. Entretanto, sua destinação incorreta ameaça a biodiversidade hídrica devido à cultura do descarte rápido."
+  },
+  {
+    "id": "estrutura-paragrafo-07",
+    "topicId": "estrutura-paragrafo",
+    "difficulty": "intermediario",
+    "theme": "Preconceito linguístico no Brasil",
+    "excerpt": "A língua portuguesa apresenta grande diversidade regional e social no território brasileiro. (A) Essa pluralidade expressa a identidade cultural de diferentes grupos. (B) A tese deste texto é mostrar que o preconceito linguístico prejudica milhões de falantes nas escolas e no trabalho. (C)",
+    "prompt": "Considerando a qualidade estrutural da introdução, o que deve ser ajustado no segmento (C)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Remover a menção ao preconceito linguístico para evitar falar diretamente do tema.",
+        "wrongExplanation": "O preconceito linguístico é o núcleo do tema e deve aparecer com clareza na introdução."
+      },
+      {
+        "id": "b",
+        "text": "Retirar a expressão metalinguística 'A tese deste texto é', formulando a ideia de modo direto."
+      },
+      {
+        "id": "c",
+        "text": "Transferir o segmento (C) para antes do segmento (A), eliminando o contexto inicial.",
+        "wrongExplanation": "Inverter a ordem sem manter contextualização tornaria o início abrupto; o ajuste principal está na forma como a tese é redigida."
+      },
+      {
+        "id": "d",
+        "text": "Trocar 'escolas e no trabalho' por 'desde os tempos da antiguidade clássica'.",
+        "wrongExplanation": "Trocar espaços sociais concretos por um clichê temporal empobreceria a delimitação do parágrafo."
+      },
+      {
+        "id": "e",
+        "text": "Substituir o ponto final por ponto de exclamação para dar força ao argumento.",
+        "wrongExplanation": "O ponto de exclamação é inadequado à sobriedade formal da redação dissertativo-argumentativa."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Expressões como 'a tese deste texto é' ou 'neste parágrafo falarei sobre' quebram a sofisticação dissertativa; o ideal é enunciar o posicionamento diretamente no discurso.",
+    "didacticTip": "Nunca anuncie mecanicamente que vai apresentar uma tese; simplesmente afirme sua posição crítica de forma direta e articulada.",
+    "practicalExample": "Embora a diversidade linguística reflita a riqueza cultural do Brasil, a intolerância às variantes populares ainda gera exclusão escolar e laboral."
+  },
+  {
+    "id": "estrutura-paragrafo-08",
+    "topicId": "estrutura-paragrafo",
+    "difficulty": "intermediario",
+    "theme": "Desafios da doação de sangue no Brasil",
+    "excerpt": "Em 2020, os estoques de sangue enfrentaram quedas preocupantes em vários hemocentros do país. Além disso, muitas pessoas ainda têm receio de doar por desinformação. Dessa forma, nota-se que a solidariedade é importante.",
+    "prompt": "Qual fragilidade estrutural impede que o encerramento desse parágrafo funcione como uma tese consistente?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O primeiro período cita hemocentros, termo incompatível com o tema da saúde.",
+        "wrongExplanation": "Hemocentros são instituições diretamente ligadas à coleta e ao estoque de sangue, sendo plenamente pertinentes."
+      },
+      {
+        "id": "b",
+        "text": "O segundo período usa 'Além disso' para apresentar uma informação sobre medo.",
+        "wrongExplanation": "Embora a transição possa melhorar, o ponto mais crítico do parágrafo está no esvaziamento da frase final."
+      },
+      {
+        "id": "c",
+        "text": "O parágrafo possui apenas três frases, quando o mínimo obrigatório são seis.",
+        "wrongExplanation": "Não existe obrigatoriedade de seis frases; três períodos bem estruturados costumam formar uma excelente introdução."
+      },
+      {
+        "id": "d",
+        "text": "A frase final fecha com uma obviedade genérica ('solidariedade é importante') em vez de sustentar uma tese."
+      },
+      {
+        "id": "e",
+        "text": "O texto deveria iniciar pela conclusão sobre solidariedade e deixar o tema para depois.",
+        "wrongExplanation": "Colocar uma frase vaga no início também não resolveria a falta de posicionamento argumentativo específico."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "Encerrar com uma constatação óbvia e genérica ('a solidariedade é importante') não define o posicionamento crítico nem os motivos pelos quais os baixos estoques persistem.",
+    "didacticTip": "Revise a última frase da sua introdução: se todo mundo concorda facilmente com ela sem precisar de debate, ela ainda não é uma tese forte.",
+    "practicalExample": "Apesar da relevância da doação voluntária para salvar vidas, a baixa adesão no Brasil reflete mitos persistentes e campanhas de conscientização intermitentes."
+  },
+  {
+    "id": "estrutura-paragrafo-09",
+    "topicId": "estrutura-paragrafo",
+    "difficulty": "intermediario",
+    "theme": "Impactos do consumismo na sociedade contemporânea",
+    "prompt": "Em relação à extensão e ao ritmo dos períodos na introdução de uma redação dissertativa de cerca de 30 linhas, qual prática estrutural é mais recomendada?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dedicar cerca de 15 linhas à introdução para esgotar o repertório sociocultural logo no início.",
+        "wrongExplanation": "Uma introdução de 15 linhas ocupa metade da redação e desequilibra drasticamente o espaço reservado aos demais parágrafos."
+      },
+      {
+        "id": "b",
+        "text": "Escrever apenas duas linhas com uma frase curta para economizar espaço na folha.",
+        "wrongExplanation": "Duas linhas raramente comportam contextualização, apresentação do tema e tese bem fundamentada, deixando o início raso."
+      },
+      {
+        "id": "c",
+        "text": "Construir um parágrafo proporcional, entre cinco e sete linhas, distribuído em dois ou três períodos coesos."
+      },
+      {
+        "id": "d",
+        "text": "Dividir a introdução em dois parágrafos separados: um só para o contexto e outro só para a tese.",
+        "wrongExplanation": "A introdução dissertativa clássica compõe-se de um único parágrafo coeso que integra contexto, tema e tese."
+      },
+      {
+        "id": "e",
+        "text": "Inserir subtítulos entre a contextualização e a tese para destacar visualmente cada etapa.",
+        "wrongExplanation": "A redação dissertativo-argumentativa escolar e de vestibulares não admite subtítulos ou tópicos visuais internos."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Um parágrafo único de cinco a sete linhas, organizado em dois ou três períodos bem conectados, garante equilíbrio visual, clareza sintática e espaço suficiente para as três etapas.",
+    "didacticTip": "Busque manter a introdução em torno de um quinto a um quarto da extensão total do texto, com períodos equilibrados.",
+    "practicalExample": "O estímulo constante ao consumo imediato molda hábitos urbanos atuais. Esse padrão agrava o endividamento familiar e pressiona os recursos ambientais."
+  },
+  {
+    "id": "estrutura-paragrafo-10",
+    "topicId": "estrutura-paragrafo",
+    "difficulty": "intermediario",
+    "theme": "Desafios da inclusão digital na terceira idade",
+    "excerpt": "A digitalização de serviços bancários e públicos tornou o cotidiano mais ágil. Nesse sentido, é importante considerar que muitos idosos enfrentam dificuldades para utilizar essas ferramentas. Logo, a exclusão digital na terceira idade resulta da falta de interfaces acessíveis e da ausência de programas contínuos de letramento tecnológico.",
+    "prompt": "Qual elemento estrutural nessa introdução poderia ser aprimorado por apresentar uma escolha conectiva imprecisa entre os dois primeiros períodos?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O uso de 'Nesse sentido' na segunda frase, já que a relação com a agilidade inicial é de contraste."
+      },
+      {
+        "id": "b",
+        "text": "A presença do termo 'terceira idade' na frase final, pois não se relaciona com idosos.",
+        "wrongExplanation": "'Terceira idade' retoma adequadamente 'idosos' por substituição lexical, garantindo coesão referencial."
+      },
+      {
+        "id": "c",
+        "text": "A inclusão de duas causas na última frase, pois a tese deve ter apenas uma ideia.",
+        "wrongExplanation": "Apresentar duas causas articuladas na tese é uma estratégia estrutural excelente para orientar o restante do texto."
+      },
+      {
+        "id": "d",
+        "text": "A abertura do parágrafo com a referência a serviços bancários e públicos digitais.",
+        "wrongExplanation": "Iniciar citando a digitalização dos serviços contextualiza exatamente o cenário em que os idosos encontram barreiras."
+      },
+      {
+        "id": "e",
+        "text": "O emprego do verbo no presente do indicativo na definição do problema final.",
+        "wrongExplanation": "O presente do indicativo é adequado para analisar um fenômeno social atual e recorrente."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "Se o primeiro período destaca uma vantagem ('tornou o cotidiano mais ágil') e o segundo aponta um entrave ('enfrentam dificuldades'), a conexão lógica pede oposição ('Contudo', 'Entretanto'), não continuidade ('Nesse sentido').",
+    "didacticTip": "Verifique sempre se a segunda frase da introdução confirma ou contraria a primeira, escolhendo o conectivo correspondente.",
+    "practicalExample": "A digitalização dos serviços tornou o cotidiano mais ágil. Entretanto, parte significativa dos idosos segue excluída desse processo por falta de acessibilidade."
+  },
+  {
+    "id": "estrutura-paragrafo-11",
+    "topicId": "estrutura-paragrafo",
+    "difficulty": "intermediario",
+    "theme": "Importância da vacinação infantil no Brasil",
+    "excerpt": "Ao longo do século XX, campanhas públicas de imunização erradicaram doenças graves no Brasil. Atualmente, porém, a queda na cobertura vacinal infantil voltou a preocupar autoridades sanitárias. Esse retrocesso está associado à disseminação de notícias falsas sobre vacinas e à falsa sensação de segurança diante de enfermidades antes controladas.",
+    "prompt": "Por que a segunda frase cumpre um papel estrutural decisivo entre a primeira e a terceira?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque introduz um dado sobre escolas particulares que substitui o debate sanitário.",
+        "wrongExplanation": "A segunda frase não menciona escolas particulares; ela trata da queda atual na cobertura vacinal infantil."
+      },
+      {
+        "id": "b",
+        "text": "Porque estabelece a ponte entre o êxito histórico passado e o problema contemporâneo analisado na tese."
+      },
+      {
+        "id": "c",
+        "text": "Porque repete a mesma ideia do século XX para reforçar que o problema já foi superado.",
+        "wrongExplanation": "Pelo contrário, a segunda frase mostra que o problema retornou no presente com a queda da cobertura vacinal."
+      },
+      {
+        "id": "d",
+        "text": "Porque antecipa as campanhas publicitárias que deverão ser feitas pelo governo federal.",
+        "wrongExplanation": "A frase apenas diagnostica a preocupação atual das autoridades sanitárias, sem propor campanhas."
+      },
+      {
+        "id": "e",
+        "text": "Porque transforma o parágrafo em uma narrativa biográfica sobre médicos brasileiros.",
+        "wrongExplanation": "Nenhum médico específico é citado e o parágrafo mantém natureza estritamente dissertativo-argumentativa."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A segunda frase articula a transição temporal ('Atualmente, porém') entre o contexto histórico bem-sucedido e a formulação da tese causal sobre o recuo vacinal.",
+    "didacticTip": "Sempre que iniciar com um contraste histórico, garanta uma frase intermediária clara que traga o assunto para o presente do Brasil.",
+    "practicalExample": "Embora o Brasil tenha construído referência histórica em imunização, a queda recente das taxas vacinais infantis reflete desinformação e descuido preventivo."
+  },
+  {
+    "id": "estrutura-paragrafo-12",
+    "topicId": "estrutura-paragrafo",
+    "difficulty": "dificil",
+    "theme": "Desafios do sistema prisional e ressocialização",
+    "excerpt": "O filósofo italiano Cesare Beccaria defendeu, no século XVIII, que as penas devem ter caráter preventivo e racional, e não apenas punitivo. Esse problema revela a urgência de repensar o sistema carcerário brasileiro, marcado pela superlotação e pelo preconceito contra egressos.",
+    "prompt": "Qual falha de engenharia estrutural ocorre na passagem da primeira para a segunda frase desse parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A citação de Beccaria não possui relação conceitual com debates sobre penas e prisões.",
+        "wrongExplanation": "A ideia de Beccaria sobre a função racional das penas dialoga diretamente com a discussão sobre sistema prisional."
+      },
+      {
+        "id": "b",
+        "text": "O fechamento do parágrafo deixa de mencionar o cenário brasileiro ao final do período.",
+        "wrongExplanation": "O segundo período menciona explicitamente o 'sistema carcerário brasileiro', situando o debate no país."
+      },
+      {
+        "id": "c",
+        "text": "A expressão 'Esse problema' retoma uma tese positiva como se um problema já tivesse sido apresentado."
+      },
+      {
+        "id": "d",
+        "text": "O parágrafo deveria ter quatro citações seguidas antes de mencionar o sistema carcerário.",
+        "wrongExplanation": "Uma única referência bem contextualizada é suficiente; o erro está na lacuna entre o conceito positivo e a realidade negativa."
+      },
+      {
+        "id": "e",
+        "text": "O emprego do pretérito perfeito 'defendeu' impede qualquer conexão com o presente.",
+        "wrongExplanation": "Usar o pretérito perfeito para situar um pensador histórico é correto e habitual em introduções."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "A primeira frase apresenta um ideal filosófico positivo, mas não menciona nenhuma falha concreta; logo, dizer 'Esse problema' sem antes explicitar o choque com a realidade brasileira cria um salto lógico.",
+    "didacticTip": "Nunca use expressões como 'esse problema' logo após uma citação ou princípio positivo sem antes nomear qual crise existe na realidade.",
+    "practicalExample": "Cesare Beccaria defendeu o caráter preventivo das penas. Contudo, no Brasil, a realidade prisional contraria esse ideal diante da superlotação e da estigmatização."
+  },
+  {
+    "id": "estrutura-paragrafo-13",
+    "topicId": "estrutura-paragrafo",
+    "difficulty": "dificil",
+    "theme": "Adultização precoce na era das redes digitais",
+    "excerpt": "A proteção integral à infância está prevista no Estatuto da Criança e do Adolescente. Contudo, a exposição precoce de menores a padrões estéticos e comportamentais adultos nas redes sociais acelera o processo de adultização. Diante disso, esse fenômeno compromete o desenvolvimento emocional infantil, impulsionado pela busca por monetização familiar e pela omissão regulatória das plataformas.",
+    "prompt": "Analise a macroestrutura desse parágrafo e identifique a alternativa que melhor descreve sua coerência interna.",
+    "options": [
+      {
+        "id": "a",
+        "text": "O parágrafo rompe a unidade temática porque mistura legislação infantil, redes sociais e emoções.",
+        "wrongExplanation": "Esses três elementos integram-se logicamente: a lei é o marco protetivo, as redes são o espaço do problema e o dano emocional justifica a tese."
+      },
+      {
+        "id": "b",
+        "text": "O segundo período funciona como tese, tornando o terceiro período redundante e dispensável.",
+        "wrongExplanation": "O segundo período delimita o problema; é o terceiro que apresenta as causas e consolida a tese orientadora."
+      },
+      {
+        "id": "c",
+        "text": "A expressão 'Diante disso' é incoerente porque inicia a apresentação do tema apenas na última linha.",
+        "wrongExplanation": "O tema já foi apresentado na segunda frase; 'Diante disso' introduz o fechamento analítico com a tese."
+      },
+      {
+        "id": "d",
+        "text": "Falta delimitação do assunto porque o parágrafo não especifica qual rede social será analisada.",
+        "wrongExplanation": "O recorte trata do ambiente das redes sociais de modo geral, o que é suficiente para não restringir indevidamente a discussão."
+      },
+      {
+        "id": "e",
+        "text": "Há progressão coesa em três blocos: marco legal, delimitação do fenômeno digital e tese causal."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "Cada período cumpre uma função precisa e encadeada por conectivos lógicos ('Contudo', 'Diante disso'), progredindo do amparo legal para o fenômeno digital e daí para a tese com dois fatores causais.",
+    "didacticTip": "Teste sua introdução lendo cada frase separadamente e perguntando: a primeira situa, a segunda delimita e a terceira posiciona?",
+    "practicalExample": "Embora a infância receba proteção legal no Brasil, a adultização em plataformas digitais avança devido à espetacularização cotidiana e à baixa fiscalização."
+  },
+  {
+    "id": "estrutura-paragrafo-14",
+    "topicId": "estrutura-paragrafo",
+    "difficulty": "dificil",
+    "theme": "Desafios da preservação da memória histórica nacional",
+    "excerpt": "Museus e arquivos públicos preservam a trajetória coletiva de um povo. Todavia, o sucateamento de acervos históricos no Brasil reflete a falta de investimento contínuo. Por fim, cabe ressaltar que a valorização da memória nacional evita o apagamento identitário das futuras gerações.",
+    "prompt": "Qual ajuste estrutural corrigiria o descompasso existente na organização final desse parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trocar 'Por fim' por um conectivo de conclusão argumentativa de parágrafo e transformar a frase final em tese."
+      },
+      {
+        "id": "b",
+        "text": "Retirar 'Todavia' da segunda frase e substituí-lo por 'Primeiramente' para enumerar museus.",
+        "wrongExplanation": "'Todavia' é adequado porque contrapõe a função dos museus ao seu sucateamento; substituí-lo por 'Primeiramente' quebraria o contraste."
+      },
+      {
+        "id": "c",
+        "text": "Eliminar a primeira frase sobre museus e arquivos públicos por não pertencer ao tema.",
+        "wrongExplanation": "Museus e arquivos públicos são o núcleo da contextualização sobre preservação da memória histórica."
+      },
+      {
+        "id": "d",
+        "text": "Acrescentar 'Portanto, o governo deve criar museus' no lugar da segunda frase do texto.",
+        "wrongExplanation": "Inserir solução governamental na introdução antecipa indevidamente o fechamento da redação e elimina a problematização."
+      },
+      {
+        "id": "e",
+        "text": "Repetir a expressão 'trajetória coletiva' na última frase sem alterar o conector 'Por fim'.",
+        "wrongExplanation": "'Por fim' costuma sinalizar fechamento global do texto, soando deslocado na introdução; além disso, falta tese clara no encerramento."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "'Por fim' sugere encerramento definitivo do texto inteiro, e a última frase soa como mera justificativa genérica; o ideal é usar 'Logo' ou 'Nesse sentido' para firmar uma tese crítica sobre as causas ou impactos do sucateamento.",
+    "didacticTip": "Evite conectivos típicos do último parágrafo do texto (como 'Por fim' ou 'Em suma') dentro da introdução, para não confundir o leitor.",
+    "practicalExample": "Embora museus preservem a identidade coletiva, o descaso com a memória nacional persiste no Brasil em razão da descontinuidade orçamentária e da baixa educação patrimonial."
+  },
+  {
+    "id": "estrutura-paragrafo-15",
+    "topicId": "estrutura-paragrafo",
+    "difficulty": "dificil",
+    "theme": "Impactos da sobrecarga informacional no cotidiano",
+    "prompt": "Considere as recomendações estruturais para o parágrafo introdutório de uma dissertação argumentativa. Qual opção apresenta uma síntese rigorosa de uma introdução bem construída?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Começar pela tese isolada, inserir uma pergunta aberta no centro e finalizar com um dado sem conexão.",
+        "wrongExplanation": "Essa ordem inverte a progressão lógica e deixa o fechamento da introdução desconexo e sem posicionamento."
+      },
+      {
+        "id": "b",
+        "text": "Articular contexto produtivo, ponte coesiva ao recorte temático e tese clara em períodos proporcionais."
+      },
+      {
+        "id": "c",
+        "text": "Construir seis frases curtas independentes para impedir que haja qualquer relação subordinada.",
+        "wrongExplanation": "Frases excessivamente fragmentadas prejudicam a fluidez e empobrecem a demonstração de domínio sintático."
+      },
+      {
+        "id": "d",
+        "text": "Dedicar o parágrafo exclusivamente à biografia de um pensador, deixando o tema para o segundo parágrafo.",
+        "wrongExplanation": "Adiar o tema para o segundo parágrafo viola a função essencial da introdução e compromete a unidade inicial."
+      },
+      {
+        "id": "e",
+        "text": "Alternar entre primeira pessoa do singular e terceira pessoa para tornar a abertura mais expressiva.",
+        "wrongExplanation": "Alternar pessoas do discurso quebra a uniformidade e contraria o padrão impessoal esperado no gênero."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A boa estrutura introdutória combina três peças ligadas por coesão: contextualização pertinente, delimitação precisa do tema mediante transição lógica e tese explícita em períodos equilibrados.",
+    "didacticTip": "Visualize sua introdução como um bloco coeso de três engrenagens: contexto, recorte e tese funcionando em sequência contínua.",
+    "practicalExample": "O fluxo contínuo de informações digitais promete democratizar saberes. Contudo, seu excesso gera exaustão mental e dificulta a checagem crítica de fontes."
+  }
+]

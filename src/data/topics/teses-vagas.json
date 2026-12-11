@@ -1,0 +1,569 @@
+[
+  {
+    "id": "teses-vagas-01",
+    "topicId": "teses-vagas",
+    "difficulty": "facil",
+    "theme": "O incentivo à prática esportiva nas escolas públicas brasileiras",
+    "excerpt": "O esporte traz diversos benefícios para a saúde física e emocional dos estudantes. Por isso, a falta de incentivo esportivo nas escolas públicas brasileiras é um problema muito grave que precisa ser discutido pela sociedade.",
+    "prompt": "Por que a segunda frase desse trecho constitui uma tese vaga?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque afirma apenas que o assunto é um 'problema muito grave', sem explicar suas causas nem definir o direcionamento argumentativo."
+      },
+      {
+        "id": "b",
+        "text": "Porque nega que a prática esportiva ofereça benefícios à saúde dos estudantes.",
+        "wrongExplanation": "A primeira frase reconhece explicitamente os benefícios físicos e emocionais do esporte; o erro está na falta de análise na frase final."
+      },
+      {
+        "id": "c",
+        "text": "Porque utiliza um exemplo histórico falso sobre os Jogos Olímpicos da Antiguidade.",
+        "wrongExplanation": "O trecho não cita nenhum evento olímpico nem dados históricos."
+      },
+      {
+        "id": "d",
+        "text": "Porque emprega linguagem coloquial com gírias juvenis incompatíveis com a escola.",
+        "wrongExplanation": "O vocabulário é simples e formal; o defeito reside na generalidade da tese, não em gírias."
+      },
+      {
+        "id": "e",
+        "text": "Porque deixa de mencionar que o debate se passa nas escolas públicas brasileiras.",
+        "wrongExplanation": "A expressão 'nas escolas públicas brasileiras' consta claramente na segunda frase do excerto."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "Dizer que um tema é 'um problema muito grave que precisa ser discutido' vale para qualquer assunto e não esclarece por que o problema ocorre ou quais aspectos serão analisados pelo autor.",
+    "didacticTip": "Substitua fórmulas genéricas como 'é um problema grave' pela indicação concreta de duas causas ou consequências que sustentam seu ponto de vista.",
+    "practicalExample": "Embora o esporte favoreça a formação integral dos jovens, o incentivo à prática esportiva nas escolas públicas brasileiras ainda é insuficiente, devido ao subfinanciamento da infraestrutura e à priorização exclusiva de disciplinas tradicionais."
+  },
+  {
+    "id": "teses-vagas-02",
+    "topicId": "teses-vagas",
+    "difficulty": "facil",
+    "theme": "Os efeitos do consumo excessivo de alimentos ultraprocessados",
+    "prompt": "Qual das frases abaixo apresenta uma tese vaga e improdutiva para encerrar uma introdução sobre o consumo de ultraprocessados?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Esse cenário alimentar resulta da publicidade infantil agressiva e da desigualdade econômica que encarece alimentos in natura.",
+        "wrongExplanation": "Essa frase é uma tese bem formulada, pois aponta dois fatores objetivos e analisáveis para o problema."
+      },
+      {
+        "id": "b",
+        "text": "Assim, o consumo excessivo de alimentos ultraprocessados traz pontos positivos e negativos para o cotidiano contemporâneo."
+      },
+      {
+        "id": "c",
+        "text": "Desse modo, a expansão dos ultraprocessados na dieta brasileira decorre da rotina urbana acelerada e da baixa educação nutricional.",
+        "wrongExplanation": "Trata-se de uma tese clara e específica, definindo duas razões concretas que orientam a argumentação."
+      },
+      {
+        "id": "d",
+        "text": "Logo, a substituição de refeições tradicionais por produtos industrializados agrava doenças crônicas pela ausência de regulação publicitária e pela oferta desigual de comida saudável.",
+        "wrongExplanation": "Essa opção apresenta consequência e causas delimitadas, cumprindo plenamente o papel da tese."
+      },
+      {
+        "id": "e",
+        "text": "Portanto, a adesão crescente aos alimentos ultraprocessados evidencia a comodidade imposta pelas longas jornadas de trabalho e o baixo custo relativo desses produtos.",
+        "wrongExplanation": "A frase delimita com precisão os fatores socioeconômicos responsáveis pelo fenômeno abordado."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Afirmar que algo traz 'pontos positivos e negativos' evita qualquer tomada de posição crítica sobre um problema de saúde pública e deixa o leitor sem saber o que o texto defenderá.",
+    "didacticTip": "Evite expressões neutras como 'há prós e contras' em temas problematizadores; assuma um posicionamento analítico claro.",
+    "practicalExample": "O avanço dos alimentos ultraprocessados na mesa dos brasileiros compromete a saúde coletiva, impulsionado pelo apelo publicitário e pelo menor custo desses itens diante dos alimentos frescos."
+  },
+  {
+    "id": "teses-vagas-03",
+    "topicId": "teses-vagas",
+    "difficulty": "facil",
+    "theme": "A importância da leitura na formação crítica dos jovens",
+    "excerpt": "Na atualidade, o hábito de ler livros diminuiu entre muitos jovens brasileiros diante da variedade de telas disponíveis. Portanto, ler é muito bom e todos os adolescentes deveriam ler mais para ter um futuro melhor.",
+    "prompt": "Qual é o principal defeito da tese apresentada na segunda frase do excerto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Defende que as telas digitais devem ser proibidas imediatamente nas residências.",
+        "wrongExplanation": "O trecho menciona a variedade de telas, mas não propõe proibi-las."
+      },
+      {
+        "id": "b",
+        "text": "Contradiz a primeira frase ao afirmar que os jovens leem cada vez mais livros.",
+        "wrongExplanation": "A segunda frase mantém a ideia de que os jovens leem pouco, recomendando que leiam mais."
+      },
+      {
+        "id": "c",
+        "text": "Limita-se a um conselho moralista e genérico ('ler é muito bom', 'ter um futuro melhor'), sem analisar as causas do afastamento da leitura."
+      },
+      {
+        "id": "d",
+        "text": "Emprega termos literários obscuros que impedem o entendimento do tema.",
+        "wrongExplanation": "A linguagem é extremamente simples e cotidiana, distante de qualquer obscuridade literária."
+      },
+      {
+        "id": "e",
+        "text": "Omite qualquer referência aos jovens brasileiros ao longo de todo o parágrafo.",
+        "wrongExplanation": "Os 'jovens brasileiros' são mencionados na primeira frase e retomados como 'adolescentes' na segunda."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Em vez de apresentar uma tese argumentativa sobre por que o déficit de leitura persiste (como acesso restrito a bibliotecas ou metodologias escolares pouco atrativas), o texto emite um conselho vago e óbvio.",
+    "didacticTip": "Não confunda tese com conselho moral ('as pessoas deveriam fazer X'); explique criticamente o que origina ou agrava o problema.",
+    "practicalExample": "Embora a leitura amplie o repertório crítico, a baixa adesão de jovens brasileiros a esse hábito persiste em razão da escassez de bibliotecas acessíveis e do predomínio de estímulos digitais imediatistas."
+  },
+  {
+    "id": "teses-vagas-04",
+    "topicId": "teses-vagas",
+    "difficulty": "facil",
+    "theme": "Desafios da preservação do patrimônio histórico e cultural brasileiro",
+    "excerpt": "O patrimônio histórico guarda a memória coletiva de uma nação e fortalece a identidade de seu povo. Contudo, no Brasil, a preservação do patrimônio histórico enfrenta desafios atualmente.",
+    "prompt": "Por que o segundo período não funciona bem como tese analítica?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque aborda apenas o patrimônio natural em vez dos monumentos históricos.",
+        "wrongExplanation": "O trecho fala explicitamente de patrimônio histórico e memória coletiva."
+      },
+      {
+        "id": "b",
+        "text": "Porque usa um conectivo de adição inadequado no início da frase.",
+        "wrongExplanation": "'Contudo' é um conectivo adversativo, adequado para opor o valor da memória à dificuldade de preservação."
+      },
+      {
+        "id": "c",
+        "text": "Porque atribui a destruição dos bens históricos exclusivamente ao clima tropical.",
+        "wrongExplanation": "Não há nenhuma menção ao clima ou a fatores naturais no excerto."
+      },
+      {
+        "id": "d",
+        "text": "Porque apenas parafraseia a frase temática ('enfrenta desafios atualmente') sem especificar quais são esses desafios nem suas razões."
+      },
+      {
+        "id": "e",
+        "text": "Porque recorre a uma citação histórica incorreta sobre a fundação das cidades.",
+        "wrongExplanation": "Nenhuma citação histórica ou dado sobre fundação de cidades aparece no texto."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "Repetir o enunciado do tema ('a preservação enfrenta desafios') não configura tese: falta responder por que esses desafios existem (por exemplo, descaso estatal e falta de educação patrimonial).",
+    "didacticTip": "Nunca termine a introdução apenas repetindo que o tema 'é um desafio'; responda imediatamente à pergunta 'por quê?' dentro da própria tese.",
+    "practicalExample": "Apesar de preservar a memória coletiva nacional, o patrimônio histórico brasileiro sofre abandono recorrente, impulsionado pelo subinvestimento público em restauro e pela frágil educação patrimonial."
+  },
+  {
+    "id": "teses-vagas-05",
+    "topicId": "teses-vagas",
+    "difficulty": "facil",
+    "theme": "O combate ao desperdício de alimentos no Brasil",
+    "excerpt": "Milhares de toneladas de alimentos são descartadas diariamente na cadeia de produção e no consumo doméstico brasileiro, enquanto parte da população sofre com a fome. Mas será que a sociedade percebe o tamanho desse desperdício?",
+    "prompt": "Qual falha impede que a última frase desse parágrafo seja reconhecida como uma tese eficaz?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A frase apresenta vocabulário agressivo contra os produtores rurais brasileiros.",
+        "wrongExplanation": "Não há ataque nem ofensa aos produtores rurais no trecho."
+      },
+      {
+        "id": "b",
+        "text": "A frase foge do tema ao mencionar o contraste entre desperdício e fome.",
+        "wrongExplanation": "O contraste entre desperdício e fome é pertinente e contextualiza bem o problema; a falha está no formato interrogativo final."
+      },
+      {
+        "id": "c",
+        "text": "A frase contém um erro de concordância entre 'sociedade' e 'percebe'.",
+        "wrongExplanation": "O verbo 'percebe' concorda corretamente no singular com o sujeito 'a sociedade'."
+      },
+      {
+        "id": "d",
+        "text": "A frase traz uma citação literária falsa atribuída a um escritor brasileiro.",
+        "wrongExplanation": "Não há nenhuma citação literária no parágrafo apresentado."
+      },
+      {
+        "id": "e",
+        "text": "A frase encerra a introdução com uma pergunta aberta sem resposta, deixando o leitor sem conhecer a tese defendida."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "Uma pergunta solta ao final da introdução transfere ao leitor a tarefa de interpretar o problema, sem declarar o posicionamento e os argumentos do autor.",
+    "didacticTip": "Se usar uma pergunta na introdução, responda-a imediatamente com uma afirmação categórica que estabeleça sua tese.",
+    "practicalExample": "Enquanto milhões de brasileiros enfrentam a insegurança alimentar, toneladas de comida são perdidas diariamente no país, realidade sustentada por falhas logísticas de armazenamento e por hábitos domésticos pouco conscientes."
+  },
+  {
+    "id": "teses-vagas-06",
+    "topicId": "teses-vagas",
+    "difficulty": "intermediario",
+    "theme": "Desafios da inclusão digital de idosos no Brasil",
+    "excerpt": "Com a digitalização dos serviços bancários e públicos, o domínio da internet tornou-se indispensável. Todavia, muitos idosos ainda ficam de fora desse processo por causa de vários fatores sociais e pessoais que dificultam seu aprendizado.",
+    "prompt": "Por que a expressão 'vários fatores sociais e pessoais' torna essa tese imprecisa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque afirma falsamente que pessoas idosas são incapazes de aprender a usar celulares.",
+        "wrongExplanation": "O trecho menciona dificuldades no aprendizado, mas o defeito principal da tese é a indeterminação conceitual."
+      },
+      {
+        "id": "b",
+        "text": "Porque funciona como um rótulo vazio que não nomeia concretamente quais obstáculos (como interfaces pouco acessíveis ou falta de capacitação) serão defendidos."
+      },
+      {
+        "id": "c",
+        "text": "Porque ignora que bancos e serviços públicos passaram por processo de digitalização.",
+        "wrongExplanation": "A primeira frase menciona justamente a digitalização dos serviços bancários e públicos."
+      },
+      {
+        "id": "d",
+        "text": "Porque utiliza um conectivo adversativo ('Todavia') que contradiz a existência de dificuldades.",
+        "wrongExplanation": "'Todavia' estabelece corretamente o contraste entre a necessidade da internet e a exclusão dos idosos."
+      },
+      {
+        "id": "e",
+        "text": "Porque impede a compreensão de quem é o grupo populacional afetado pelo problema.",
+        "wrongExplanation": "O grupo afetado ('idosos') está claramente indicado na frase."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Expressões guarda-chuva como 'vários fatores', 'diversos motivos' ou 'múltiplas razões' deixam a tese vaga porque não antecipam ao leitor os argumentos reais que estruturarão o texto.",
+    "didacticTip": "Troque fórmulas genéricas como 'vários fatores' pelos nomes exatos dos dois fatores que você pretende sustentar.",
+    "practicalExample": "Embora a digitalização tenha agilizado serviços essenciais no Brasil, grande parte da população idosa permanece excluída desse ambiente, devido à ausência de políticas de letramento digital e à baixa acessibilidade das plataformas."
+  },
+  {
+    "id": "teses-vagas-07",
+    "topicId": "teses-vagas",
+    "difficulty": "intermediario",
+    "theme": "A persistência da violência contra a mulher no Brasil",
+    "prompt": "Compare as opções a seguir e assinale a ÚNICA que apresenta uma tese específica, analítica e bem delimitada para o tema da violência contra a mulher:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Portanto, a violência contra a mulher é um problema triste e inaceitável que precisa acabar com urgência em todo o território nacional.",
+        "wrongExplanation": "Trata-se de uma afirmação emotiva e óbvia ('precisa acabar com urgência'), sem indicar causas ou eixos analíticos."
+      },
+      {
+        "id": "b",
+        "text": "Logo, esse tema envolve questões complexas que afetam muitas famílias brasileiras e exigem atenção constante das autoridades.",
+        "wrongExplanation": "Fórmulas como 'questões complexas' e 'exigem atenção constante' não definem o posicionamento analítico do autor."
+      },
+      {
+        "id": "c",
+        "text": "Desse modo, a persistência das agressões contra mulheres no Brasil decorre do enraizamento cultural do machismo e da insuficiência de redes efetivas de proteção às vítimas."
+      },
+      {
+        "id": "d",
+        "text": "Assim, percebe-se que a violência de gênero continua presente na sociedade brasileira, mostrando que ainda há muito a ser melhorado.",
+        "wrongExplanation": "Apenas constata a persistência do problema ('ainda há muito a ser melhorado'), sem explicitar seus fundamentos."
+      },
+      {
+        "id": "e",
+        "text": "Dessa forma, combater a violência contra a mulher é fundamental para garantir um futuro melhor e mais justo para toda a população.",
+        "wrongExplanation": "Emite um juízo desejável e genérico ('futuro melhor e mais justo'), mas não funciona como tese explicativa."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "A formulação correta identifica claramente duas bases concretas do problema (o machismo cultural e a fragilidade das redes de proteção), oferecendo direção argumentativa nítida ao restante do texto.",
+    "didacticTip": "Uma boa tese responde objetivamente a duas perguntas: qual é o problema e por que ele continua acontecendo.",
+    "practicalExample": "Apesar de avanços legislativos como a Lei Maria da Penha, a violência contra a mulher persiste no Brasil, sustentada pelo machismo estrutural e pelas lacunas na rede de acolhimento institucional."
+  },
+  {
+    "id": "teses-vagas-08",
+    "topicId": "teses-vagas",
+    "difficulty": "intermediario",
+    "theme": "Os impactos da poluição sonora nos grandes centros urbanos",
+    "excerpt": "Nos grandes centros urbanos, o ruído intenso provocado pelo tráfego e por obras constantes afeta o cotidiano da população. Dessa maneira, a poluição sonora prejudica as pessoas porque faz mal à saúde e atrapalha a vida nas cidades.",
+    "prompt": "Qual vício argumentativo enfraquece a tese da segunda frase desse parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A atribuição de toda a poluição sonora apenas a eventos musicais noturnos.",
+        "wrongExplanation": "O texto cita tráfego e obras constantes, sem mencionar eventos musicais."
+      },
+      {
+        "id": "b",
+        "text": "A substituição do tema da poluição sonora pelo debate sobre qualidade do ar.",
+        "wrongExplanation": "O trecho permanece focado na poluição sonora, sem desviar para poluição atmosférica."
+      },
+      {
+        "id": "c",
+        "text": "A presença de um erro gramatical grave na conjugação do verbo 'prejudica'.",
+        "wrongExplanation": "O verbo 'prejudica' concorda regularmente com 'a poluição sonora'."
+      },
+      {
+        "id": "d",
+        "text": "O raciocínio circular e redundante ('prejudica as pessoas porque faz mal e atrapalha'), sem explicitar causas estruturais ou impactos específicos."
+      },
+      {
+        "id": "e",
+        "text": "A utilização de linguagem excessivamente jurídica ao citar normas municipais.",
+        "wrongExplanation": "Nenhuma norma jurídica ou vocabulário legal é utilizado no excerto."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "Dizer que algo 'prejudica porque faz mal e atrapalha' é uma tautologia: repete a mesma ideia com sinônimos simples sem aprofundar o porquê (como ausência de planejamento acústico urbano e naturalização do ruído excessivo).",
+    "didacticTip": "Fique atento a explicações circulares que apenas trocam 'prejudica' por 'faz mal'; apresente causas concretas ou consequências bem delimitadas.",
+    "practicalExample": "Nas metrópoles brasileiras, a poluição sonora consolida-se como problema de saúde pública invisibilizado, decorrente da falta de planejamento urbano acústico e da fiscalização precária sobre fontes de ruído."
+  },
+  {
+    "id": "teses-vagas-09",
+    "topicId": "teses-vagas",
+    "difficulty": "intermediario",
+    "theme": "A democratização do acesso à internet de qualidade nas áreas rurais",
+    "excerpt": "Enquanto as grandes metrópoles dispõem de redes velozes de comunicação, diversas comunidades rurais permanecem desconectadas. Esse quadro mostra que o acesso à internet no campo precisa melhorar para que todos sejam incluídos.",
+    "prompt": "Como aprimorar a segunda frase para transformar a tese vaga em uma tese analítica consistente?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trocar 'precisa melhorar' por 'é muito importante atualmente no Brasil todo', mantendo a ideia geral.",
+        "wrongExplanation": "Substituir uma expressão vaga por outra igualmente genérica não acrescenta conteúdo analítico à tese."
+      },
+      {
+        "id": "b",
+        "text": "Encerrar a frase com 'e todos os moradores deveriam receber computadores gratuitos imediatamente'.",
+        "wrongExplanation": "Essa mudança apenas insere uma medida imediata e simplista sem explicar as razões da exclusão digital rural."
+      },
+      {
+        "id": "c",
+        "text": "Transformar a afirmação em uma pergunta aberta: 'Até quando o campo ficará sem internet boa?'",
+        "wrongExplanation": "Perguntas sem resposta enfraquecem ainda mais a definição de tese na introdução."
+      },
+      {
+        "id": "d",
+        "text": "Suprimir a primeira frase inteira para começar diretamente afirmando que a internet é essencial.",
+        "wrongExplanation": "A primeira frase faz uma contextualização comparativa pertinente; o problema está apenas na vagueza da segunda frase."
+      },
+      {
+        "id": "e",
+        "text": "Substituir a generalidade final pela explicação dos fatores estruturais do problema, como o desinteresse comercial das operadoras e a carência de políticas de infraestrutura."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "Explicitar o desinteresse comercial em regiões de baixa densidade populacional e a insuficiência de investimentos estatais em infraestrutura transforma um desejo vago ('precisa melhorar') em uma tese sólida e defensável.",
+    "didacticTip": "Sempre que escrever 'precisa melhorar' na tese, pergunte a si mesmo 'por que ainda não melhorou?' e coloque essa resposta na frase.",
+    "practicalExample": "Enquanto as metrópoles dispõem de redes velozes, comunidades rurais brasileiras seguem excluídas do ambiente digital, consequência do desinteresse econômico das operadoras privadas e da carência de políticas de infraestrutura."
+  },
+  {
+    "id": "teses-vagas-10",
+    "topicId": "teses-vagas",
+    "difficulty": "intermediario",
+    "theme": "O papel da educação financeira na formação dos jovens",
+    "excerpt": "O Brasil registra altos índices de endividamento familiar, frequentemente ligados à dificuldade de planejamento do orçamento doméstico. Diante disso, a educação financeira nas escolas traz impactos relevantes para a sociedade brasileira.",
+    "prompt": "Por que a segunda frase do trecho ainda é considerada uma tese mal formulada?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque 'traz impactos relevantes' é ambíguo e não especifica se os efeitos são positivos, quais são eles ou por que a escola ainda não os promove plenamente."
+      },
+      {
+        "id": "b",
+        "text": "Porque nega que o endividamento familiar tenha qualquer relação com o orçamento doméstico.",
+        "wrongExplanation": "A primeira frase afirma exatamente a relação entre endividamento e planejamento do orçamento doméstico."
+      },
+      {
+        "id": "c",
+        "text": "Porque cita estatísticas falsas sobre a taxa de juros praticada no país.",
+        "wrongExplanation": "Não há nenhum número ou taxa estatística mencionada no excerto."
+      },
+      {
+        "id": "d",
+        "text": "Porque utiliza gírias ligadas ao mercado financeiro que dificultam a leitura.",
+        "wrongExplanation": "Não existem gírias nem jargões obscuros no parágrafo."
+      },
+      {
+        "id": "e",
+        "text": "Porque aborda apenas trabalhadores aposentados sem mencionar o ambiente escolar.",
+        "wrongExplanation": "A segunda frase menciona explicitamente 'a educação financeira nas escolas'."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "Dizer que algo 'traz impactos relevantes' não define qual tese o texto sustenta: não fica claro se o foco é a ausência dessa disciplina no currículo ou seus efeitos emancipadores diante do consumismo e do endividamento.",
+    "didacticTip": "Evite substantivos neutros como 'impactos', 'aspectos' ou 'consequências' sem adjetivá-los ou especificá-los claramente na tese.",
+    "practicalExample": "Diante dos elevados índices de endividamento no Brasil, a ausência de educação financeira sistemática nas escolas perpetua a vulnerabilidade econômica juvenil, agravada pelo estímulo constante ao consumo imediato."
+  },
+  {
+    "id": "teses-vagas-11",
+    "topicId": "teses-vagas",
+    "difficulty": "intermediario",
+    "theme": "Os desafios para a ampliação da doação de órgãos no Brasil",
+    "excerpt": "Embora o Brasil possua um sistema público reconhecido na realização de transplantes, milhares de pacientes ainda aguardam na fila de espera. Isso mostra que a doação de órgãos é um tema que merece reflexão por envolver questões familiares e éticas.",
+    "prompt": "Qual ajuste corrige a vagueza da segunda frase e explicita um posicionamento crítico adequado?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trocar 'merece reflexão' por 'precisa de muito debate na televisão', mantendo o final vago.",
+        "wrongExplanation": "Citar a televisão de modo isolado não resolve a falta de explicação das causas da fila de espera."
+      },
+      {
+        "id": "b",
+        "text": "Substituir o final por 'visto que todos deveriam doar órgãos sem questionar absolutamente nada'.",
+        "wrongExplanation": "Além de simplista e autoritário, esse final ignora os reais entraves sociais e informativos do processo de doação."
+      },
+      {
+        "id": "c",
+        "text": "Explicitar que a lacuna entre demanda e doações decorre da desinformação familiar sobre a morte encefálica e de entraves logísticos na captação hospitalar."
+      },
+      {
+        "id": "d",
+        "text": "Acrescentar que 'todo assunto ligado à saúde pública é sempre delicado e complexo'.",
+        "wrongExplanation": "Acrescentar um lugar-comum sobre saúde pública reforçaria ainda mais a imprecisão da tese."
+      },
+      {
+        "id": "e",
+        "text": "Remover a referência ao sistema público brasileiro de transplantes na primeira frase.",
+        "wrongExplanation": "A primeira frase contextualiza muito bem o contraste entre a capacidade técnica e a fila de espera."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Substituir 'merece reflexão por envolver questões familiares e éticas' pela indicação objetiva da desinformação sobre morte encefálica e dos gargalos logísticos hospitalares dá nitidez e profundidade à tese.",
+    "didacticTip": "Quando mencionar 'questões familiares' ou 'questões éticas' na introdução, explique exatamente qual é o conflito ou obstáculo envolvido.",
+    "practicalExample": "Embora o Brasil possua um sistema público sólido de transplantes, as filas de espera permanecem extensas, reflexo da desinformação das famílias sobre a doação e de entraves logísticos na captação hospitalar."
+  },
+  {
+    "id": "teses-vagas-12",
+    "topicId": "teses-vagas",
+    "difficulty": "dificil",
+    "theme": "A precarização do trabalho mediado por aplicativos no Brasil",
+    "excerpt": "A expansão das plataformas digitais de entrega e transporte transformou a rotina das cidades brasileiras, gerando renda imediata para milhões de pessoas. Entretanto, o trabalho por aplicativos apresenta vantagens de flexibilidade e desvantagens trabalhistas que demonstram a necessidade de equilíbrio nesse modelo.",
+    "prompt": "Qual avaliação identifica com maior precisão a fragilidade da tese nesse parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O texto ignora completamente a existência dos entregadores e motoristas nas cidades.",
+        "wrongExplanation": "As plataformas digitais de entrega e transporte são o foco explícito da introdução."
+      },
+      {
+        "id": "b",
+        "text": "O trecho afirma falsamente que nenhuma pessoa obtém renda com aplicativos digitais.",
+        "wrongExplanation": "A primeira frase afirma justamente que essas plataformas geram renda imediata."
+      },
+      {
+        "id": "c",
+        "text": "O conectivo 'Entretanto' é incapaz de ligar uma contextualização positiva a uma problematização.",
+        "wrongExplanation": "'Entretanto' é perfeitamente adequado para introduzir a contraposição crítica; o problema está no conteúdo da tese seguinte."
+      },
+      {
+        "id": "d",
+        "text": "A tese dilui o foco crítico da 'precarização' ao nivelar supostas vantagens e desvantagens e concluir com o termo vago 'necessidade de equilíbrio'."
+      },
+      {
+        "id": "e",
+        "text": "O parágrafo emprega vocabulário jurídico excessivamente detalhado sobre previdência social.",
+        "wrongExplanation": "Nenhuma norma ou termo jurídico específico sobre previdência aparece no trecho."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "Diante de um tema centrado na 'precarização', dizer que há 'vantagens e desvantagens' e pedir 'equilíbrio' enfraquece a problematização e deixa indefinido o argumento central sobre ausência de garantias e dependência algorítmica.",
+    "didacticTip": "Em temas que já trazem um recorte crítico explícito (como 'precarização' ou 'desafios'), evite neutralizar a tese equilibrando prós e contras sem posicionamento.",
+    "practicalExample": "Embora os aplicativos digitais ampliem oportunidades de renda imediata no Brasil, a precarização desse modelo de trabalho se aprofunda pela ausência de garantias trabalhistas e pelo controle algorítmico exaustivo sobre os trabalhadores."
+  },
+  {
+    "id": "teses-vagas-13",
+    "topicId": "teses-vagas",
+    "difficulty": "dificil",
+    "theme": "O impacto das mudanças climáticas na segurança hídrica brasileira",
+    "excerpt": "Na obra 'Cidadania no Brasil', José Murilo de Carvalho analisa os avanços e limites dos direitos sociais no país. Paralelamente, as mudanças climáticas ameaçam o abastecimento de água em várias regiões, evidenciando que esse fenômeno tem causas naturais e humanas que precisam ser compreendidas.",
+    "prompt": "Qual combinação de problemas torna essa introdução argumentativamente frágil?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O parágrafo usa linguagem coloquial e primeira pessoa do plural em toda a extensão.",
+        "wrongExplanation": "O texto mantém registro formal e terceira pessoa do início ao fim."
+      },
+      {
+        "id": "b",
+        "text": "O texto nega que o aquecimento global tenha qualquer relação com atividades humanas.",
+        "wrongExplanation": "O trecho menciona 'causas naturais e humanas', não negando a influência humana."
+      },
+      {
+        "id": "c",
+        "text": "A introdução trata exclusivamente do desperdício doméstico de água tratada.",
+        "wrongExplanation": "O foco do texto é a relação entre mudanças climáticas e abastecimento hídrico, não o consumo doméstico individual."
+      },
+      {
+        "id": "d",
+        "text": "A obra citada na primeira frase é inexistente na historiografia brasileira.",
+        "wrongExplanation": "'Cidadania no Brasil', de José Murilo de Carvalho, é uma obra real e consagrada; o erro é a falta de articulação lógica com o tema ambiental."
+      },
+      {
+        "id": "e",
+        "text": "Há desconexão entre o repertório histórico sobre cidadania e a crise hídrica, somada a uma tese excessivamente genérica ('causas naturais e humanas que precisam ser compreendidas')."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "Não basta citar um livro real: a referência a José Murilo de Carvalho não explica como a cidadania se vincula à crise hídrica, e a tese final ('causas naturais e humanas que precisam ser compreendidas') não aponta nenhum eixo argumentativo concreto.",
+    "didacticTip": "Conecte o repertório diretamente ao direito ameaçado pelo tema e finalize com uma tese que aponte fatores específicos da realidade brasileira.",
+    "practicalExample": "Em 'Cidadania no Brasil', José Murilo de Carvalho demonstra que a efetivação de direitos sociais no país ocorre de modo desigual. Essa assimetria reflete-se na crise hídrica agravada pelas mudanças climáticas, cujos efeitos são potencializados pelo desmatamento e pela gestão precária das bacias."
+  },
+  {
+    "id": "teses-vagas-14",
+    "topicId": "teses-vagas",
+    "difficulty": "dificil",
+    "theme": "Desafios da alfabetização na idade certa no Brasil",
+    "prompt": "Analise as cinco formulações de tese abaixo para o tema da alfabetização na idade certa. Qual delas falha por apresentar apenas um juízo de valor óbvio em vez de uma tese explicativa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Portanto, garantir que toda criança aprenda a ler e escrever no tempo adequado é um dever indiscutível que promove justiça e progresso para o país."
+      },
+      {
+        "id": "b",
+        "text": "Logo, os entraves à alfabetização na idade certa resultam da desigualdade socioeconômica das famílias e da formação continuada insuficiente dos docentes alfabetizadores.",
+        "wrongExplanation": "Essa opção apresenta claramente duas causas estruturais que sustentam o projeto argumentativo."
+      },
+      {
+        "id": "c",
+        "text": "Assim, o atraso na alfabetização infantil decorre tanto da escassez de materiais pedagógicos adequados nas redes públicas quanto da descontinuidade das políticas educacionais.",
+        "wrongExplanation": "Trata-se de tese precisa e direcionada, delimitando dois fatores institucionais objetivos."
+      },
+      {
+        "id": "d",
+        "text": "Desse modo, a persistência de lacunas na aprendizagem inicial da leitura reflete a sobrecarga das salas de aula e a falta de acompanhamento psicopedagógico precoce.",
+        "wrongExplanation": "A alternativa especifica problemas escolares concretos que explicam a demora na alfabetização."
+      },
+      {
+        "id": "e",
+        "text": "Nesse sentido, os déficits de alfabetização nos anos iniciais evidenciam o impacto da insegurança alimentar infantil e da infraestrutura precária de muitas escolas.",
+        "wrongExplanation": "A frase relaciona o problema educacional a fatores sociais e estruturais bem definidos."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "Ninguém discorda de que alfabetizar crianças promove justiça e progresso; por ser um consenso óbvio, essa formulação não problematiza nem explica por que o Brasil ainda falha em garantir a alfabetização na idade certa.",
+    "didacticTip": "Teste sua tese perguntando: 'Alguém discordaria disso ou isso apenas declara algo óbvio?' Uma tese forte explica causas ou tensões do problema.",
+    "practicalExample": "Embora a Constituição assegure o direito à educação básica de qualidade, os entraves à alfabetização na idade certa persistem no Brasil devido à desigualdade estrutural entre redes de ensino e à carência de suporte contínuo aos professores."
+  },
+  {
+    "id": "teses-vagas-15",
+    "topicId": "teses-vagas",
+    "difficulty": "dificil",
+    "theme": "O impacto da adultização precoce na infância contemporânea",
+    "excerpt": "A infância é tradicionalmente compreendida como etapa protegida de descobertas e brincadeiras. Entretanto, a pressão midiática e o consumo infantil aceleram comportamentos adultos em crianças, o que gera diversos efeitos psicológicos e sociais bastante preocupantes atualmente.",
+    "prompt": "Por que, mesmo citando 'pressão midiática' e 'consumo infantil', a cláusula final ('gera diversos efeitos psicológicos e sociais bastante preocupantes atualmente') ainda fragiliza o fechamento dessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque substitui a explicação do tema pela narração de um caso isolado ocorrido em uma escola.",
+        "wrongExplanation": "Não há relato de caso isolado no trecho; a falha está na imprecisão da cláusula conclusiva."
+      },
+      {
+        "id": "b",
+        "text": "Porque deixa a consequência da tese genérica e imprecisa ('diversos efeitos bastante preocupantes'), em vez de nomear claramente o prejuízo ao desenvolvimento emocional e à autonomia infantil."
+      },
+      {
+        "id": "c",
+        "text": "Porque contradiz a ideia de que a infância envolve descobertas e brincadeiras.",
+        "wrongExplanation": "A introdução contrapõe adequadamente a concepção protetora da infância à realidade da adultização precoce."
+      },
+      {
+        "id": "d",
+        "text": "Porque emprega o verbo 'aceleram' no plural de forma incorreta para o sujeito composto.",
+        "wrongExplanation": "Como o sujeito é composto ('a pressão midiática e o consumo infantil'), o verbo no plural ('aceleram') está gramaticalmente correto."
+      },
+      {
+        "id": "e",
+        "text": "Porque restringe a adultização precoce exclusivamente a crianças que não têm acesso à internet.",
+        "wrongExplanation": "O texto não faz essa restrição; ele associa o fenômeno justamente à pressão midiática e ao consumo."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A introdução começa bem ao indicar duas causas ('pressão midiática' e 'consumo infantil'), mas perde força ao encerrar com 'diversos efeitos bastante preocupantes atualmente', fórmula vaga e pouco informativa que deveria nomear os danos concretos (como ansiedade precoce e erotização/consumismo).",
+    "didacticTip": "Evite enfraquecer uma boa frase com fechos vagos como 'gera diversos efeitos preocupantes'; especifique exatamente qual dano ou conflito resulta do problema.",
+    "practicalExample": "Embora a infância deva ser resguardada como fase de desenvolvimento lúdico, a adultização precoce tem se intensificado no Brasil, impulsionada pela exposição mercadológica nas redes digitais e pela cobrança prematura de padrões estéticos adultos."
+  }
+]

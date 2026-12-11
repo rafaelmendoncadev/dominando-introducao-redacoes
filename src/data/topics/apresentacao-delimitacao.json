@@ -1,0 +1,569 @@
+[
+  {
+    "id": "apresentacao-delimitacao-01",
+    "topicId": "apresentacao-delimitacao",
+    "difficulty": "facil",
+    "theme": "Desafios da inclusão escolar de alunos autistas no Brasil",
+    "prompt": "Para uma redação com o tema 'Desafios para a inclusão escolar de crianças com transtorno do espectro autista no Brasil', qual frase delimita integralmente o recorte proposto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A educação é um fator relevante para o futuro de qualquer nação desenvolvida.",
+        "wrongExplanation": "Essa frase menciona apenas educação em geral, omitindo inclusão escolar, crianças autistas e a realidade brasileira."
+      },
+      {
+        "id": "b",
+        "text": "No Brasil, a inclusão escolar de crianças autistas ainda enfrenta barreiras estruturais e pedagógicas."
+      },
+      {
+        "id": "c",
+        "text": "Diversas doenças neurológicas vêm sendo estudadas por pesquisadores internacionais recentemente.",
+        "wrongExplanation": "Tratar o tema como estudo médico internacional desvia da inclusão escolar de crianças autistas no Brasil."
+      },
+      {
+        "id": "d",
+        "text": "As escolas brasileiras precisam melhorar bastante sua infraestrutura física nas próximas décadas.",
+        "wrongExplanation": "Embora mencione escolas brasileiras, omite o público-alvo (crianças autistas) e o foco específico da inclusão escolar."
+      },
+      {
+        "id": "e",
+        "text": "O preconceito contra diferentes grupos sociais gera problemas graves no mundo atual.",
+        "wrongExplanation": "A frase é excessivamente ampla e não especifica nem o ambiente escolar, nem as crianças autistas, nem o Brasil."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A alternativa contempla todos os núcleos da frase-tema: espaço (Brasil), campo de atuação (inclusão escolar), público (crianças autistas) e problematização (barreiras estruturais e pedagógicas).",
+    "didacticTip": "Antes de redigir a introdução, sublinhe todas as palavras-chave da frase-tema e certifique-se de que todas apareçam ou sejam retomadas no parágrafo.",
+    "practicalExample": "Embora a legislação assegure matrícula regular, a inclusão escolar de crianças autistas no Brasil esbarra na falta de capacitação docente e apoio multidisciplinar."
+  },
+  {
+    "id": "apresentacao-delimitacao-02",
+    "topicId": "apresentacao-delimitacao",
+    "difficulty": "facil",
+    "theme": "Impactos do lixo eletrônico no Brasil",
+    "excerpt": "O avanço tecnológico multiplicou o uso de celulares e computadores em todo o mundo. Contudo, a preservação do planeta depende da conscientização das pessoas sobre a natureza, já que o ser humano precisa cuidar melhor dos recursos naturais para garantir o futuro.",
+    "prompt": "Considerando o tema 'Os desafios do descarte adequado de lixo eletrônico no Brasil', qual é a falha de delimitação desse parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ele trata da preservação ambiental de forma genérica, sem mencionar o lixo eletrônico nem o Brasil."
+      },
+      {
+        "id": "b",
+        "text": "Ele cita celulares e computadores logo na primeira frase da introdução.",
+        "wrongExplanation": "Citar celulares e computadores na abertura é adequado; o problema é não retomar esses dispositivos sob a ótica do descarte."
+      },
+      {
+        "id": "c",
+        "text": "Ele reconhece que a preservação do planeta exige conscientização da sociedade.",
+        "wrongExplanation": "Reconhecer a importância ambiental não é incorreto por si só, mas permanecer apenas nisso deixa o tema sem delimitação."
+      },
+      {
+        "id": "d",
+        "text": "Ele usa o conector 'Contudo' para iniciar o segundo período do parágrafo.",
+        "wrongExplanation": "O conector não é a causa do desvio; o erro está na substituição do recorte específico por ideias amplas sobre natureza."
+      },
+      {
+        "id": "e",
+        "text": "Ele utiliza apenas dois períodos para apresentar as ideias da introdução.",
+        "wrongExplanation": "Dois períodos bem construídos podem delimitar um tema perfeitamente quando trazem os termos específicos do recorte."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "O parágrafo começa falando de aparelhos tecnológicos, mas dilui o recorte em generalidades sobre 'natureza' e 'planeta', omitindo o descarte de lixo eletrônico e o contexto brasileiro.",
+    "didacticTip": "Não troque um problema específico (como lixo eletrônico) por termos amplos demais (como 'cuidar da natureza'), sob pena de tangenciar o tema.",
+    "practicalExample": "Apesar do rápido descarte de aparelhos digitais, a reciclagem de lixo eletrônico no Brasil ainda é insuficiente devido à baixa logística reversa e à desinformação."
+  },
+  {
+    "id": "apresentacao-delimitacao-03",
+    "topicId": "apresentacao-delimitacao",
+    "difficulty": "facil",
+    "theme": "Desafios da persistência da violência contra idosos",
+    "excerpt": "O Brasil passa por um rápido processo de envelhecimento populacional. Nesse cenário, torna-se urgente enfrentar a violência contra a pessoa idosa, um problema frequentemente silenciado dentro do próprio ambiente doméstico e agravado pela dependência financeira e pela omissão social.",
+    "prompt": "Quais elementos da segunda frase garantem uma delimitação precisa do tema proposto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Apenas a expressão 'Nesse cenário', que substitui qualquer referência à faixa etária.",
+        "wrongExplanation": "'Nesse cenário' é apenas um conector coesivo; o público específico é nomeado diretamente em 'pessoa idosa'."
+      },
+      {
+        "id": "b",
+        "text": "A definição explícita do problema (violência contra a pessoa idosa) e seu contexto principal (ambiente doméstico)."
+      },
+      {
+        "id": "c",
+        "text": "A menção exclusiva à velocidade do envelhecimento populacional sem citar agressões.",
+        "wrongExplanation": "O envelhecimento aparece na primeira frase como contexto; a delimitação central ocorre na segunda ao focar a violência."
+      },
+      {
+        "id": "d",
+        "text": "O uso do adjetivo 'urgente' sem especificar quem sofre a violência nem onde ela ocorre.",
+        "wrongExplanation": "O texto especifica claramente quem sofre ('pessoa idosa') e onde costuma ocorrer ('ambiente doméstico')."
+      },
+      {
+        "id": "e",
+        "text": "A descrição estatística do número exato de delegacias especializadas em cada estado.",
+        "wrongExplanation": "O parágrafo não menciona delegacias estaduais nem números estatísticos."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Ao nomear explicitamente a 'violência contra a pessoa idosa' e situá-la com frequência no ambiente doméstico brasileiro, o autor recorta o assunto com exatidão.",
+    "didacticTip": "Apresente com clareza o fenômeno central, quem é afetado por ele e o contexto social em que se manifesta.",
+    "practicalExample": "Embora o Brasil registre aumento da expectativa de vida, a violência contra idosos persiste no seio familiar diante da vulnerabilidade física e da baixa denúncia."
+  },
+  {
+    "id": "apresentacao-delimitacao-04",
+    "topicId": "apresentacao-delimitacao",
+    "difficulty": "facil",
+    "theme": "Democratização do acesso à internet em zonas rurais",
+    "prompt": "Se a proposta de redação pede para discutir 'A desigualdade no acesso à internet nas zonas rurais do Brasil', qual introdução respeita melhor a delimitação espacial e social do tema?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A internet tornou-se indispensável no século XXI, mas ainda há lentidão de sinal em bairros centrais das metrópoles.",
+        "wrongExplanation": "Focar bairros centrais das metrópoles desloca o recorte pedido, que exige atenção específica às zonas rurais."
+      },
+      {
+        "id": "b",
+        "text": "A tecnologia evoluiu rapidamente no planeta, permitindo que jovens de grandes países joguem on-line todos os dias.",
+        "wrongExplanation": "Essa frase ignora tanto a desigualdade quanto as zonas rurais e o Brasil."
+      },
+      {
+        "id": "c",
+        "text": "Embora a conectividade impulsione a cidadania digital, milhões de moradores das áreas rurais brasileiras seguem excluídos desse direito."
+      },
+      {
+        "id": "d",
+        "text": "O setor agrícola brasileiro bate recordes de exportação de grãos graças ao clima favorável de diversas regiões.",
+        "wrongExplanation": "Tratar de exportação de grãos e clima foge da questão da inclusão digital nas comunidades rurais."
+      },
+      {
+        "id": "e",
+        "text": "As redes sociais têm causado ansiedade em adolescentes urbanos que passam muitas horas diante das telas.",
+        "wrongExplanation": "Discutir excesso de telas em adolescentes urbanos inverte o problema da exclusão e altera o espaço rural pedido."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "A alternativa retoma com precisão os quatro pilares do tema: acesso à internet (conectividade), desigualdade (excluídos desse direito), recorte espacial (áreas rurais) e país (brasileiras).",
+    "didacticTip": "Fique atento a recortes geográficos e sociais da proposta, como 'zonas rurais', 'periferias' ou 'juventude', para não generalizar tudo para as capitais.",
+    "practicalExample": "Enquanto centros urbanos concentram redes de alta velocidade, a população rural brasileira enfrenta exclusão digital devido ao baixo investimento em infraestrutura."
+  },
+  {
+    "id": "apresentacao-delimitacao-05",
+    "topicId": "apresentacao-delimitacao",
+    "difficulty": "facil",
+    "theme": "Desafios da doação de livros e incentivo às bibliotecas públicas",
+    "excerpt": "Os livros acompanham o desenvolvimento cultural da humanidade há milênios. No Brasil, porém, a precariedade das bibliotecas públicas limita o acesso democrático à leitura, sobretudo em municípios periféricos e cidades do interior.",
+    "prompt": "Qual expressão no segundo período ajuda a delimitar o problema no espaço social e geográfico?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A expressão 'há milênios', presente no início do texto.",
+        "wrongExplanation": "'Há milênios' refere-se a um tempo indefinido e amplo na primeira frase, sem delimitar o recorte brasileiro atual."
+      },
+      {
+        "id": "b",
+        "text": "Apenas a conjunção 'porém', isolada de qualquer substantivo.",
+        "wrongExplanation": "A conjunção 'porém' indica contraste, mas são os termos espaciais e institucionais que delimitam o problema."
+      },
+      {
+        "id": "c",
+        "text": "A palavra 'livros', que substitui a discussão sobre políticas públicas.",
+        "wrongExplanation": "'Livros' aparece na primeira frase de modo geral; a delimitação está na precariedade das bibliotecas públicas no Brasil."
+      },
+      {
+        "id": "d",
+        "text": "A menção às 'bibliotecas públicas' no Brasil, com foco em 'municípios periféricos e cidades do interior'."
+      },
+      {
+        "id": "e",
+        "text": "O adjetivo 'cultural', usado para caracterizar o passado da humanidade.",
+        "wrongExplanation": "O termo 'cultural' qualifica o desenvolvimento humano amplo, não o recorte específico do problema atual."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "Especificar 'bibliotecas públicas', 'no Brasil' e 'municípios periféricos e cidades do interior' restringe o assunto de forma clara, evitando que o texto fale apenas de hábitos genéricos de leitura.",
+    "didacticTip": "Quanto mais claro for o espaço e a instituição delimitados na sua introdução, mais concreta e convincente ficará a sua tese.",
+    "practicalExample": "Embora a leitura forme cidadãos críticos, a escassez de bibliotecas públicas equipadas no Brasil restringe esse direito principalmente a áreas centrais."
+  },
+  {
+    "id": "apresentacao-delimitacao-06",
+    "topicId": "apresentacao-delimitacao",
+    "difficulty": "intermediario",
+    "theme": "Estigmas associados às doenças mentais no ambiente de trabalho",
+    "excerpt": "O ritmo acelerado da economia contemporânea impõe metas cada vez mais rígidas aos profissionais. Apesar dos debates crescentes sobre bem-estar, o estigma contra transtornos mentais no ambiente corporativo brasileiro ainda silencia trabalhadores em sofrimento e dificulta a busca por tratamento.",
+    "prompt": "Por que esse parágrafo apresenta uma delimitação temática mais madura do que simplesmente dizer 'o preconceito contra doenças mentais é ruim'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque substitui o termo 'transtornos mentais' por doenças físicas mais conhecidas.",
+        "wrongExplanation": "O parágrafo mantém explicitamente o foco nos 'transtornos mentais', sem trocá-los por doenças físicas."
+      },
+      {
+        "id": "b",
+        "text": "Porque especifica o ambiente corporativo brasileiro, o fenômeno do estigma e seus efeitos nos trabalhadores."
+      },
+      {
+        "id": "c",
+        "text": "Porque evita mencionar o Brasil para que o argumento valha para qualquer continente.",
+        "wrongExplanation": "O texto menciona explicitamente 'ambiente corporativo brasileiro', delimitando o recorte nacional."
+      },
+      {
+        "id": "d",
+        "text": "Porque descreve um tratamento psicológico específico indicado para cada profissão.",
+        "wrongExplanation": "O parágrafo não descreve tratamentos clínicos; ele analisa o impacto social do estigma no trabalho."
+      },
+      {
+        "id": "e",
+        "text": "Porque conclui o texto afirmando que debates sobre bem-estar já eliminaram o preconceito.",
+        "wrongExplanation": "Ao contrário, o texto usa 'Apesar dos debates' para mostrar que o estigma ainda persiste."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Em vez de fazer um juízo genérico, o autor delimita o espaço (ambiente corporativo brasileiro), o objeto (estigma contra transtornos mentais) e a consequência concreta (silenciamento e bloqueio ao cuidado).",
+    "didacticTip": "Evite expressões vagas como 'isso é ruim'; delimite em qual esfera social o problema acontece e quem sofre suas consequências.",
+    "practicalExample": "Ainda que a saúde emocional ganhe destaque, o estigma no mercado de trabalho brasileiro leva profissionais adoecidos a ocultar sintomas por medo de demissão."
+  },
+  {
+    "id": "apresentacao-delimitacao-07",
+    "topicId": "apresentacao-delimitacao",
+    "difficulty": "intermediario",
+    "theme": "Combate ao abandono afetivo e material de idosos",
+    "excerpt": "O Estatuto da Pessoa Idosa estabelece a responsabilidade compartilhada entre família, sociedade e poder público no amparo aos mais velhos. Contudo, o abandono de idosos em instituições ou em residências isoladas evidencia uma grave ruptura ética no Brasil contemporâneo.",
+    "prompt": "Em um tema cujo título seja 'Os desafios do combate ao abandono afetivo de idosos no Brasil', qual ajuste tornaria a delimitação ainda mais exata?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Substituir 'abandono de idosos' por 'abandono de animais domésticos nas cidades'.",
+        "wrongExplanation": "Trocar o sujeito por animais domésticos provocaria fuga total do tema proposto."
+      },
+      {
+        "id": "b",
+        "text": "Retirar a referência ao Estatuto da Pessoa Idosa porque leis não servem para introduções.",
+        "wrongExplanation": "Leis reais e pertinentes ao tema são excelentes recursos de contextualização na introdução."
+      },
+      {
+        "id": "c",
+        "text": "Explicitar a dimensão afetiva desse abandono, além do isolamento físico, para aderir integralmente ao recorte."
+      },
+      {
+        "id": "d",
+        "text": "Trocar 'Brasil contemporâneo' por 'século XVI' para ampliar a análise histórica.",
+        "wrongExplanation": "Deslocar o recorte para o século XVI afastaria o texto do debate contemporâneo solicitado."
+      },
+      {
+        "id": "e",
+        "text": "Eliminar qualquer menção ao papel da família para focar somente em hospitais privados.",
+        "wrongExplanation": "O abandono afetivo envolve diretamente os vínculos familiares; retirar a família enfraqueceria a delimitação."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Quando a frase-tema destaca um qualificador específico, como 'abandono afetivo', a introdução deve explicitar a carência de vínculos e cuidado emocional, e não tratar apenas do abandono físico.",
+    "didacticTip": "Observe adjetivos e especificadores na frase-tema (como 'afetivo', 'digital', 'escolar', 'urbano'); eles definem o recorte exato que você precisa destacar.",
+    "practicalExample": "Apesar do amparo previsto no Estatuto da Pessoa Idosa, o abandono afetivo cresce no Brasil quando vínculos familiares se rompem diante da negligência emocional."
+  },
+  {
+    "id": "apresentacao-delimitacao-08",
+    "topicId": "apresentacao-delimitacao",
+    "difficulty": "intermediario",
+    "theme": "Desafios da segurança no trânsito entre jovens condutores",
+    "excerpt": "A imprudência ao volante provoca milhares de vítimas anualmente nas vias brasileiras. Entre os fatores preocupantes está o comportamento de jovens condutores, frequentemente associado ao excesso de velocidade e ao consumo de álcool.",
+    "prompt": "Que papel a segunda frase desempenha na delimitação temática desse parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Amplia o assunto do trânsito para incluir acidentes aéreos e marítimos no país.",
+        "wrongExplanation": "O texto permanece restrito ao trânsito rodoviário e aos condutores, sem abordar transportes aéreos ou marítimos."
+      },
+      {
+        "id": "b",
+        "text": "Contradiz a primeira frase ao afirmar que não há vítimas nas vias brasileiras.",
+        "wrongExplanation": "A segunda frase aprofunda e especifica os fatores ligados às vítimas mencionadas na abertura."
+      },
+      {
+        "id": "c",
+        "text": "Encerra o parágrafo sem mencionar nenhuma causa associada aos acidentes.",
+        "wrongExplanation": "A frase menciona explicitamente duas causas: excesso de velocidade e consumo de álcool."
+      },
+      {
+        "id": "d",
+        "text": "Estreita o tema amplo do trânsito para o grupo específico dos jovens condutores e suas condutas de risco."
+      },
+      {
+        "id": "e",
+        "text": "Substitui o recorte brasileiro por uma análise sobre o trânsito europeu.",
+        "wrongExplanation": "O recorte permanece brasileiro, conforme estabelecido já na primeira frase ('vias brasileiras')."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "A primeira frase apresenta o panorama geral do trânsito no Brasil, e a segunda afunila exatamente para o recorte específico: jovens condutores e comportamentos de risco.",
+    "didacticTip": "Use o movimento de afunilamento: parta do problema em escala geral e restrinja na frase seguinte ao grupo ou recorte exato do tema.",
+    "practicalExample": "Embora campanhas educativas alertem sobre riscos nas estradas, acidentes envolvendo jovens condutores ainda persistem devido à imprudência e à baixa fiscalização."
+  },
+  {
+    "id": "apresentacao-delimitacao-09",
+    "topicId": "apresentacao-delimitacao",
+    "difficulty": "intermediario",
+    "theme": "Sub-representação feminina na política brasileira",
+    "excerpt": "Embora as mulheres representem mais da metade da população brasileira, sua presença nos espaços de decisão política segue desproporcionalmente baixa. Esse desequilíbrio reflete barreiras históricas da cultura política nacional e a escassez de incentivo efetivo às candidaturas femininas.",
+    "prompt": "Qual aspecto comprova que a delimitação do tema é objetiva e fiel ao recorte político-social?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A comparação genérica entre homens e mulheres em esportes olímpicos.",
+        "wrongExplanation": "O trecho não cita esportes olímpicos; concentra-se nos espaços de decisão política e candidaturas."
+      },
+      {
+        "id": "b",
+        "text": "A descrição biográfica da primeira parlamentar eleita em outro continente.",
+        "wrongExplanation": "Não há biografia nem menção a outros continentes; o foco está na política nacional."
+      },
+      {
+        "id": "c",
+        "text": "A recusa em apontar fatores que expliquem a baixa participação feminina.",
+        "wrongExplanation": "O texto aponta fatores claros: barreiras da cultura política e pouco incentivo às candidaturas femininas."
+      },
+      {
+        "id": "d",
+        "text": "O uso exclusivo de gírias eleitorais para criticar partidos políticos específicos.",
+        "wrongExplanation": "O texto mantém linguagem formal e analítica, sem gírias nem ataques a partidos individuais."
+      },
+      {
+        "id": "e",
+        "text": "A articulação precisa entre maioria demográfica feminina, baixa presença no poder decisório e recorte nacional."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "Contrastar a maioria populacional das mulheres no Brasil com sua sub-representação nos cargos de decisão delimita exatamente o déficit democrático em pauta.",
+    "didacticTip": "Contrastes objetivos entre um direito ou proporção social e sua ausência nos espaços de poder delimitam o problema com grande precisão.",
+    "practicalExample": "Apesar de formarem a maioria do eleitorado brasileiro, as mulheres ainda ocupam minoria nos parlamentos devido à cultura política excludente e ao baixo financiamento."
+  },
+  {
+    "id": "apresentacao-delimitacao-10",
+    "topicId": "apresentacao-delimitacao",
+    "difficulty": "intermediario",
+    "theme": "Impactos da poluição luminosa nas cidades e na biodiversidade",
+    "excerpt": "A iluminação pública artificial trouxe segurança e dinamismo às noites das grandes cidades. Entretanto, o uso excessivo e mal direcionado de luzes urbanas gera poluição luminosa, fenômeno que altera o ciclo biológico humano e desorienta espécies noturnas.",
+    "prompt": "Se o tema proposto for 'Os efeitos da poluição luminosa na saúde humana e nos ecossistemas urbanos', como se avalia a delimitação feita nesse parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Completa, pois contempla a poluição luminosa urbana e seus impactos tanto na saúde humana quanto na fauna."
+      },
+      {
+        "id": "b",
+        "text": "Incompleta, pois ignora totalmente a iluminação das cidades e trata apenas de florestas remotas.",
+        "wrongExplanation": "O parágrafo aborda diretamente as luzes urbanas das grandes cidades e suas consequências."
+      },
+      {
+        "id": "c",
+        "text": "Equivocada, pois defende que toda iluminação pública deveria ser desligada permanentemente.",
+        "wrongExplanation": "A primeira frase reconhece os benefícios da iluminação pública para a segurança e o dinamismo; a crítica recai sobre o excesso mal direcionado."
+      },
+      {
+        "id": "d",
+        "text": "Superficial, pois evita usar o conceito central 'poluição luminosa' no texto.",
+        "wrongExplanation": "O conceito 'poluição luminosa' é nomeado explicitamente e explicado logo após na mesma frase."
+      },
+      {
+        "id": "e",
+        "text": "Deslocada, pois substitui a discussão ambiental por uma análise sobre tarifas de energia elétrica.",
+        "wrongExplanation": "Tarifas de energia não são sequer mencionadas; o foco está no ciclo biológico humano e nas espécies noturnas."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "O parágrafo abrange todas as dimensões do recorte solicitado: reconhece o papel da iluminação urbana, nomeia a poluição luminosa e delimita seus efeitos humanos e ecológicos.",
+    "didacticTip": "Quando um tema traz dois eixos ligados por 'e' (como 'saúde humana e ecossistemas'), certifique-se de contemplar ambos na apresentação da introdução.",
+    "practicalExample": "Embora a iluminação urbana favoreça a circulação noturna, seu excesso compromete o sono humano e desequilibra ecossistemas locais pela poluição luminosa."
+  },
+  {
+    "id": "apresentacao-delimitacao-11",
+    "topicId": "apresentacao-delimitacao",
+    "difficulty": "intermediario",
+    "theme": "Desafios da preservação do patrimônio arquitetônico histórico",
+    "excerpt": "Centros históricos brasileiros guardam testemunhos materiais da formação cultural e social do país. Contudo, muitos casarões e monumentos antigos sofrem degradação contínua, cenário impulsionado pela especulação imobiliária e pela falta de manutenção preventiva.",
+    "prompt": "Qual elemento demonstra que o autor delimitou corretamente o tema sem confundi-lo com outros tipos de patrimônio?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A menção específica a 'centros históricos brasileiros', 'casarões e monumentos antigos'."
+      },
+      {
+        "id": "b",
+        "text": "O elogio exclusivo à culinária típica e às danças folclóricas regionais.",
+        "wrongExplanation": "Culinária e danças seriam patrimônio imaterial; o parágrafo trata exatamente do patrimônio arquitetônico material."
+      },
+      {
+        "id": "c",
+        "text": "A substituição de monumentos brasileiros por ruínas da Roma Antiga.",
+        "wrongExplanation": "Não há menção à Roma Antiga; o foco permanece nos centros históricos brasileiros."
+      },
+      {
+        "id": "d",
+        "text": "A omissão de quaisquer fatores econômicos ou administrativos ligados ao problema.",
+        "wrongExplanation": "Especulação imobiliária e falta de manutenção preventiva são fatores econômicos e administrativos citados na tese."
+      },
+      {
+        "id": "e",
+        "text": "A troca do termo 'degradação' por uma narrativa sobre turismo de aventura.",
+        "wrongExplanation": "O texto não fala de turismo de aventura, mantendo o foco na degradação arquitetônica."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "Nomear 'centros históricos brasileiros', 'casarões' e 'monumentos antigos' garante precisão lexical e delimita exatamente o patrimônio arquitetônico material.",
+    "didacticTip": "Escolha substantivos concretos ligados ao recorte do tema para evitar confundir conceitos parecidos, como patrimônio material e imaterial.",
+    "practicalExample": "Apesar do valor simbólico dos conjuntos arquitetônicos históricos, o descaso público e a pressão imobiliária aceleram a deterioração da memória urbana brasileira."
+  },
+  {
+    "id": "apresentacao-delimitacao-12",
+    "topicId": "apresentacao-delimitacao",
+    "difficulty": "dificil",
+    "theme": "Desafios da educação financeira entre jovens brasileiros",
+    "excerpt": "O acesso precoce a cartões digitais e compras em um clique transformou os hábitos de consumo da juventude. No entanto, a ausência de educação financeira nas escolas brasileiras contribui para o endividamento prematuro de jovens adultos, quadro reforçado pelo estímulo publicitário constante e pela falta de diálogo familiar sobre orçamento.",
+    "prompt": "Considerando a delimitação exigida pelo tema 'Caminhos para promover a educação financeira entre jovens no Brasil', qual avaliação sobre o parágrafo está correta?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O parágrafo falha porque menciona cartões digitais, o que anula a relação com o orçamento.",
+        "wrongExplanation": "Cartões digitais tornam o gasto menos perceptível e justificam ainda mais a necessidade de educação financeira."
+      },
+      {
+        "id": "b",
+        "text": "A delimitação é sólida: articula contexto de consumo digital, público jovem, contexto escolar brasileiro e causas do problema."
+      },
+      {
+        "id": "c",
+        "text": "Falta delimitação porque a introdução não calcula a taxa básica de juros vigente no país.",
+        "wrongExplanation": "Não é necessário citar a taxa básica de juros na introdução para delimitar o problema educacional juvenil."
+      },
+      {
+        "id": "d",
+        "text": "O texto restringe-se ao tema de segurança bancária contra fraudes eletrônicas.",
+        "wrongExplanation": "O foco recai sobre educação financeira, consumo e endividamento, não sobre fraudes bancárias."
+      },
+      {
+        "id": "e",
+        "text": "A expressão 'jovens adultos' contradiz totalmente a primeira frase sobre a juventude.",
+        "wrongExplanation": "A transição da juventude escolar para a vida de jovem adulto mostra justamente a continuidade do impacto financeiro."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Todos os núcleos temáticos estão presentes e interligados: consumo digital contemporâneo, ausência de educação financeira escolar no Brasil, público jovem e causas sociais claras.",
+    "didacticTip": "Verifique se sua introdução responde com precisão a quatro marcadores de delimitação: o quê, quem, onde e por quê.",
+    "practicalExample": "Embora jovens brasileiros lidem cedo com transações digitais, a falta de educação financeira escolar amplia o endividamento precoce diante do apelo consumista."
+  },
+  {
+    "id": "apresentacao-delimitacao-13",
+    "topicId": "apresentacao-delimitacao",
+    "difficulty": "dificil",
+    "theme": "Invisibilidade das doenças raras no sistema de saúde",
+    "excerpt": "A saúde pública brasileira alcançou conquistas importantes no controle de diversas enfermidades comuns. Entretanto, pacientes com doenças raras ainda enfrentam longas jornadas até o diagnóstico e acesso irregular a medicamentos de alto custo, realidade agravada pela escassez de centros especializados e pela baixa divulgação científica sobre essas condições.",
+    "prompt": "Qual estratégia de delimitação evita que o texto caia em uma abordagem genérica sobre 'problemas nos hospitais brasileiros'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O contraste explícito entre enfermidades comuns e a especificidade das doenças raras (diagnóstico tardio e fármacos)."
+      },
+      {
+        "id": "b",
+        "text": "A abertura com elogios gerais ao sistema de saúde sem mencionar nenhum obstáculo concreto.",
+        "wrongExplanation": "A abertura apenas prepara o contraste; o que impede a generalização é o recorte específico da segunda frase."
+      },
+      {
+        "id": "c",
+        "text": "A omissão de referências a centros especializados e à pesquisa científica nacional.",
+        "wrongExplanation": "Pelo contrário, citar centros especializados e divulgação científica reforça as particularidades das doenças raras."
+      },
+      {
+        "id": "d",
+        "text": "A afirmação de que todos os hospitais enfrentam falta de leitos em emergências comuns.",
+        "wrongExplanation": "Falar de leitos em emergências comuns justamente diluiria o tema específico das doenças raras."
+      },
+      {
+        "id": "e",
+        "text": "O emprego do termo 'realidade agravada' sem especificar a qual grupo de pacientes se refere.",
+        "wrongExplanation": "A expressão retoma claramente os 'pacientes com doenças raras' citados imediatamente antes."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "Ao contrapor o avanço no atendimento a doenças comuns às dificuldades peculiares das doenças raras (diagnóstico demorado e alto custo de medicamentos), o autor evita clichês sobre saúde geral.",
+    "didacticTip": "Em temas específicos dentro de áreas amplas (como saúde ou educação), mostre na delimitação o que diferencia esse problema dos demais problemas gerais da área.",
+    "practicalExample": "Apesar dos avanços no tratamento de moléstias frequentes, portadores de doenças raras enfrentam invisibilidade clínica no Brasil por lacunas diagnósticas e restrições de acesso."
+  },
+  {
+    "id": "apresentacao-delimitacao-14",
+    "topicId": "apresentacao-delimitacao",
+    "difficulty": "dificil",
+    "theme": "Desafios da inserção de refugiados no Brasil",
+    "excerpt": "Ao longo da história, o Brasil recebeu fluxos migratórios que contribuíram para sua formação cultural e econômica. Atualmente, contudo, imigrantes e refugiados que chegam ao país enfrentam entraves burocráticos, barreiras linguísticas e xenofobia, fatores que dificultam sua integração digna na sociedade.",
+    "prompt": "Se o tema exigir foco específico em 'refugiados no mercado de trabalho brasileiro', qual ajuste de delimitação é indispensável nessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Suprimir a menção histórica à formação cultural brasileira e falar apenas da Europa medieval.",
+        "wrongExplanation": "Trocar a história migratória brasileira pela Europa medieval afastaria ainda mais o parágrafo do recorte nacional."
+      },
+      {
+        "id": "b",
+        "text": "Especificar como esses entraves bloqueiam o acesso ao emprego formal e à validação de diplomas no Brasil."
+      },
+      {
+        "id": "c",
+        "text": "Substituir o termo 'refugiados' por 'turistas estrangeiros' em toda a segunda frase.",
+        "wrongExplanation": "Turistas e refugiados são grupos distintos; essa troca provocaria grave fuga ao recorte temático."
+      },
+      {
+        "id": "d",
+        "text": "Retirar a menção à xenofobia e às barreiras linguísticas porque não afetam o emprego.",
+        "wrongExplanation": "Barreiras linguísticas e xenofobia afetam diretamente a contratação e a permanência no emprego."
+      },
+      {
+        "id": "e",
+        "text": "Alterar a introdução para analisar exclusivamente a saída de brasileiros para o exterior.",
+        "wrongExplanation": "Inverter o fluxo migratório para a emigração de brasileiros desvia do tema sobre refugiados no Brasil."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A introdução atual trata da integração social ampla; para atender com rigor ao recorte 'mercado de trabalho', deve delimitar como burocracia, língua e xenofobia dificultam a inserção laboral formal.",
+    "didacticTip": "Leia novamente a frase-tema após rascunhar sua introdução para verificar se o domínio específico (como trabalho, escola ou saúde) ficou explícito.",
+    "practicalExample": "Embora o Brasil tenha tradição acolhedora, refugiados enfrentam obstáculos para ingressar no mercado de trabalho formal devido à revalidação lenta de diplomas e à xenofobia."
+  },
+  {
+    "id": "apresentacao-delimitacao-15",
+    "topicId": "apresentacao-delimitacao",
+    "difficulty": "dificil",
+    "theme": "Impactos da obsolescência programada no consumo juvenil",
+    "prompt": "Considere o tema 'Os impactos da obsolescência programada nos hábitos de consumo e no ambiente'. Qual abertura realiza a delimitação mais completa sem copiar mecanicamente a frase-tema?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O consumo cresce cada dia mais no mundo moderno, gerando muitas compras desnecessárias em lojas físicas.",
+        "wrongExplanation": "A frase não apresenta o conceito específico de obsolescência programada nem relaciona o problema ao desgaste ambiental."
+      },
+      {
+        "id": "b",
+        "text": "Os impactos da obsolescência programada nos hábitos de consumo e no ambiente são temas importantes hoje.",
+        "wrongExplanation": "Além de copiar literalmente a frase-tema, essa abertura não analisa nem contextualiza o problema."
+      },
+      {
+        "id": "c",
+        "text": "A prática industrial de reduzir intencionalmente a vida útil de produtos acelera a troca precoce de bens e multiplica o descarte nocivo aos ecossistemas."
+      },
+      {
+        "id": "d",
+        "text": "Muitos aparelhos eletrônicos possuem design sofisticado que atrai consumidores exigentes em países desenvolvidos.",
+        "wrongExplanation": "Focar apenas no design atrativo omite a redução planejada de durabilidade e seus impactos ambientais."
+      },
+      {
+        "id": "e",
+        "text": "A preservação das florestas tropicais exige fiscalização contra queimadas ilegais durante o período de estiagem.",
+        "wrongExplanation": "Queimadas florestais não pertencem ao recorte específico da obsolescência programada e do consumo."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Ao parafrasear com precisão o que é obsolescência programada ('reduzir intencionalmente a vida útil de produtos') e vinculá-la à troca acelerada e ao descarte ecológico, a frase delimita todo o recorte com autoria.",
+    "didacticTip": "Parafrasear os conceitos centrais da frase-tema mostra domínio de vocabulário e evita cópia mecânica do enunciado.",
+    "practicalExample": "Ao encurtar deliberadamente a durabilidade de mercadorias, a obsolescência programada naturaliza o descarte precoce e agrava a pressão sobre os recursos naturais."
+  }
+]

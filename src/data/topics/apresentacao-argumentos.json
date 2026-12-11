@@ -1,0 +1,569 @@
+[
+  {
+    "id": "apresentacao-argumentos-01",
+    "topicId": "apresentacao-argumentos",
+    "difficulty": "facil",
+    "theme": "Desafios para a valorização da educação pública no Brasil",
+    "excerpt": "Na Constituição Federal de 1988, o artigo 205 estabelece a educação como direito de todos e dever do Estado. Entretanto, na prática contemporânea, a precarização do ensino público ainda limita o pleno desenvolvimento cidadão. Esse cenário decorre tanto do subfinanciamento estrutural das escolas quanto da desvalorização profissional dos docentes.",
+    "prompt": "No trecho apresentado, qual segmento da introdução cumpre especificamente o papel de apresentar os argumentos que orientarão a defesa da tese?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"tanto do subfinanciamento estrutural das escolas quanto da desvalorização profissional dos docentes\""
+      },
+      {
+        "id": "b",
+        "text": "\"Na Constituição Federal de 1988, o artigo 205 estabelece a educação como direito de todos\"",
+        "wrongExplanation": "Esse trecho corresponde ao repertório sociocultural usado para contextualizar o tema por contraste, e não à antecipação dos argumentos."
+      },
+      {
+        "id": "c",
+        "text": "\"Entretanto, na prática contemporânea, a precarização do ensino público ainda limita o pleno desenvolvimento cidadão\"",
+        "wrongExplanation": "Essa frase formula a problematização e a tese central do texto, mas ainda não especifica os dois fatores que serão usados para sustentá-la."
+      },
+      {
+        "id": "d",
+        "text": "\"e dever do Estado\", pois indica diretamente quem deve resolver o problema apresentado",
+        "wrongExplanation": "A expressão apenas completa a referência constitucional na contextualização inicial e não funciona como antecipação de eixos argumentativos."
+      },
+      {
+        "id": "e",
+        "text": "\"Esse cenário decorre\", porque retoma o período anterior sem acrescentar novas ideias ao parágrafo",
+        "wrongExplanation": "Esse elemento atua como conector de coesão referencial para introduzir as causas, mas não contém os argumentos em si."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A expressão final anuncia dois eixos causais claros (subfinanciamento estrutural e desvalorização docente) que explicam a tese e organizam o projeto de texto já na introdução.",
+    "didacticTip": "Ao concluir a introdução, pergunte a si mesmo: 'Quais duas causas ou aspectos específicos explicam o problema que acabei de apresentar?' e registre-os de modo objetivo.",
+    "practicalExample": "Desse modo, a persistência dessa problemática resulta não apenas da insuficiência de investimentos estatais, mas também da baixa valorização social da carreira docente."
+  },
+  {
+    "id": "apresentacao-argumentos-02",
+    "topicId": "apresentacao-argumentos",
+    "difficulty": "facil",
+    "theme": "Impactos do uso excessivo de telas por crianças e adolescentes",
+    "excerpt": "A Revolução Digital transformou as formas de interação e aprendizado no século XXI. Contudo, a exposição precoce e prolongada de jovens às telas tem gerado prejuízos ao bem-estar infantojuvenil. Diante disso, torna-se urgente analisar os fatores que intensificam esse quadro.",
+    "prompt": "Em relação à apresentação de argumentos na introdução, qual é a principal limitação do parágrafo acima?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A contextualização inicial aborda tecnologia, o que foge do foco voltado a crianças e adolescentes.",
+        "wrongExplanation": "A menção à Revolução Digital contextualiza adequadamente o cenário contemporâneo antes de delimitar o recorte sobre jovens e telas."
+      },
+      {
+        "id": "b",
+        "text": "O encerramento aponta que existem fatores a analisar, mas não os nomeia nem os antecipa."
+      },
+      {
+        "id": "c",
+        "text": "O parágrafo utiliza linguagem informal inadequada ao gênero dissertativo-argumentativo.",
+        "wrongExplanation": "O registro linguístico está adequado à norma padrão e não apresenta marcas de oralidade ou gírias."
+      },
+      {
+        "id": "d",
+        "text": "A introdução já apresenta o tema completo na primeira frase, dispensando a problematização.",
+        "wrongExplanation": "Na verdade, o tema só é delimitado na segunda frase, que apresenta o recorte do uso excessivo de telas por jovens."
+      },
+      {
+        "id": "e",
+        "text": "O texto deveria incluir uma citação filosófica no último período para substituir a tese.",
+        "wrongExplanation": "O último período da introdução serve para consolidar a tese e antecipar argumentos, e não para ser substituído por uma citação."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Dizer apenas que 'torna-se urgente analisar os fatores' deixa a introdução genérica, pois o leitor não sabe quais causas ou aspectos serão defendidos a partir da tese.",
+    "didacticTip": "Evite expressões vagas como 'há vários fatores' ou 'é preciso analisar as causas' no fecho da introdução; substitua-as pelos argumentos nomeados com clareza.",
+    "practicalExample": "Diante disso, esse quadro agrava-se tanto pela ausência de mediação familiar no ambiente digital quanto pelas estratégias algorítmicas de retenção de atenção."
+  },
+  {
+    "id": "apresentacao-argumentos-03",
+    "topicId": "apresentacao-argumentos",
+    "difficulty": "facil",
+    "theme": "Invisibilidade do trabalho de cuidado realizado por mulheres no Brasil",
+    "prompt": "Por que é estrategicamente recomendável antecipar os argumentos principais no final do parágrafo de introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque substitui a necessidade de apresentar o tema completo na primeira metade do parágrafo.",
+        "wrongExplanation": "A apresentação do tema continua indispensável; a antecipação dos argumentos complementa a tese, não elimina a delimitação temática."
+      },
+      {
+        "id": "b",
+        "text": "Porque permite dispensar repertórios socioculturais em todo o restante da introdução.",
+        "wrongExplanation": "O uso de repertório e a antecipação de argumentos cumprem funções distintas na introdução e costumam atuar juntos."
+      },
+      {
+        "id": "c",
+        "text": "Porque evidencia o projeto de texto ao indicar ao leitor os eixos analíticos que sustentarão a tese."
+      },
+      {
+        "id": "d",
+        "text": "Porque garante que a introdução tenha pelo menos dez linhas de extensão mínima.",
+        "wrongExplanation": "A antecipação dos argumentos visa à organização lógica e à clareza do texto, e não ao preenchimento mecânico de linhas."
+      },
+      {
+        "id": "e",
+        "text": "Porque detalha previamente medidas práticas e soluções concretas para resolver o problema.",
+        "wrongExplanation": "Antecipar argumentos significa indicar causas, consequências ou dimensões do problema, não detalhar medidas resolutivas na introdução."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Anunciar os argumentos na introdução demonstra planejamento textual (projeto de texto), conferindo clareza, direcionamento e previsibilidade lógica à leitura.",
+    "didacticTip": "Pense na última frase da introdução como um mapa resumido: ela deve mostrar em poucas palavras os dois caminhos analíticos da sua tese.",
+    "practicalExample": "Nesse sentido, a invisibilidade do trabalho de cuidado persiste tanto pela naturalização histórica de papéis de gênero quanto pela ausência de políticas públicas de amparo às cuidadoras."
+  },
+  {
+    "id": "apresentacao-argumentos-04",
+    "topicId": "apresentacao-argumentos",
+    "difficulty": "facil",
+    "theme": "Os desafios do combate ao desperdício de alimentos no Brasil",
+    "excerpt": "A Declaração Universal dos Direitos Humanos de 1948 reconhece a alimentação adequada como condição básica para a dignidade. No entanto, no Brasil contemporâneo, milhões de toneladas de comida são descartadas anualmente enquanto parte da população enfrenta a insegurança alimentar.",
+    "prompt": "O trecho acima contextualiza o tema e expõe o problema, mas ainda está incompleto para uma introdução estratégica. Qual frase o completaria melhor com apresentação de argumentos?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Portanto, essa situação é extremamente lamentável e merece a atenção de toda a sociedade brasileira.",
+        "wrongExplanation": "A frase apenas reforça um juízo genérico de indignação sem apresentar os fatores concretos que explicam o desperdício de alimentos."
+      },
+      {
+        "id": "b",
+        "text": "Dessa forma, o Brasil precisa criar urgentemente campanhas de doação e fiscalizar supermercados.",
+        "wrongExplanation": "Essa opção antecipa ações práticas de solução em vez de apresentar os argumentos analíticos que explicam as causas do problema."
+      },
+      {
+        "id": "c",
+        "text": "Logo, torna-se evidente que a fome existe há décadas e continua sendo um grande desafio nacional.",
+        "wrongExplanation": "A alternativa repete a constatação do problema já feita no período anterior, sem introduzir eixos argumentativos."
+      },
+      {
+        "id": "d",
+        "text": "Esse paradoxo resulta tanto de falhas na logística de distribuição quanto da cultura de consumo pautada pelo excesso."
+      },
+      {
+        "id": "e",
+        "text": "Assim, fica claro que os direitos humanos previstos em 1948 são muito importantes para qualquer nação.",
+        "wrongExplanation": "A frase volta ao repertório inicial sem conectar a tese aos argumentos específicos sobre o desperdício de alimentos."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "A frase escolhida retoma o contraste apresentado ('Esse paradoxo') e antecipa dois argumentos objetivos e distintos: falhas logísticas e cultura de consumo excessivo.",
+    "didacticTip": "Use conectores causais como 'resulta de', 'decorre de' ou 'evidencia-se por' na última frase da introdução para ligar diretamente a tese aos argumentos.",
+    "practicalExample": "Esse contraste decorre, sobretudo, das fragilidades no armazenamento agrícola e da padronização estética imposta pelo mercado consumidor."
+  },
+  {
+    "id": "apresentacao-argumentos-05",
+    "topicId": "apresentacao-argumentos",
+    "difficulty": "facil",
+    "theme": "Estigma associado às doenças mentais na sociedade brasileira",
+    "excerpt": "Embora a Organização Mundial da Saúde defina saúde como bem-estar físico, mental e social, o preconceito contra transtornos psíquicos ainda marca a realidade brasileira. Esse cenário problemático se mantém, principalmente, ______________________.",
+    "prompt": "Qual alternativa preenche a lacuna de maneira mais adequada para apresentar dois argumentos coerentes com a introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "porque as pessoas não gostam do assunto e porque muitos problemas acontecem diariamente nas cidades",
+        "wrongExplanation": "A formulação é vaga, coloquial e imprecisa, sem delimitar conceitos ou causas claras para o estigma das doenças mentais."
+      },
+      {
+        "id": "b",
+        "text": "pelo fato de ser necessário ampliar clínicas populares e contratar mais psicólogos na rede pública",
+        "wrongExplanation": "A lacuna pede causas que explicam a manutenção do estigma, e não propostas de ampliação de serviços de saúde."
+      },
+      {
+        "id": "c",
+        "text": "já que o Brasil possui grande extensão territorial e diversas diferenças climáticas entre as regiões",
+        "wrongExplanation": "Os fatores mencionados não possuem relação lógica direta com o preconceito dirigido às doenças mentais."
+      },
+      {
+        "id": "d",
+        "text": "em razão de muitas questões sociais que exigem atenção imediata dos governantes e das famílias",
+        "wrongExplanation": "A expressão 'muitas questões sociais' é genérica e não identifica quais argumentos serão explorados a partir da tese."
+      },
+      {
+        "id": "e",
+        "text": "pela persistência da desinformação social e pela insuficiência de políticas públicas voltadas ao acolhimento psíquico"
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "A opção apresenta dois argumentos complementares e claros, um de ordem cultural (desinformação social) e outro de ordem institucional (insuficiência de políticas públicas).",
+    "didacticTip": "Combinar um fator sociocultural e um fator estatal na apresentação de argumentos costuma garantir eixos distintos e bem delimitados.",
+    "practicalExample": "Nesse contexto, a perpetuação desse estigma decorre tanto da desinformação acerca dos transtornos psíquicos quanto da escassez de investimentos na atenção psicossocial."
+  },
+  {
+    "id": "apresentacao-argumentos-06",
+    "topicId": "apresentacao-argumentos",
+    "difficulty": "intermediario",
+    "theme": "Acesso ao cinema e à democratização cultural no Brasil",
+    "excerpt": "A Constituição Federal de 1988 assegura a todos o pleno exercício dos direitos culturais. Contudo, no Brasil atual, a ida às salas de cinema permanece restrita a parcelas privilegiadas da população. Isso se explica, em grande medida, pela concentração de complexos cinematográficos em áreas nobres e pelo alto custo dos ingressos, além da necessidade de construir teatros em pequenas cidades.",
+    "prompt": "Qual problema de apresentação de argumentos pode ser identificado na última frase dessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O terceiro elemento ('construir teatros') introduz uma medida propositiva e foge do recorte específico do cinema."
+      },
+      {
+        "id": "b",
+        "text": "A frase não deveria relacionar concentração espacial e alto custo, pois ambos tratam de economia.",
+        "wrongExplanation": "Concentração geográfica das salas e preço dos ingressos são fatores distintos e compatíveis para explicar o acesso restrito ao cinema."
+      },
+      {
+        "id": "c",
+        "text": "O conector 'Isso se explica' não pode ser utilizado após uma frase iniciada pela conjunção 'Contudo'.",
+        "wrongExplanation": "O conector 'Isso se explica' retoma perfeitamente a situação-problema apresentada na frase anterior, estabelecendo coesão causal adequada."
+      },
+      {
+        "id": "d",
+        "text": "A menção à Constituição de 1988 impede que o parágrafo apresente causas econômicas no fechamento.",
+        "wrongExplanation": "Citar a Constituição para mostrar contraste entre lei e realidade combina perfeitamente com a apresentação posterior de causas econômicas e geográficas."
+      },
+      {
+        "id": "e",
+        "text": "A expressão 'em grande medida' torna a tese indecisa e invalida toda a argumentação do parágrafo.",
+        "wrongExplanation": "Trata-se de um modalizador argumentativo comum e adequado, que não compromete a firmeza da tese nem invalida o trecho."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "Além de quebrar o recorte temático ao mencionar 'teatros', o segmento final mistura um eixo propositivo ('necessidade de construir') com causas do problema, prejudicando a precisão da introdução.",
+    "didacticTip": "Revise a última frase da introdução para conferir se todos os argumentos anunciados pertencem exatamente ao recorte do tema e têm natureza analítica.",
+    "practicalExample": "Esse cenário excludente decorre tanto da concentração espacial das salas de exibição nos centros urbanos quanto dos custos elevados cobrados pelas redes comerciais."
+  },
+  {
+    "id": "apresentacao-argumentos-07",
+    "topicId": "apresentacao-argumentos",
+    "difficulty": "intermediario",
+    "theme": "Precarização do trabalho mediado por aplicativos no Brasil",
+    "excerpt": "Com a consolidação da economia digital, o trabalho por aplicativos ampliou-se expressivamente no Brasil. Apesar da promessa de flexibilidade, muitos entregadores e motoristas enfrentam jornadas exaustivas sem garantias trabalhistas. Assim, é imprescindível que o Estado regulamente as plataformas e ofereça crédito aos trabalhadores.",
+    "prompt": "Considerando as características de uma introdução dissertativo-argumentativa eficaz, por que o fechamento do trecho é inadequado no que diz respeito à apresentação de argumentos?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque o texto critica as plataformas digitais logo após reconhecer o crescimento desse setor.",
+        "wrongExplanation": "O contraste entre expansão do setor e precarização do trabalho é legítimo e esperado em uma introdução problematizadora."
+      },
+      {
+        "id": "b",
+        "text": "Porque substitui a antecipação das causas do problema por uma antecipação de medidas interventivas."
+      },
+      {
+        "id": "c",
+        "text": "Porque omite o nome dos aplicativos específicos que operam no mercado brasileiro.",
+        "wrongExplanation": "Em textos dissertativo-argumentativos, não é obrigatório nem recomendável listar nomes comerciais de empresas específicas na tese."
+      },
+      {
+        "id": "d",
+        "text": "Porque deveria apresentar quatro argumentos diferentes no último período para ganhar consistência.",
+        "wrongExplanation": "Introduções enxutas e eficazes costumam antecipar dois eixos argumentativos bem definidos, não quatro."
+      },
+      {
+        "id": "e",
+        "text": "Porque utiliza a palavra 'Assim', que só pode ser empregada na frase final da redação inteira.",
+        "wrongExplanation": "Conectores conclusivos como 'Assim' ou 'Desse modo' são amplamente usados no interior da introdução para fechar a tese."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Ao encerrar a introdução dizendo o que o Estado deve fazer ('regulamente' e 'ofereça crédito'), o autor antecipa soluções em vez de apresentar os argumentos que explicam por que a precarização ocorre.",
+    "didacticTip": "Na introdução, priorize responder 'por que o problema acontece?' ou 'quais são seus impactos?', deixando as ações resolutivas fora da apresentação dos argumentos.",
+    "practicalExample": "Esse quadro de vulnerabilidade sustenta-se tanto pela ausência de regulamentação trabalhista específica quanto pelo desemprego estrutural que força a aceitação de vínculos precários."
+  },
+  {
+    "id": "apresentacao-argumentos-08",
+    "topicId": "apresentacao-argumentos",
+    "difficulty": "intermediario",
+    "theme": "Preservação da Amazônia e desenvolvimento sustentável",
+    "prompt": "Qual das opções abaixo apresenta os dois argumentos na introdução com maior clareza, equilíbrio estrutural (paralelismo) e precisão analítica?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Logo, a devastação amazônica acontece por causa da fiscalização fraca e também porque a economia valoriza lucrar rápido sem pensar no futuro.",
+        "wrongExplanation": "Há quebra de paralelismo ('da fiscalização fraca' vs. 'porque a economia...') e escolhas lexicais pouco formais ('fraca', 'lucrar rápido')."
+      },
+      {
+        "id": "b",
+        "text": "Nesse viés, o desmatamento na Amazônia é ruim devido a problemas ambientais, além do que existe ganância e leis que ninguém cumpre.",
+        "wrongExplanation": "A construção apresenta termos genéricos ('é ruim', 'problemas ambientais') e mistura estruturas sintáticas desalinhadas."
+      },
+      {
+        "id": "c",
+        "text": "Desse modo, a degradação do bioma amazônico decorre tanto da fragilidade na fiscalização estatal quanto da expansão de um modelo econômico predatório."
+      },
+      {
+        "id": "d",
+        "text": "Portanto, proteger a floresta exige educação ambiental nas escolas e punição rigorosa aos responsáveis por queimadas ilegais.",
+        "wrongExplanation": "A frase traz ações propositivas ('exige educação... e punição') em lugar de apresentar os argumentos causais que explicam a devastação."
+      },
+      {
+        "id": "e",
+        "text": "Assim, esse problema complexo envolve fatores históricos, econômicos, sociais, políticos e culturais que afetam todo o planeta.",
+        "wrongExplanation": "Enumerar cinco adjetivos amplos ('históricos, econômicos, sociais, políticos e culturais') torna a apresentação vaga e sem foco."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "A frase emprega paralelismo sintático rigoroso ('tanto da fragilidade... quanto da expansão...'), registro formal e dois argumentos claramente delimitados.",
+    "didacticTip": "Use pares correlativos como 'tanto da... quanto da...' ou 'não apenas pela..., mas também pela...' para manter os dois argumentos em equilíbrio gramatical.",
+    "practicalExample": "Desse modo, o avanço do desmatamento resulta tanto da ineficiência no monitoramento ambiental quanto da priorização de práticas agropecuárias extensivas e predatórias."
+  },
+  {
+    "id": "apresentacao-argumentos-09",
+    "topicId": "apresentacao-argumentos",
+    "difficulty": "intermediario",
+    "theme": "Envelhecimento populacional e inclusão da pessoa idosa",
+    "excerpt": "O Estatuto da Pessoa Idosa garante o direito à dignidade e à participação comunitária. Contudo, no Brasil contemporâneo, cidadãos com mais de sessenta anos frequentemente enfrentam barreiras no mercado de trabalho e no convívio urbano. Esse cenário de exclusão é agravado ________.",
+    "prompt": "Qual complemento evita a confusão entre apresentação de argumentos e antecipação de soluções, mantendo foco estrito na explicação do problema?",
+    "options": [
+      {
+        "id": "a",
+        "text": "e só poderá ser superado se houver capacitação digital gratuita e criação de vagas exclusivas",
+        "wrongExplanation": "A opção introduz medidas concretas de resolução ('capacitação digital', 'criação de vagas') em vez de apresentar causas do agravamento."
+      },
+      {
+        "id": "b",
+        "text": "pela necessidade de o poder público adaptar calçadas e reformar o transporte coletivo das metrópoles",
+        "wrongExplanation": "Embora cite uma carência, a formulação está redigida como medida exigida do Estado ('necessidade de adaptar e reformar'), e não como causa explicativa."
+      },
+      {
+        "id": "c",
+        "text": "em virtude do descaso geral que precisa acabar mediante atuação conjunta entre família e governo",
+        "wrongExplanation": "A alternativa mistura uma expressão vaga ('descaso geral') com um apelo resolutivo ('precisa acabar mediante atuação')."
+      },
+      {
+        "id": "d",
+        "text": "pelo etarismo arraigado na cultura produtivista e pela carência de infraestrutura urbana acessível"
+      },
+      {
+        "id": "e",
+        "text": "pois as prefeituras devem fiscalizar empresas e promover campanhas de respeito aos mais velhos",
+        "wrongExplanation": "O trecho apresenta atribuições do poder público para resolver a questão, desviando-se da função de apresentar argumentos analíticos."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "O complemento responde diretamente ao verbo 'é agravado' com dois fatores explicativos concretos: o etarismo cultural e a carência de infraestrutura acessível.",
+    "didacticTip": "Fique atento a verbos como 'deve', 'precisa' e 'exige' no final da introdução: eles costumam sinalizar que você está adiantando soluções em vez de apresentar argumentos.",
+    "practicalExample": "Esse cenário de exclusão é agravado pelo preconceito etário no ambiente corporativo e pela precariedade de políticas públicas voltadas à acessibilidade urbana."
+  },
+  {
+    "id": "apresentacao-argumentos-10",
+    "topicId": "apresentacao-argumentos",
+    "difficulty": "intermediario",
+    "theme": "Efeitos da desinformação científica na saúde pública",
+    "excerpt": "Durante crises sanitárias, a circulação de informações confiáveis é essencial para proteger a coletividade. Todavia, no Brasil recente, a disseminação de notícias falsas sobre vacinas e tratamentos tem reduzido a adesão a campanhas de imunização. Isso ocorre por conta de muitos fatores negativos que atrapalham o país hoje em dia.",
+    "prompt": "Qual alternativa reescreve a última frase da introdução de forma mais precisa, substituindo a generalização por dois argumentos bem definidos?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Isso acontece porque muita gente acredita em boatos nas redes sociais e não procura saber a verdade.",
+        "wrongExplanation": "Apesar de mencionar redes sociais, a frase repete o senso comum de modo informal e apresenta apenas uma ideia desdobrada, sem segundo eixo claro."
+      },
+      {
+        "id": "b",
+        "text": "Esse fenômeno decorre da baixa literacia científica da população e da monetização algorítmica de conteúdos alarmistas."
+      },
+      {
+        "id": "c",
+        "text": "Tal problema mostra que as pessoas precisam checar fontes oficiais antes de compartilhar mensagens.",
+        "wrongExplanation": "A frase traz uma recomendação de comportamento ao cidadão, sem explicitar as causas estruturais da desinformação científica."
+      },
+      {
+        "id": "d",
+        "text": "Esse cenário evidencia inúmeros obstáculos sociais, econômicos e educacionais presentes na atualidade.",
+        "wrongExplanation": "Substituir 'muitos fatores negativos' por 'inúmeros obstáculos sociais, econômicos e educacionais' mantém a mesma vagueza abstrata."
+      },
+      {
+        "id": "e",
+        "text": "Portanto, a saúde pública fica ameaçada sempre que a ciência deixa de ser valorizada pelos cidadãos.",
+        "wrongExplanation": "A afirmação apenas parafraseia a frase anterior, sem apontar os argumentos que explicam por que a desinformação se propaga."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A reescrita elimina a expressão vaga e define dois argumentos específicos e articuláveis: a baixa literacia científica (fator educacional) e a monetização algorítmica (fator tecnológico-econômico).",
+    "didacticTip": "Troque rótulos amplos ('fatores negativos', 'vários motivos') por substantivos precisos que nomeiem exatamente o mecanismo do problema.",
+    "practicalExample": "Esse fenômeno decorre tanto das lacunas na educação científica básica quanto do alcance impulsionado por algoritmos que privilegiam conteúdos sensacionalistas."
+  },
+  {
+    "id": "apresentacao-argumentos-11",
+    "topicId": "apresentacao-argumentos",
+    "difficulty": "intermediario",
+    "theme": "Sub-representação feminina na política brasileira",
+    "excerpt": "Para Aristóteles, a política deve ser o espaço de busca pelo bem comum entre os cidadãos. No entanto, no Brasil contemporâneo, as mulheres ainda ocupam parcela minoritária dos cargos eletivos, mesmo representando mais da metade do eleitorado. Esse desequilíbrio democrático resulta tanto da cultura patriarcal que associa o poder ao masculino quanto do machismo enraizado que afasta mulheres da esfera pública.",
+    "prompt": "Qual é o principal defeito na apresentação dos argumentos ao final dessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Os dois argumentos apresentados são redundantes, pois expressam praticamente a mesma causa cultural."
+      },
+      {
+        "id": "b",
+        "text": "A citação a Aristóteles não permite discutir a participação política feminina na atualidade.",
+        "wrongExplanation": "Usar Aristóteles para contrastar o ideal do bem comum cidadão com a exclusão contemporânea é uma estratégia válida de repertório por contraste."
+      },
+      {
+        "id": "c",
+        "text": "A introdução erra ao afirmar que as mulheres são minoria nos cargos eletivos brasileiros.",
+        "wrongExplanation": "A sub-representação feminina nos espaços de poder político é um dado amplamente reconhecido na realidade brasileira e coerente com o tema."
+      },
+      {
+        "id": "d",
+        "text": "O conector 'No entanto' não deveria ser usado para contrapor teoria filosófica e prática política.",
+        "wrongExplanation": "Conjunções adversativas como 'No entanto' são justamente o recurso adequado para marcar a oposição entre o ideal filosófico e a realidade."
+      },
+      {
+        "id": "e",
+        "text": "A última frase deveria omitir qualquer menção à esfera pública para não repetir a palavra 'política'.",
+        "wrongExplanation": "O uso de 'esfera pública' como substituto de 'política' contribui para a coesão lexical; o defeito real está na repetição da mesma ideia causal."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "'Cultura patriarcal que associa o poder ao masculino' e 'machismo enraizado que afasta mulheres da esfera pública' repetem o mesmo argumento cultural com palavras diferentes, empobrecendo o projeto de texto.",
+    "didacticTip": "Confira se os dois argumentos anunciados na introdução têm naturezas distintas (por exemplo, um cultural e outro institucional ou econômico), evitando repetir a mesma causa.",
+    "practicalExample": "Esse desequilíbrio democrático resulta tanto da herança cultural patriarcal quanto da distribuição desigual de recursos e visibilidade partidária às candidaturas femininas."
+  },
+  {
+    "id": "apresentacao-argumentos-12",
+    "topicId": "apresentacao-argumentos",
+    "difficulty": "dificil",
+    "theme": "Desafios para a reintegração social de egressos do sistema prisional",
+    "excerpt": "Na obra 'Cidadão de Papel', Gilberto Dimenstein analisa como direitos previstos na legislação brasileira muitas vezes não se efetivam na realidade cotidiana. De modo semelhante, embora a lei preveja a ressocialização de ex-detentos, a reinserção social dessas pessoas enfrenta sérios entraves no Brasil. Isso fica comprovado porque o número de automóveis nas grandes cidades cresceu e porque faltam oportunidades educativas e laborais para egressos.",
+    "prompt": "Avaliando a coerência interna da introdução, o que compromete o projeto de texto na passagem final?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A referência a Gilberto Dimenstein é inadequada por tratar de direitos que não incluem o sistema prisional.",
+        "wrongExplanation": "O conceito de 'cidadania de papel' aplica-se legitimamente a qualquer direito garantido em lei que falha na prática social, inclusive a ressocialização."
+      },
+      {
+        "id": "b",
+        "text": "Há quebra de coerência lógica ao incluir um dado desconexo (crescimento de automóveis) ao lado de um argumento pertinente."
+      },
+      {
+        "id": "c",
+        "text": "A expressão 'De modo semelhante' impede a comparação entre a tese da obra literária e o problema social.",
+        "wrongExplanation": "Pelo contrário, 'De modo semelhante' estabelece analogia produtiva entre a reflexão de Dimenstein e o tema da ressocialização."
+      },
+      {
+        "id": "d",
+        "text": "O argumento sobre falta de oportunidades educativas e laborais não tem relação com a reinserção de egressos.",
+        "wrongExplanation": "A escassez de qualificação educacional e trabalho é justamente um dos argumentos centrais e mais pertinentes sobre a reintegração de egressos."
+      },
+      {
+        "id": "e",
+        "text": "Faltou apresentar a data exata de publicação do livro para que a introdução pudesse citar o conceito.",
+        "wrongExplanation": "Não é obrigatório informar o ano de publicação da obra para utilizar produtivamente o conceito de 'cidadão de papel' em uma introdução."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Enquanto a carência de oportunidades educativas e laborais dialoga diretamente com o tema e a tese, o crescimento da frota de automóveis não guarda nenhuma relação causal com a ressocialização.",
+    "didacticTip": "Todo argumento anunciado na introdução precisa responder diretamente à tese central; se um eixo não ajuda a explicar o recorte temático, descarte-o.",
+    "practicalExample": "Esse distanciamento entre a norma jurídica e a prática social decorre tanto do estigma social que bloqueia o acesso ao emprego quanto da precariedade de programas educacionais no cárcere."
+  },
+  {
+    "id": "apresentacao-argumentos-13",
+    "topicId": "apresentacao-argumentos",
+    "difficulty": "dificil",
+    "theme": "Evasão escolar no Ensino Médio brasileiro",
+    "excerpt": "Em sua obra pedagógica, Paulo Freire defende a educação como instrumento de emancipação humana. Contudo, a evasão escolar no Ensino Médio ainda afasta milhares de jovens brasileiros da sala de aula. Tal realidade decorre da desigualdade socioeconômica que pressiona adolescentes ao trabalho precoce, da desconexão curricular com o cotidiano juvenil, da falta de transporte rural, da má alimentação e da violência no entorno escolar.",
+    "prompt": "Por que o excesso de argumentos listados ao final dessa introdução enfraquece a estratégia dissertativa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque a menção a Paulo Freire exige que o estudante apresente apenas argumentos históricos, e não econômicos.",
+        "wrongExplanation": "A referência a Paulo Freire permite articular fatores socioeconômicos e pedagógicos livremente, sem restringir a escolha a argumentos históricos."
+      },
+      {
+        "id": "b",
+        "text": "Porque mencionar trabalho precoce e currículo escolar gera contradição direta com o tema da evasão.",
+        "wrongExplanation": "Esses dois elementos são justamente causas pertinentes da evasão escolar; o problema está no excesso de itens acumulados em sequência."
+      },
+      {
+        "id": "c",
+        "text": "Porque listar cinco causas dispersas pulveriza o foco da tese e compromete o recorte estratégico de eixos claros."
+      },
+      {
+        "id": "d",
+        "text": "Porque a conjunção 'Contudo' só permite apresentar um único argumento na frase seguinte.",
+        "wrongExplanation": "A conjunção 'Contudo' introduz oposição à frase anterior e não limita gramaticalmente a quantidade de argumentos da tese."
+      },
+      {
+        "id": "e",
+        "text": "Porque causas materiais como transporte rural não podem ser citadas em introduções sobre educação.",
+        "wrongExplanation": "Fatores materiais de acesso à escola são válidos em discussões sobre educação, desde que selecionados com foco e coesão."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Enumerar cinco fatores distintos na introdução cria um projeto de texto fragmentado e difícil de sustentar com profundidade; selecionar dois eixos abrangentes confere rigor argumentativo.",
+    "didacticTip": "Se você listar muitas causas, tente agrupá-las em dois eixos principais (por exemplo, vulnerabilidade socioeconômica e descompasso pedagógico-estrutural).",
+    "practicalExample": "Tal realidade decorre tanto da vulnerabilidade socioeconômica que pressiona adolescentes ao trabalho precoce quanto do distanciamento entre o currículo escolar e as demandas juvenis."
+  },
+  {
+    "id": "apresentacao-argumentos-14",
+    "topicId": "apresentacao-argumentos",
+    "difficulty": "dificil",
+    "theme": "Impactos socioambientais do garimpo ilegal na Amazônia",
+    "prompt": "Qual introdução articula com maior sofisticação uma causa estrutural e uma consequência grave como eixos argumentativos organicamente ligados à tese?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O garimpo ilegal na Amazônia é um problema atual. Ele destrói rios e florestas, e isso acontece porque existem criminosos atuando na região.",
+        "wrongExplanation": "O trecho é superficial, apresenta ideias óbvias ('existem criminosos') e não constrói articulação crítica nem repertório."
+      },
+      {
+        "id": "b",
+        "text": "Segundo Ailton Krenak, a desconexão entre humanidade e natureza agrava crises ecológicas. Sob essa ótica, o garimpo ilegal na Amazônia compromete a biodiversidade e exige maior presença militar do Estado.",
+        "wrongExplanation": "A frase final mistura um impacto ambiental com uma medida estatal ('exige maior presença militar'), sem estruturar causa e consequência analíticas."
+      },
+      {
+        "id": "c",
+        "text": "A Constituição de 1988 protege o meio ambiente no artigo 225. Entretanto, o garimpo ilegal avança devido ao desinteresse político, ao lucro fácil, à falta de educação e à poluição das águas.",
+        "wrongExplanation": "O fechamento mistura quatro elementos heterogêneos em lista solta, sem distinguir claramente o eixo causal do eixo de impacto."
+      },
+      {
+        "id": "d",
+        "text": "Em 'Ideias para adiar o fim do mundo', Ailton Krenak critica a visão utilitarista sobre a natureza. Essa postura reflete-se no avanço do garimpo ilegal na Amazônia, fenômeno impulsionado pela omissão fiscalizatória do Estado e responsável pela contaminação e ameaça direta aos povos originários."
+      },
+      {
+        "id": "e",
+        "text": "A mineração clandestina na Amazônia provoca danos graves, uma vez que degrada o solo, contamina nascentes e destrói áreas protegidas por lei.",
+        "wrongExplanation": "Todos os itens listados ('degrada o solo, contamina nascentes, destrói áreas') repetem apenas consequências ambientais, sem apresentar a raiz estrutural do problema."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "O parágrafo integra o repertório de Krenak à tese e articula claramente um eixo causal ('impulsionado pela omissão fiscalizatória do Estado') e um eixo de consequência socioambiental ('responsável pela contaminação e ameaça direta aos povos originários').",
+    "didacticTip": "Ao optar pela relação causa-consequência na introdução, marque verbalmente os dois papéis com precisão (ex.: 'impulsionado por X e responsável por Y').",
+    "practicalExample": "Sob essa perspectiva, a expansão do garimpo ilegal resulta da fragilidade da fiscalização estatal e acarreta a destruição dos ecossistemas e da subsistência indígena."
+  },
+  {
+    "id": "apresentacao-argumentos-15",
+    "topicId": "apresentacao-argumentos",
+    "difficulty": "dificil",
+    "theme": "Solidão urbana e fragilização dos vínculos comunitários na contemporaneidade",
+    "excerpt": "Para o sociólogo Zygmunt Bauman, a modernidade líquida caracteriza-se pela transitoriedade dos laços humanos. Nesse contexto, a intensificação da solidão nos grandes centros urbanos brasileiros evidencia um paradoxo social grave. Esse quadro consolida-se, por um lado, pela lógica produtivista que reduz o tempo de convívio e, por outro, pela substituição de interações presenciais por mediações digitais superficiais.",
+    "prompt": "Qual análise avalia com maior precisão a qualidade da apresentação de argumentos nessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O texto falha porque cita Bauman sem explicar que o sociólogo tratava apenas de compras pela internet.",
+        "wrongExplanation": "O conceito de 'modernidade líquida' abrange a fragilidade dos vínculos afetivos e sociais em geral, não se restringindo ao comércio eletrônico."
+      },
+      {
+        "id": "b",
+        "text": "A introdução apresenta erro de coesão porque 'por um lado' e 'por outro' só funcionam em opiniões contraditórias.",
+        "wrongExplanation": "As expressões 'por um lado' e 'por outro' também servem perfeitamente para distribuir dois fatores complementares dentro de uma mesma tese."
+      },
+      {
+        "id": "c",
+        "text": "Os dois argumentos apresentados são inválidos porque não responsabilizam explicitamente o governo federal.",
+        "wrongExplanation": "Nem todo tema dissertativo exige responsabilizar o governo na tese; fatores laborais e socioculturais são plenamente pertinentes à solidão urbana."
+      },
+      {
+        "id": "d",
+        "text": "O segundo argumento contradiz o primeiro, pois o avanço digital deveria aumentar o tempo livre para encontros.",
+        "wrongExplanation": "Na análise crítica do tema, a hiperconectividade pode substituir o convívio presencial sem gerar vínculos profundos, não havendo contradição lógica."
+      },
+      {
+        "id": "e",
+        "text": "A introdução articula com precisão o conceito de laços transitórios aos dois eixos anunciados: a sobrecarga produtivista e a superficialidade das mediações digitais."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "Há alinhamento completo entre a noção de transitoriedade dos laços em Bauman, a tese sobre solidão urbana e os dois argumentos simétricos e complementares apresentados ao final.",
+    "didacticTip": "Verifique se os argumentos anunciados na última frase conversam diretamente com a ideia central do repertório escolhido para abrir a introdução.",
+    "practicalExample": "Esse quadro consolida-se tanto pela exaustão imposta pela rotina hiperprodutiva quanto pelo esvaziamento dos espaços públicos de convivência."
+  }
+]

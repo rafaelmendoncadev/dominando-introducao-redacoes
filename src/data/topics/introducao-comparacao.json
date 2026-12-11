@@ -1,0 +1,569 @@
+[
+  {
+    "id": "introducao-comparacao-01",
+    "topicId": "introducao-comparacao",
+    "difficulty": "facil",
+    "theme": "Impactos da transformação digital na leitura entre jovens",
+    "excerpt": "Se há algumas décadas o acesso a livros e informações dependia quase exclusivamente de bibliotecas físicas e impressos, hoje os dispositivos móveis colocam acervos inteiros ao alcance de um toque. Contudo, mesmo diante dessa facilidade inédita, a formação de leitores críticos no Brasil enfrenta entraves ligados à distração algorítmica e à desigualdade de acesso à educação básica de qualidade.",
+    "prompt": "Qual estratégia de abertura estrutura o primeiro período dessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Introdução por comparação temporal, contrapondo modos passados e atuais de acesso à informação."
+      },
+      {
+        "id": "b",
+        "text": "Introdução por definição gramatical do verbo 'ler' no português.",
+        "wrongExplanation": "O trecho não define o conceito de leitura nem recorre a explicações gramaticais."
+      },
+      {
+        "id": "c",
+        "text": "Introdução por citação literária de um romance modernista brasileiro.",
+        "wrongExplanation": "Não há menção a nenhuma obra literária específica ou autor modernista no parágrafo."
+      },
+      {
+        "id": "d",
+        "text": "Introdução por enumeração de estatísticas escolares de ministérios públicos.",
+        "wrongExplanation": "O parágrafo não apresenta números, percentuais ou dados estatísticos oficiais."
+      },
+      {
+        "id": "e",
+        "text": "Introdução por narração pessoal em primeira pessoa sobre a infância do autor.",
+        "wrongExplanation": "O texto mantém impessoalidade em terceira pessoa e não relata vivências autobiográficas."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A primeira frase compara dois momentos históricos ('há algumas décadas' versus 'hoje') para destacar a mudança no acesso à informação e preparar o contraste com os entraves atuais da leitura crítica.",
+    "didacticTip": "A comparação temporal (passado vs. presente) funciona muito bem quando você mostra que uma mudança tecnológica ou social não eliminou automaticamente um problema humano.",
+    "practicalExample": "Enquanto no passado a comunicação à distância exigia dias de espera por cartas, hoje as mensagens instantâneas conectam pessoas em segundos. Contudo, a velocidade digital não impediu o avanço da solidão urbana, agravada pela superficialidade dos vínculos virtuais e pela rotina exaustiva."
+  },
+  {
+    "id": "introducao-comparacao-02",
+    "topicId": "introducao-comparacao",
+    "difficulty": "facil",
+    "theme": "Efetivação dos direitos das pessoas com deficiência no Brasil",
+    "excerpt": "No papel, a legislação brasileira apresenta avanços expressivos ao garantir acessibilidade, educação inclusiva e participação social às pessoas com deficiência. Na prática cotidiana das cidades e escolas, porém, barreiras arquitetônicas e preconceitos capacitistas ainda restringem a autonomia desse grupo.",
+    "prompt": "Quais dois polos são colocados em comparação nessa introdução para evidenciar a tese?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A legislação brasileira atual e as leis do período colonial português.",
+        "wrongExplanation": "O texto não faz referência ao período colonial; compara o texto legal vigente com a vivência cotidiana atual."
+      },
+      {
+        "id": "b",
+        "text": "O plano ideal assegurado pelas leis ('no papel') e as limitações concretas da realidade ('na prática')."
+      },
+      {
+        "id": "c",
+        "text": "As escolas públicas rurais e as universidades privadas de outros países.",
+        "wrongExplanation": "Não há comparação entre zonas rurais e universidades estrangeiras no trecho apresentado."
+      },
+      {
+        "id": "d",
+        "text": "Os direitos das pessoas idosas e os deveres exclusivos das famílias.",
+        "wrongExplanation": "O recorte do texto trata especificamente das pessoas com deficiência, sem comparar faixas etárias."
+      },
+      {
+        "id": "e",
+        "text": "O transporte aéreo internacional e a sinalização rodoviária interestadual.",
+        "wrongExplanation": "O trecho menciona barreiras arquitetônicas nas cidades e escolas, sem abordar aviação ou rodovias."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A comparação contrasta o plano normativo ('No papel, a legislação') com a experiência concreta ('Na prática cotidiana'), estratégia eficaz para denunciar a inefetividade de direitos.",
+    "didacticTip": "Comparar 'o que a lei promete' com 'o que o cidadão enfrenta no cotidiano' cria uma introdução clara, crítica e fácil de sustentar nos argumentos.",
+    "practicalExample": "Embora o texto constitucional assegure saúde universal como dever estatal, a realidade enfrentada nas filas da rede pública revela um abismo entre a norma e o atendimento, causado pelo subfinanciamento e pela má gestão de recursos."
+  },
+  {
+    "id": "introducao-comparacao-03",
+    "topicId": "introducao-comparacao",
+    "difficulty": "facil",
+    "theme": "Desigualdade regional no acesso ao saneamento básico no Brasil",
+    "prompt": "Em uma introdução construída por comparação contrastiva, qual é a função principal de conectores como 'Enquanto', 'Ao passo que' e 'Diferentemente de'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Indicar que os dois elementos citados são idênticos e dispensam análise crítica.",
+        "wrongExplanation": "Esses conectores marcam contraste ou diferença entre realidades, justamente para viabilizar uma leitura crítica do descompasso."
+      },
+      {
+        "id": "b",
+        "text": "Substituir a necessidade de delimitar o tema brasileiro no parágrafo introdutório.",
+        "wrongExplanation": "Conectores comparativos organizam a relação entre ideias, mas o tema e a tese continuam obrigatórios."
+      },
+      {
+        "id": "c",
+        "text": "Explicitar o contraste entre os termos comparados, destacando assimetrias, paradoxos ou mudanças."
+      },
+      {
+        "id": "d",
+        "text": "Antecipar medidas de intervenção detalhadas já no início do primeiro parágrafo.",
+        "wrongExplanation": "Conectores contrastivos não servem para propor soluções, e sim para relacionar polos comparados."
+      },
+      {
+        "id": "e",
+        "text": "Sinalizar ao corretor que o autor vai encerrar a redação inteira na frase seguinte.",
+        "wrongExplanation": "Esses termos pertencem à construção contrastiva da introdução e não têm função de fechamento final da redação."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Conectores como 'Enquanto', 'Ao passo que' e 'Diferentemente de' estruturam sintaticamente a comparação, tornando visível a diferença entre os polos analisados.",
+    "didacticTip": "Ao usar a introdução por comparação, deixe o conector bem evidente logo no início do período para guiar o leitor na leitura dos dois lados contrastados.",
+    "practicalExample": "Enquanto regiões centrais das metrópoles contam com ampla cobertura de esgoto tratado, áreas periféricas e rurais ainda convivem com a precariedade sanitária, reflexo da desigualdade histórica de investimentos e da omissão estatal."
+  },
+  {
+    "id": "introducao-comparacao-04",
+    "topicId": "introducao-comparacao",
+    "difficulty": "facil",
+    "theme": "Valorização dos professores da educação básica no Brasil",
+    "excerpt": "Enquanto nos países desenvolvidos tudo funciona com perfeição absoluta e todas as escolas são modelos de excelência sem problemas, no Brasil nada dá certo na educação básica porque ninguém valoriza os estudos.",
+    "prompt": "Qual defeito invalida a força argumentativa da comparação feita nessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A comparação usa a conjunção 'Enquanto', que é incompatível com temas sobre educação.",
+        "wrongExplanation": "A conjunção 'Enquanto' é perfeitamente adequada para comparações; o erro está nas generalizações absolutas e estereotipadas."
+      },
+      {
+        "id": "b",
+        "text": "O texto menciona o Brasil na introdução em vez de citar apenas cidades específicas.",
+        "wrongExplanation": "Em temas nacionais estilo ENEM, tratar o recorte 'no Brasil' na introdução é o procedimento esperado."
+      },
+      {
+        "id": "c",
+        "text": "A frase não apresenta nenhuma oposição entre as duas partes comparadas.",
+        "wrongExplanation": "Há uma oposição explícita entre 'países desenvolvidos' e 'Brasil', porém construída com base em exageros sem respaldo."
+      },
+      {
+        "id": "d",
+        "text": "A comparação apoia-se em generalizações absolutas e estereotipadas ('tudo funciona com perfeição', 'nada dá certo')."
+      },
+      {
+        "id": "e",
+        "text": "A educação básica não pode ser comparada com qualquer realidade educacional estrangeira.",
+        "wrongExplanation": "Comparações internacionais objetivas e verificáveis podem ser válidas se evitarem idealizações ingênuas ou dados inventados."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "Idealizar o exterior como perfeito ('tudo funciona com perfeição absoluta') e condenar o país em bloco ('nada dá certo') revela senso comum simplista, sem critério analítico nem argumentos concretos.",
+    "didacticTip": "Fuja de comparações maniqueístas do tipo 'lá fora tudo é perfeito vs. aqui tudo é horrível'; compare fenômenos específicos com equilíbrio e precisão.",
+    "practicalExample": "Embora a carreira docente seja reconhecida como pilar estratégico em sistemas educacionais bem-sucedidos, no Brasil os professores da rede básica ainda enfrentam sobrecarga e baixa remuneração, entraves sustentados pelo subfinanciamento público e pela desvalorização social da profissão."
+  },
+  {
+    "id": "introducao-comparacao-05",
+    "topicId": "introducao-comparacao",
+    "difficulty": "facil",
+    "theme": "Avanço da inteligência artificial e impactos na educação escolar",
+    "excerpt": "Ao passo que as ferramentas de inteligência artificial evoluem em ritmo acelerado e transformam a produção de textos e pesquisas, ______________________.",
+    "prompt": "Qual complemento fecha a comparação de forma coerente com uma tese sobre os desafios da inteligência artificial na educação brasileira?",
+    "options": [
+      {
+        "id": "a",
+        "text": "a culinária regional brasileira continua valorizando ingredientes naturais em diversas festas populares",
+        "wrongExplanation": "O complemento introduz um assunto totalmente desconexo (culinária regional), quebrando o eixo da comparação."
+      },
+      {
+        "id": "b",
+        "text": "todos os estudantes já dominam a programação avançada desde os primeiros anos escolares",
+        "wrongExplanation": "A afirmação generaliza de forma irreal e não problematiza os desafios educacionais diante da inteligência artificial."
+      },
+      {
+        "id": "c",
+        "text": "os computadores antigos eram maiores e consumiam mais energia elétrica nas residências",
+        "wrongExplanation": "O dado técnico sobre computadores antigos não constrói tese nem dialoga com a escola contemporânea."
+      },
+      {
+        "id": "d",
+        "text": "as bibliotecas devem fechar suas portas para economizar recursos públicos nos municípios",
+        "wrongExplanation": "Trata-se de uma afirmação extremada e sem fundamentação argumentativa."
+      },
+      {
+        "id": "e",
+        "text": "a escola brasileira ainda enfrenta dificuldades para integrar criticamente essas tecnologias, diante da formação docente insuficiente e da desigualdade de acesso digital"
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "O complemento contrapõe com precisão a velocidade da tecnologia à lentidão da adaptação escolar e antecipa dois argumentos claros: formação docente insuficiente e desigualdade de acesso digital.",
+    "didacticTip": "Ao iniciar com 'Ao passo que [avanço X]', feche com o descompasso correspondente ('[instituição Y] ainda enfrenta dificuldades por causa de A e B').",
+    "practicalExample": "Ao passo que algoritmos de inteligência artificial se popularizam no cotidiano estudantil, o sistema escolar brasileiro ainda hesita em orientar seu uso ético e crítico, limitado pela carência de capacitação docente e pelas lacunas de infraestrutura digital."
+  },
+  {
+    "id": "introducao-comparacao-06",
+    "topicId": "introducao-comparacao",
+    "difficulty": "intermediario",
+    "theme": "Democratização do acesso ao esporte e ao lazer no Brasil",
+    "excerpt": "Enquanto bairros de alta renda nas capitais brasileiras concentram parques estruturados, ciclovias seguras e centros esportivos privados, grande parte das regiões periféricas carece de áreas públicas adequadas para lazer e prática física. Essa assimetria socioespacial compromete o direito constitucional ao lazer e à saúde, perpetuada pela concentração de investimentos urbanos e pela negligência do poder público nas periferias.",
+    "prompt": "Qual elemento confere eficácia à comparação socioespacial desenvolvida nesse parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Os dois espaços comparados partilham o mesmo tema (acesso a equipamentos de lazer) e revelam uma desigualdade urbana que sustenta diretamente a tese."
+      },
+      {
+        "id": "b",
+        "text": "A introdução compara bairros brasileiros com estádios olímpicos europeus para elogiar o turismo.",
+        "wrongExplanation": "A comparação ocorre inteiramente dentro das capitais brasileiras (bairros de alta renda vs. periferias), sem relação com turismo europeu."
+      },
+      {
+        "id": "c",
+        "text": "O texto evita apontar causas econômicas ou políticas para manter a comparação neutra.",
+        "wrongExplanation": "A segunda frase explicita duas causas claras: concentração de investimentos urbanos e negligência do poder público."
+      },
+      {
+        "id": "d",
+        "text": "A primeira frase apresenta um problema já superado nas periferias brasileiras.",
+        "wrongExplanation": "O verbo no presente ('carece') indica que a carência de áreas públicas nas periferias é atual e persistente."
+      },
+      {
+        "id": "e",
+        "text": "A comparação dispensa a menção ao direito ao lazer na frase seguinte.",
+        "wrongExplanation": "A segunda frase retoma explicitamente o 'direito constitucional ao lazer e à saúde' para transformar o contraste espacial em tese crítica."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "Comparar áreas centrais/privilegiadas e periferias quanto à oferta de espaços esportivos demonstra desigualdade concreta sob um mesmo critério de análise e prepara organicamente os dois argumentos.",
+    "didacticTip": "Comparações socioespaciais (centro vs. periferia; urbano vs. rural) são excelentes para temas de infraestrutura, cultura, saúde e lazer no Brasil.",
+    "practicalExample": "Diferentemente dos centros urbanos providos de centros culturais e cinemas, municípios do interior e periferias permanecem desassistidos de equipamentos artísticos. Essa desigualdade territorial limita a democratização da cultura no Brasil, mantida pela concentração mercadológica e pela escassez de fomento público."
+  },
+  {
+    "id": "introducao-comparacao-07",
+    "topicId": "introducao-comparacao",
+    "difficulty": "intermediario",
+    "theme": "Segurança alimentar e combate à fome no Brasil",
+    "excerpt": "Enquanto o Brasil possui uma das maiores biodiversidades de aves tropicais da América do Sul, muitas famílias ainda enfrentam dificuldades para pagar o aluguel mensal nas metrópoles. Portanto, a insegurança alimentar decorre de diversos problemas econômicos atuais.",
+    "prompt": "Por que a comparação construída na primeira frase falha como estratégia introdutória?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque o Brasil não possui biodiversidade relevante de aves em seu território.",
+        "wrongExplanation": "O país realmente tem grande biodiversidade; o problema é a falta de relação lógica entre aves tropicais e pagamento de aluguel na discussão sobre fome."
+      },
+      {
+        "id": "b",
+        "text": "Porque compara dois elementos sem eixo lógico em comum e desconectados do núcleo temático da segurança alimentar."
+      },
+      {
+        "id": "c",
+        "text": "Porque comparações só podem envolver duas datas históricas separadas por mais de um século.",
+        "wrongExplanation": "Comparações contemporâneas são perfeitamente válidas quando os dois lados tratam do mesmo eixo problemático."
+      },
+      {
+        "id": "d",
+        "text": "Porque o termo 'Portanto' não pode iniciar a segunda frase de uma introdução.",
+        "wrongExplanation": "Conectores conclusivos podem aparecer no fechamento da introdução, desde que decorram logicamente do que foi comparativamente demonstrado."
+      },
+      {
+        "id": "e",
+        "text": "Porque não é permitido mencionar dificuldades econômicas em temas sobre insegurança alimentar.",
+        "wrongExplanation": "Fatores econômicos são centrais na discussão da fome; o defeito está na comparação incoerente da primeira frase."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Uma comparação eficaz exige um critério compartilhado ligado ao tema (por exemplo, comparar a posição do Brasil como grande produtor agrícola com a persistência da fome interna), e não justapor aves tropicais e aluguel.",
+    "didacticTip": "Toda comparação precisa de um fio condutor único: pergunte 'qual paradoxo exato do tema esses dois lados revelam juntos?'.",
+    "practicalExample": "Embora o Brasil figure entre os maiores produtores mundiais de alimentos, milhões de cidadãos ainda convivem com a insegurança alimentar dentro do próprio país. Esse paradoxo resulta da concentração de renda e da prioridade dada à exportação em detrimento do abastecimento interno acessível."
+  },
+  {
+    "id": "introducao-comparacao-08",
+    "topicId": "introducao-comparacao",
+    "difficulty": "intermediario",
+    "theme": "Exploração laboral e trabalho análogo à escravidão na atualidade",
+    "excerpt": "Se durante o período colonial a escravidão sustentava-se na legalidade jurídica e no tráfico transatlântico, no Brasil contemporâneo formas degradantes de trabalho persistem de modo clandestino, sob a aparência de contratos informais ou dívidas abusivas. Esse paralelo histórico revela que a superação do trabalho análogo à escravidão ainda enfrenta entraves, alimentados pela vulnerabilidade social de trabalhadores e pela fragilidade da fiscalização.",
+    "prompt": "De que modo a comparação por analogia histórica atua nessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ela afirma que as leis atuais ainda permitem legalmente o tráfico transatlântico.",
+        "wrongExplanation": "O texto opõe exatamente a legalidade colonial ao caráter clandestino contemporâneo."
+      },
+      {
+        "id": "b",
+        "text": "Ela substitui a apresentação da tese por uma narrativa detalhada sobre navios negreiros.",
+        "wrongExplanation": "O trecho apenas sintetiza a diferença estrutural em meia frase e apresenta tese e dois argumentos claros na sequência."
+      },
+      {
+        "id": "c",
+        "text": "Ela compara formas passadas e atuais de exploração para mostrar mudança de aparência jurídica, mas continuidade da violação humana."
+      },
+      {
+        "id": "d",
+        "text": "Ela prova que os contratos informais modernos são idênticos em todos os aspectos ao sistema colonial.",
+        "wrongExplanation": "A frase aponta diferenças importantes (clandestinidade e dívidas abusivas em vez de legalidade jurídica), construindo paralelo crítico, não identidade absoluta."
+      },
+      {
+        "id": "e",
+        "text": "Ela desvia o tema para a abolição da escravidão no século XIX sem mencionar o presente.",
+        "wrongExplanation": "O foco central recai sobre o Brasil contemporâneo e as causas atuais do trabalho análogo à escravidão."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "A introdução compara passado e presente não apenas para marcar diferenças formais (legal vs. clandestino), mas para evidenciar a permanência da exploração extrema do trabalho humano.",
+    "didacticTip": "Em comparações históricas, mostrar 'o que mudou na forma, mas permaneceu na essência do problema' produz introduções muito sofisticadas.",
+    "practicalExample": "Diferentemente da escravidão formal do período imperial, a exploração laboral contemporânea oculta-se em cadeias produtivas informais e jornadas exaustivas. A persistência desse crime no Brasil decorre da miséria estrutural e da insuficiência de ações fiscalizatórias."
+  },
+  {
+    "id": "introducao-comparacao-09",
+    "topicId": "introducao-comparacao",
+    "difficulty": "intermediario",
+    "theme": "Prevenção à violência no trânsito brasileiro",
+    "excerpt": "Embora a frota de veículos e os sistemas tecnológicos de segurança automotiva tenham evoluído significativamente nas últimas décadas, [CONECTOR] os índices de sinistros graves no trânsito brasileiro continuam alarmantes devido à imprudência comportamental e à deficiência na fiscalização viária.",
+    "prompt": "Qual expressão completa a lacuna mantendo a coerência da comparação contrastiva iniciada com 'Embora'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "por conseguinte, de modo plenamente harmonioso",
+        "wrongExplanation": "'Embora' introduz uma concessão que pede contraste na oração principal; 'de modo harmonioso' contraria o tom alarmante dos sinistros."
+      },
+      {
+        "id": "b",
+        "text": "de maneira idêntica a essa evolução positiva",
+        "wrongExplanation": "Índices alarmantes de acidentes não evoluem de maneira idêntica a melhorias de segurança automotiva."
+      },
+      {
+        "id": "c",
+        "text": "em razão exclusiva desse avanço tecnológico",
+        "wrongExplanation": "Atribuir acidentes graves exclusivamente à evolução dos sistemas de segurança contraria os dois argumentos apresentados depois."
+      },
+      {
+        "id": "d",
+        "text": "ainda assim, em evidente descompasso,"
+      },
+      {
+        "id": "e",
+        "text": "logo, comprovando o sucesso absoluto das vias,",
+        "wrongExplanation": "A frase afirma que os índices de sinistros continuam alarmantes, o que contradiz falar em sucesso absoluto."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "'Ainda assim, em evidente descompasso' reforça a oposição concessiva iniciada por 'Embora', destacando o contraste entre a modernização dos veículos e a persistência da violência no trânsito.",
+    "didacticTip": "Quando abrir uma comparação com 'Embora' ou 'Apesar de', verifique se a segunda metade da frase realmente marca o contraste esperado.",
+    "practicalExample": "Embora os veículos modernos contem com recursos avançados de segurança, ainda assim, em evidente descompasso, a violência no trânsito brasileiro persiste por causa da impunidade e da imprudência dos condutores."
+  },
+  {
+    "id": "introducao-comparacao-10",
+    "topicId": "introducao-comparacao",
+    "difficulty": "intermediario",
+    "theme": "Combate ao sedentarismo na sociedade contemporânea",
+    "excerpt": "No século XIX, grande parte das profissões exigia esforço físico intenso no campo e nas oficinas, ao passo que hoje muitas ocupações urbanas mantêm o trabalhador sentado diante de telas por horas. Os avanços da medicina moderna aumentaram a longevidade humana em vários continentes.",
+    "prompt": "O que compromete a eficácia dessa introdução por comparação?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A primeira frase compara erroneamente profissões do século XIX com ocupações urbanas atuais.",
+        "wrongExplanation": "A comparação entre esforço físico laboral do passado e sedentarismo urbano atual é pertinente ao tema."
+      },
+      {
+        "id": "b",
+        "text": "Não é adequado mencionar telas ou ambientes urbanos ao discutir o sedentarismo.",
+        "wrongExplanation": "Telas e rotina urbana estão diretamente ligadas ao sedentarismo contemporâneo."
+      },
+      {
+        "id": "c",
+        "text": "A medicina moderna não possui nenhuma relação com longevidade humana.",
+        "wrongExplanation": "Os avanços médicos realmente ampliaram a longevidade; o problema está na desconexão da segunda frase com a tese sobre sedentarismo."
+      },
+      {
+        "id": "d",
+        "text": "Faltou mencionar o nome exato do inventor dos computadores pessoais na abertura.",
+        "wrongExplanation": "Nomes de inventores são desnecessários para o foco do tema sobre sedentarismo."
+      },
+      {
+        "id": "e",
+        "text": "Após construir uma comparação pertinente na primeira frase, o texto muda de assunto e não extrai dela nem a tese nem os argumentos sobre o sedentarismo."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "A comparação inicial prepara muito bem o debate sobre o sedentarismo, mas a segunda frase salta para a longevidade médica e abandona o contraste sem apresentar tese nem argumentos.",
+    "didacticTip": "Nunca deixe a comparação solta na primeira frase: use a segunda frase para responder diretamente 'o que esse contraste provoca hoje no Brasil e por quê?'.",
+    "practicalExample": "Enquanto o trabalho no passado exigia intenso esforço corporal, a rotina urbana atual favorece longas horas de imobilidade diante de telas. Esse contraste explica o avanço do sedentarismo no Brasil, agravado pela falta de tempo livre e pela escassez de espaços públicos de lazer."
+  },
+  {
+    "id": "introducao-comparacao-11",
+    "topicId": "introducao-comparacao",
+    "difficulty": "intermediario",
+    "theme": "Persistência do trabalho infantil no Brasil contemporâneo",
+    "prompt": "Qual introdução utiliza com maior precisão um paradoxo interno brasileiro (comparação entre duas realidades simultâneas do próprio país) para discutir a persistência do trabalho infantil?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Enquanto o Brasil figura entre as maiores economias mundiais e possui legislação avançada de proteção à infância, milhares de crianças e adolescentes ainda são submetidos ao trabalho precoce. Essa contradição nacional sustenta-se na pobreza extrema de famílias vulneráveis e na naturalização cultural da exploração juvenil."
+      },
+      {
+        "id": "b",
+        "text": "Antigamente, todas as crianças trabalhavam na agricultura com seus pais porque não havia escolas em nenhum lugar do mundo. Hoje a escola existe, mas algumas crianças ainda faltam às aulas.",
+        "wrongExplanation": "A abertura faz generalização histórica imprecisa ('nenhum lugar do mundo') e reduz o trabalho infantil a meras faltas escolares."
+      },
+      {
+        "id": "c",
+        "text": "Em comparação com o século XVI, a população brasileira cresceu muito e construiu cidades enormes em todos os estados. Por isso, o trabalho infantil merece atenção da sociedade.",
+        "wrongExplanation": "Comparar crescimento populacional desde o século XVI não explica o trabalho infantil nem apresenta eixos argumentativos."
+      },
+      {
+        "id": "d",
+        "text": "Diferentemente de outros países que gostam muito de esportes coletivos, o Brasil valoriza o futebol desde a infância. Assim, muitos jovens sonham em trabalhar cedo no esporte.",
+        "wrongExplanation": "A comparação foge do recorte grave da exploração do trabalho infantil e desvia para o sonho esportivo."
+      },
+      {
+        "id": "e",
+        "text": "Se um adulto trabalha quarenta horas por semana, uma criança deveria apenas brincar no parque e fazer tarefas escolares todos os dias sem preocupações.",
+        "wrongExplanation": "A frase traz um juízo simples sem problematização estrutural nem apresentação dos fatores que causam o trabalho infantil."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A opção constrói um contraste interno forte (potência econômica e ECA avançado versus exploração infantil persistente) e o desdobra diretamente na tese e em dois argumentos complementares.",
+    "didacticTip": "Comparar duas faces reais do próprio Brasil (por exemplo, riqueza econômica vs. miséria social, ou avanço legal vs. realidade excludente) evita idealizações estrangeiras.",
+    "practicalExample": "Embora o Brasil disponha de um dos estatutos infantojuvenis mais protetivos da América Latina, o trabalho infantil ainda persiste no país em razão da vulnerabilidade econômica familiar e da tolerância social à informalidade precoce."
+  },
+  {
+    "id": "introducao-comparacao-12",
+    "topicId": "introducao-comparacao",
+    "difficulty": "dificil",
+    "theme": "Desafios da gestão de resíduos sólidos e reciclagem no Brasil",
+    "prompt": "Qual das introduções abaixo realiza uma comparação objetiva, plausível e livre de invenção de dados falsos para abordar os desafios da reciclagem no Brasil?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Enquanto a Alemanha recicla exatamente 99,8% de todo o seu lixo desde 1995 segundo a ONU, o Brasil recicla apenas 0,2% dos resíduos urbanos por culpa exclusiva da preguiça popular.",
+        "wrongExplanation": "Apresenta estatísticas extremamente específicas e não verificadas ('99,8% desde 1995', '0,2%') além de atribuir culpa simplista à 'preguiça popular'."
+      },
+      {
+        "id": "b",
+        "text": "Embora a produção industrial e o consumo de embalagens descartáveis tenham crescido em ritmo acelerado nas cidades brasileiras, a expansão da coleta seletiva e da reciclagem avançou de forma muito mais lenta. Esse descompasso agrava a crise ambiental urbana, impulsionado pela logística reversa insuficiente e pela baixa conscientização coletiva."
+      },
+      {
+        "id": "c",
+        "text": "Diferentemente do Japão, onde todas as ruas são lavadas diariamente com sabão aromático pelas prefeituras, as cidades brasileiras acumulam resíduos porque não existe nenhuma lei ambiental.",
+        "wrongExplanation": "Inventa prática estereotipada sobre o Japão e afirma falsamente que o Brasil não possui nenhuma lei ambiental."
+      },
+      {
+        "id": "d",
+        "text": "Ao contrário da década de 1920, quando não existia nenhum tipo de lixo doméstico nas residências brasileiras, hoje o consumo de plásticos gerou poluição irreparável no planeta.",
+        "wrongExplanation": "Afirma incorretamente que não existia nenhum lixo doméstico na década de 1920, gerando comparação historicamente falsa."
+      },
+      {
+        "id": "e",
+        "text": "Segundo uma pesquisa recente divulgada ontem, 95% dos brasileiros nunca ouviram falar em coleta seletiva, diferentemente dos países nórdicos onde 100% da população separa o lixo.",
+        "wrongExplanation": "Inventa dados estatísticos absolutos ('95%', '100%') e referência temporal vaga ('divulgada ontem') sem legitimidade."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A alternativa compara dois processos reais e verificáveis (crescimento acelerado do descarte de embalagens vs. ritmo lento da coleta seletiva) sem inventar percentuais falsos, derivando daí dois argumentos consistentes.",
+    "didacticTip": "Você não precisa inventar números exatos para comparar tendências na introdução; contrastar ritmos ('cresceu rapidamente' vs. 'avançou de forma lenta') é seguro, honesto e argumentativo.",
+    "practicalExample": "Enquanto o volume de resíduos urbanos cresce com a expansão do consumo descartável, a infraestrutura de reciclagem brasileira ainda avança em passo insuficiente, entravada pela precariedade da coleta seletiva e pela frágil responsabilidade pós-consumo."
+  },
+  {
+    "id": "introducao-comparacao-13",
+    "topicId": "introducao-comparacao",
+    "difficulty": "dificil",
+    "theme": "Proteção ambiental e fiscalização de biomas brasileiros",
+    "excerpt": "Embora o Brasil possua um arcabouço jurídico ambiental reconhecido internacionalmente e garantido pela Constituição de 1988, o avanço de queimadas e desmatamentos ilegais evidencia a distância entre a proteção normativa e a preservação efetiva. Essa contradição decorre tanto da fragilidade dos órgãos de fiscalização quanto da pressão de interesses econômicos predatórios.",
+    "prompt": "Como a comparação estruturada na primeira frase prepara especificamente os dois argumentos apresentados na segunda?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O polo legal ('proteção normativa') remete à necessidade de fiscalização do cumprimento da lei, enquanto o polo real ('preservação efetiva') expõe a pressão predatória que a viola."
+      },
+      {
+        "id": "b",
+        "text": "A comparação isenta os interesses econômicos predatórios e responsabiliza unicamente a Constituição de 1988.",
+        "wrongExplanation": "O texto elogia o arcabouço constitucional e responsabiliza exatamente a fragilidade fiscalizatória e os interesses predatórios."
+      },
+      {
+        "id": "c",
+        "text": "Os dois argumentos finais negam que exista qualquer legislação ambiental no território brasileiro.",
+        "wrongExplanation": "A primeira frase afirma expressamente que há um arcabouço jurídico ambiental garantido pela Constituição de 1988."
+      },
+      {
+        "id": "d",
+        "text": "A segunda frase abandona o contraste inicial para tratar apenas de poluição sonora urbana.",
+        "wrongExplanation": "A segunda frase retoma o contraste utilizando a expressão 'Essa contradição' e mantém o foco integral em queimadas e desmatamentos."
+      },
+      {
+        "id": "e",
+        "text": "A comparação indica que outros países não possuem constituições ambientais semelhantes.",
+        "wrongExplanation": "Não há comparação com constituições estrangeiras; o contraste ocorre entre norma brasileira e realidade ambiental."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "Há simetria lógica rigorosa: mostrar a distância entre lei avançada e destruição real abre espaço direto para explicar por que a lei não se aplica (fiscalização frágil) e o que impulsiona a violação (interesses econômicos predatórios).",
+    "didacticTip": "Ao comparar 'lei ideal' e 'prática real', um argumento natural é a falha do Estado em fiscalizar/executar a lei, e o outro é o fator social ou econômico que resiste a ela.",
+    "practicalExample": "Enquanto o artigo 225 da Constituição assegura o meio ambiente ecologicamente equilibrado, a devastação recorrente dos biomas revela um abismo entre norma e realidade, alimentado pelo enfraquecimento fiscalizatório e pela expansão predatória sobre terras públicas."
+  },
+  {
+    "id": "introducao-comparacao-14",
+    "topicId": "introducao-comparacao",
+    "difficulty": "dificil",
+    "theme": "Desafios da inserção dos jovens no mercado de trabalho",
+    "excerpt": "Ao contrário das gerações anteriores, que eram mais esforçadas, dedicadas e dispostas a construir carreiras sólidas, os jovens brasileiros de hoje são imediatistas e desinteressados pelo trabalho, o que explica o desemprego juvenil no país.",
+    "prompt": "Qual vício argumentativo compromete gravemente essa introdução por comparação?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O uso da locução 'Ao contrário de', que não pode introduzir comparações entre gerações.",
+        "wrongExplanation": "'Ao contrário de' é gramaticalmente adequado para comparar grupos ou períodos; o defeito é conceitual e argumentativo."
+      },
+      {
+        "id": "b",
+        "text": "A menção ao desemprego juvenil, que não constitui problema social relevante no Brasil.",
+        "wrongExplanation": "O desemprego juvenil é um tema social relevante; o erro está em explicá-lo por estereótipo geracional."
+      },
+      {
+        "id": "c",
+        "text": "A falta de comparação entre o Brasil e países vizinhos da América Latina.",
+        "wrongExplanation": "Comparações geracionais internas podem funcionar bem se forem estruturais, sem exigir comparação internacional."
+      },
+      {
+        "id": "d",
+        "text": "O julgamento moral generalizante e preconceituoso entre gerações, que ignora causas estruturais como precarização laboral e lacunas formativas."
+      },
+      {
+        "id": "e",
+        "text": "O excesso de referências históricas e estatísticas que tornam o parágrafo longo demais.",
+        "wrongExplanation": "O parágrafo é curto e não contém nenhuma referência histórica ou estatística."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "Rotular gerações passadas como virtuosas e os jovens atuais como 'imediatistas e desinteressados' reduz um fenômeno socioeconômico complexo a estereótipo moralista e apaga as transformações estruturais do trabalho.",
+    "didacticTip": "Ao comparar gerações na introdução, compare condições históricas, exigências de qualificação e formatos de emprego, nunca virtudes morais estereotipadas.",
+    "practicalExample": "Diferentemente de décadas anteriores em que o primeiro emprego ocorria com menor exigência técnica, os jovens brasileiros hoje enfrentam um mercado altamente competitivo e precarizado, cenário agravado pela defasagem entre formação escolar e demandas produtivas."
+  },
+  {
+    "id": "introducao-comparacao-15",
+    "topicId": "introducao-comparacao",
+    "difficulty": "dificil",
+    "theme": "Regulação das plataformas digitais e combate à desinformação",
+    "excerpt": "Enquanto a circulação de conteúdos nas plataformas digitais opera em escala instantânea e global, os mecanismos educacionais e regulatórios capazes de conter a desinformação avançam em ritmo lento e fragmentado. Esse descompasso estrutural compromete a integridade do debate público no Brasil, favorecido pela opacidade dos modelos algorítmicos e pela insuficiência do letramento midiático.",
+    "prompt": "Qual análise avalia com maior precisão a qualidade argumentativa dessa introdução por comparação?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A comparação é falha porque velocidade digital e lentidão regulatória pertencem a áreas totalmente incompatíveis.",
+        "wrongExplanation": "Pelo contrário, contrastar a velocidade da tecnologia com a lentidão das respostas sociais e institucionais é uma das comparações mais pertinentes para temas digitais."
+      },
+      {
+        "id": "b",
+        "text": "O parágrafo antecipa soluções práticas detalhadas ao mencionar mecanismos regulatórios.",
+        "wrongExplanation": "Mencionar a lentidão dos mecanismos regulatórios na primeira frase diagnostica um entrave estrutural, sem detalhar executores, ações práticas ou meios de resolução."
+      },
+      {
+        "id": "c",
+        "text": "O segundo período contradiz o primeiro ao responsabilizar exclusivamente os usuários finais.",
+        "wrongExplanation": "O segundo período aponta dois fatores equilibrados: opacidade algorítmica das plataformas e insuficiência do letramento midiático."
+      },
+      {
+        "id": "d",
+        "text": "A introdução perde o foco por não comparar especificamente duas redes sociais concorrentes.",
+        "wrongExplanation": "Citar nomes comerciais de empresas não é necessário e reduziria a amplitude analítica da tese."
+      },
+      {
+        "id": "e",
+        "text": "A introdução contrapõe com rigor a velocidade das redes à morosidade das respostas institucionais e educativas, desdobrando esse descompasso em dois argumentos simétricos e articulados."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "A comparação entre assimetria de ritmos (instantaneidade das plataformas vs. lentidão regulatória e educativa) reflete-se diretamente nos dois eixos finais (opacidade algorítmica e letramento midiático), garantindo coesão exemplar.",
+    "didacticTip": "Quando os dois polos da sua comparação (por exemplo, tecnologia vs. educação/regulação) espelharem exatamente os dois argumentos anunciados ao final, seu projeto de texto ficará impecável.",
+    "practicalExample": "Ao passo que as plataformas digitais aceleram a difusão instantânea de conteúdos, as respostas regulatórias e pedagógicas ainda caminham em descompasso. No Brasil, essa assincronia fragiliza o debate público devido à lógica algorítmica de engajamento e à carência de educação midiática."
+  }
+]

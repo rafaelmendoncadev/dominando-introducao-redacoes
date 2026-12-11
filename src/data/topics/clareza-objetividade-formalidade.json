@@ -1,0 +1,570 @@
+[
+  {
+    "id": "clareza-objetividade-formalidade-01",
+    "topicId": "clareza-objetividade-formalidade",
+    "difficulty": "facil",
+    "theme": "Os impactos da dependência digital na rotina de adolescentes brasileiros",
+    "excerpt": "Hoje em dia, a galera passa o tempo todo vidrada no celular e nem conversa mais com a família, o que eu acho muito errado porque isso atrapalha bastante os estudos.",
+    "prompt": "Qual problema linguístico compromete diretamente a adequação desse trecho como introdução de uma redação dissertativo-argumentativa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O emprego de marcas de oralidade e gírias coloquiais, além do uso da primeira pessoa do singular."
+      },
+      {
+        "id": "b",
+        "text": "A presença de termos técnicos da área de tecnologia que dificultam a leitura do parágrafo.",
+        "wrongExplanation": "O trecho não apresenta vocabulário técnico ou especializado; ao contrário, emprega expressões populares e cotidianas como 'a galera' e 'vidrada'."
+      },
+      {
+        "id": "c",
+        "text": "A ausência total de referência ao comportamento dos jovens em relação ao uso do telefone celular.",
+        "wrongExplanation": "O comportamento dos jovens diante do celular é mencionado diretamente no período, ainda que de modo informal e pouco preciso."
+      },
+      {
+        "id": "d",
+        "text": "A utilização excessiva de citações filosóficas sem conexão com o tema da tecnologia.",
+        "wrongExplanation": "Não há nenhuma citação filosófica ou referência teórica no excerto apresentado, apenas opinião pessoal expressa de maneira coloquial."
+      },
+      {
+        "id": "e",
+        "text": "A inversão sintática complexa que torna impossível compreender o sujeito da primeira oração.",
+        "wrongExplanation": "A ordem das orações no trecho é direta e simples, sendo perfeitamente compreensível; a falha está no nível de formalidade e na pessoalidade."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "Na redação dissertativo-argumentativa, exige-se registro formal da língua e impessoalidade. Expressões como 'a galera' e 'vidrada', somadas a 'eu acho', ferem a norma-padrão e enfraquecem a credibilidade do texto.",
+    "didacticTip": "Substitua gírias por vocabulário preciso e troque opiniões em primeira pessoa por construções impessoais em terceira pessoa.",
+    "practicalExample": "Atualmente, o uso excessivo de dispositivos móveis por adolescentes compromete o convívio familiar e o rendimento escolar, configurando um desafio relevante no Brasil."
+  },
+  {
+    "id": "clareza-objetividade-formalidade-02",
+    "topicId": "clareza-objetividade-formalidade",
+    "difficulty": "facil",
+    "theme": "A importância do saneamento básico para a saúde pública no Brasil",
+    "excerpt": "Na minha opinião, o governo tinha que resolver logo a falta de esgoto tratado no país, pois todo mundo sabe que água suja faz mal e dá doença na população.",
+    "prompt": "Para adequar essa introdução à norma-padrão e à impessoalidade exigida pelo gênero dissertativo-argumentativo, qual reformulação é mais apropriada?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Eu acredito que o saneamento básico é muito importante para evitar doenças graves na nossa sociedade atual.",
+        "wrongExplanation": "Essa opção mantém a primeira pessoa ('Eu acredito', 'nossa') e não elimina o tom subjetivo e genérico inadequado ao texto dissertativo-argumentativo."
+      },
+      {
+        "id": "b",
+        "text": "A insuficiência do saneamento básico no Brasil compromete a saúde pública e perpetua desigualdades socioambientais urgentes."
+      },
+      {
+        "id": "c",
+        "text": "Todo mundo concorda que o país precisa melhorar a rede de esgoto para que ninguém mais fique doente por causa disso.",
+        "wrongExplanation": "Expressões como 'todo mundo concorda' e 'por causa disso' permanecem coloquiais e generalizantes, sem rigor analítico."
+      },
+      {
+        "id": "d",
+        "text": "Infelizmente, a gente vê todos os dias notícias tristes sobre bairros sem água encanada nem tratamento adequado de esgoto.",
+        "wrongExplanation": "O uso de 'a gente' e do advérbio emotivo 'infelizmente' conserva a informalidade e a subjetividade típicas de conversa cotidiana."
+      },
+      {
+        "id": "e",
+        "text": "Faz tempo que a falta de saneamento básico dá dor de cabeça para os brasileiros que vivem em lugares mais afastados.",
+        "wrongExplanation": "A locução 'faz tempo' e a expressão idiomática 'dá dor de cabeça' são inadequadas ao registro formal exigido na introdução."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A formulação correta utiliza terceira pessoa, vocabulário preciso ('insuficiência', 'saúde pública', 'desigualdades socioambientais') e apresenta o problema com objetividade e clareza argumentativa.",
+    "didacticTip": "Evite expressões como 'na minha opinião' ou 'eu acho'; a força argumentativa da introdução surge da escolha lexical precisa e da impessoalidade.",
+    "practicalExample": "Embora a saúde seja direito constitucional no Brasil, a precariedade do saneamento básico ainda expõe milhões de cidadãos a doenças evitáveis."
+  },
+  {
+    "id": "clareza-objetividade-formalidade-03",
+    "topicId": "clareza-objetividade-formalidade",
+    "difficulty": "facil",
+    "theme": "Desafios para a preservação do meio ambiente nas grandes cidades",
+    "excerpt": "Há muitos anos atrás, as cidades começaram a crescer bastante, e hoje em dia esse crescimento urbano desenfreado traz sérios prejuízos ao meio ambiente natural.",
+    "prompt": "Qual vício de linguagem prejudica a objetividade e a correção formal do trecho apresentado?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uso de linguagem excessivamente poética e metafórica para descrever o espaço urbano.",
+        "wrongExplanation": "O texto não emprega metáforas poéticas nem linguagem figurada elaborada; sua linguagem é direta, porém redundante."
+      },
+      {
+        "id": "b",
+        "text": "Presença de estrangeirismos sem tradução que impedem a compreensão da tese.",
+        "wrongExplanation": "Não há nenhuma palavra de origem estrangeira no parágrafo que dificulte o entendimento do leitor."
+      },
+      {
+        "id": "c",
+        "text": "Ocorrência de pleonasmo vicioso em 'há muitos anos atrás' e 'meio ambiente natural', além da coloquialidade 'hoje em dia'."
+      },
+      {
+        "id": "d",
+        "text": "Emprego de verbos no futuro do pretérito que tornam a afirmação contraditória.",
+        "wrongExplanation": "Os verbos do trecho estão no pretérito perfeito ('começaram') e no presente do indicativo ('traz'), sem incoerência temporal."
+      },
+      {
+        "id": "e",
+        "text": "Falta de concordância verbal entre o sujeito 'as cidades' e o verbo 'começaram'.",
+        "wrongExplanation": "A concordância entre 'as cidades' e 'começaram' está gramaticalmente correta no plural."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Em 'há muitos anos atrás', o verbo 'haver' já indica tempo passado, tornando 'atrás' redundante. Da mesma forma, 'meio ambiente natural' é repetitivo e 'hoje em dia' soa informal na escrita acadêmica.",
+    "didacticTip": "Revise expressões temporais e adjetivações na introdução para eliminar palavras repetitivas que alongam a frase sem acrescentar informação.",
+    "practicalExample": "Desde a intensificação da urbanização no século XX, a expansão desordenada das metrópoles tem agravado a degradação ambiental e comprometido a qualidade de vida."
+  },
+  {
+    "id": "clareza-objetividade-formalidade-04",
+    "topicId": "clareza-objetividade-formalidade",
+    "difficulty": "facil",
+    "theme": "A valorização dos professores da educação básica no Brasil",
+    "prompt": "Qual das frases abaixo apresenta maior clareza, objetividade e adequação à norma-padrão para abrir ou compor uma introdução sobre a valorização docente?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Desde os primórdios da humanidade, o professor sempre foi visto como alguém super importante para todo mundo aprender coisas novas.",
+        "wrongExplanation": "A frase combina clichê histórico vago ('primórdios da humanidade') com coloquialismos ('super importante', 'coisas novas')."
+      },
+      {
+        "id": "b",
+        "text": "É notório que os professores ralam muito nas escolas públicas e não ganham o reconhecimento que merecem da galera.",
+        "wrongExplanation": "Os termos 'ralam muito' e 'da galera' pertencem ao registro informal e não condizem com o padrão culto escrito."
+      },
+      {
+        "id": "c",
+        "text": "A educação é tudo na vida, portanto os docentes merecem respeito, carinho e muito mais dinheiro no final do mês.",
+        "wrongExplanation": "Expressões como 'é tudo na vida' e 'dinheiro no final do mês' são imprecisas, subjetivas e pouco formais para uma redação."
+      },
+      {
+        "id": "d",
+        "text": "Apesar do papel estratégico dos docentes na formação cidadã, a desvalorização profissional ainda fragiliza o ensino básico brasileiro."
+      },
+      {
+        "id": "e",
+        "text": "Na atualidade contemporânea de hoje, falar de educação exige pensar nos professores que trabalham duro sem apoio nenhum.",
+        "wrongExplanation": "Há redundância grave em 'atualidade contemporânea de hoje' e tom informal em 'trabalham duro sem apoio nenhum'."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "A formulação correta equilibra concisão e rigor formal: contrapõe a relevância social dos professores à sua desvalorização, estabelecendo com precisão o foco do parágrafo.",
+    "didacticTip": "Prefira substantivos abstratos e adjetivos precisos ('desvalorização profissional', 'formação cidadã') a expressões vagas e emotivas.",
+    "practicalExample": "Apesar do papel estratégico dos docentes na formação cidadã, a desvalorização profissional ainda fragiliza o ensino básico brasileiro, reflexo da baixa remuneração e das condições precárias de trabalho."
+  },
+  {
+    "id": "clareza-objetividade-formalidade-05",
+    "topicId": "clareza-objetividade-formalidade",
+    "difficulty": "facil",
+    "theme": "O combate à desinformação nas plataformas digitais",
+    "excerpt": "A internet veio para ficar e mudou tudo rápido demais, porém, muitas vezes, as pessoas compartilham notícias falsas sem checar nada, tipo quando acreditam em qualquer corrente.",
+    "prompt": "Qual alteração torna o trecho mais objetivo e adequado ao registro formal de uma introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trocar 'notícias falsas' por 'mentiras absurdas' para dar maior intensidade emocional ao texto.",
+        "wrongExplanation": "A substituição por 'mentiras absurdas' aumenta a carga emocional e reduz a precisão analítica do texto argumentativo."
+      },
+      {
+        "id": "b",
+        "text": "Iniciar a frase com 'Eu observo diariamente que' para demonstrar experiência pessoal com o assunto.",
+        "wrongExplanation": "Introduzir a primeira pessoa do singular reduz a objetividade e contraria a impessoalidade recomendada na dissertação."
+      },
+      {
+        "id": "c",
+        "text": "Inserir pontos de exclamação ao final do período para chamar a atenção do corretor para a gravidade do tema.",
+        "wrongExplanation": "Pontos de exclamação enfatizam emoção excessiva e devem ser evitados em textos dissertativo-argumentativos formais."
+      },
+      {
+        "id": "d",
+        "text": "Manter o termo 'tipo quando' e acrescentar outros exemplos populares para aproximar o texto do leitor.",
+        "wrongExplanation": "A expressão 'tipo quando' é marca típica da fala informal e deve ser eliminada da escrita formal."
+      },
+      {
+        "id": "e",
+        "text": "Substituir 'internet veio para ficar' por 'a expansão da rede mundial trouxe benefícios inegáveis, mas impulsionou a circulação de informações falsas sem verificação'."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "A reescrita correta elimina expressões prontas e orais ('veio para ficar', 'mudou tudo rápido demais', 'tipo quando') e organiza a ideia com precisão lexical e clareza sintática.",
+    "didacticTip": "Ao revisar a introdução, substitua expressões do cotidiano falado por termos formais equivalentes e elimine gírias exemplificativas como 'tipo'.",
+    "practicalExample": "A democratização do acesso à internet ampliou a circulação de dados no Brasil, mas também favoreceu a rápida disseminação de notícias falsas, agravada pela ausência de letramento midiático."
+  },
+  {
+    "id": "clareza-objetividade-formalidade-06",
+    "topicId": "clareza-objetividade-formalidade",
+    "difficulty": "intermediario",
+    "theme": "Desafios da mobilidade urbana nas metrópoles brasileiras",
+    "excerpt": "O transporte público nas cidades brasileiras enfrenta crises diárias que afetam o trabalhador e, por causa de políticas falhas, ele acaba ficando horas preso no trânsito caótico.",
+    "prompt": "Considerando a clareza referencial na introdução, qual problema ocorre com o pronome 'ele' nesse período?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ambiguidade referencial, pois 'ele' pode retomar tanto 'o transporte público' quanto 'o trabalhador'."
+      },
+      {
+        "id": "b",
+        "text": "Erro de colocação pronominal por se tratar de um pronome oblíquo átono em início de oração.",
+        "wrongExplanation": "'Ele' é pronome pessoal do caso reto, atuando como sujeito, e não pronome oblíquo átono sujeito a regras de próclise ou ênclise."
+      },
+      {
+        "id": "c",
+        "text": "Falta de concordância de gênero, já que o referente mais próximo no período é feminino.",
+        "wrongExplanation": "Embora 'políticas falhas' seja feminino plural, o pronome 'ele' refere-se a termos masculinos anteriores, gerando dúvida entre dois substantivos masculinos."
+      },
+      {
+        "id": "d",
+        "text": "Uso de pronome de tratamento inadequado para se referir às autoridades municipais.",
+        "wrongExplanation": "'Ele' não é pronome de tratamento e tampouco se refere às autoridades municipais no contexto da frase."
+      },
+      {
+        "id": "e",
+        "text": "Repetição excessiva do mesmo pronome ao longo das duas orações coordenadas.",
+        "wrongExplanation": "O pronome 'ele' aparece apenas uma vez no excerto; o problema não é repetição, mas indefinição clara do antecedente."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "Tanto 'transporte público' (ônibus/trens que ficam presos no trânsito) quanto 'trabalhador' (cidadão preso no trânsito) são substantivos masculinos singulares, criando dupla interpretação que prejudica a clareza.",
+    "didacticTip": "Sempre verifique se pronomes como 'ele', 'seu' ou 'este' podem apontar para mais de um substantivo anterior; em caso de dúvida, repita ou substitua o termo por um sinônimo.",
+    "practicalExample": "O transporte público nas metrópoles brasileiras enfrenta falhas estruturais graves, de modo que o trabalhador frequentemente permanece horas retido em congestionamentos."
+  },
+  {
+    "id": "clareza-objetividade-formalidade-07",
+    "topicId": "clareza-objetividade-formalidade",
+    "difficulty": "intermediario",
+    "theme": "Invisibilidade e inclusão das pessoas com deficiência no mercado de trabalho",
+    "excerpt": "A inclusão de pessoas com deficiência nas empresas ainda é um desafio muito grande porque existem várias barreiras que precisam ser superadas por toda a sociedade brasileira para que todos tenham oportunidades iguais de verdade no emprego.",
+    "prompt": "Qual característica enfraquece a objetividade e o rigor argumentativo dessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O excesso de dados estatísticos que sobrecarregam o primeiro parágrafo.",
+        "wrongExplanation": "O parágrafo não traz nenhum dado numérico ou estatístico; pelo contrário, apoia-se em afirmações genéricas."
+      },
+      {
+        "id": "b",
+        "text": "A prolixidade aliada a termos vagos e coloquiais como 'muito grande', 'várias barreiras' e 'de verdade'."
+      },
+      {
+        "id": "c",
+        "text": "O uso incorreto da regência do verbo 'precisar' na oração subordinada.",
+        "wrongExplanation": "A locução verbal 'precisam ser superadas' está na voz passiva e não apresenta erro de regência verbal."
+      },
+      {
+        "id": "d",
+        "text": "A mudança brusca de assunto ao mencionar as empresas no início e a sociedade ao final.",
+        "wrongExplanation": "Empresas e sociedade relacionam-se ao mesmo tema da inclusão profissional; a falha está na falta de precisão e concisão."
+      },
+      {
+        "id": "e",
+        "text": "A utilização de linguagem jurídica hermética que afasta o leitor não especialista.",
+        "wrongExplanation": "O trecho emprega linguagem simples e cotidiana, distante de jargões jurídicos complexos."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "O período é longo, mas pouco informativo: expressões vagas ('muito grande', 'várias barreiras') e o reforço coloquial ('de verdade') diluem a tese sem especificar quais obstáculos impedem a inclusão.",
+    "didacticTip": "Prefira frases enxutas que nomeiem claramente os fatores do problema (por exemplo, falta de acessibilidade arquitetônica e capacitismo) em vez de termos genéricos como 'várias barreiras'.",
+    "practicalExample": "Embora a legislação brasileira preveja a inserção profissional de pessoas com deficiência, a persistência do capacitismo e a precariedade da acessibilidade corporativa ainda restringem esse direito."
+  },
+  {
+    "id": "clareza-objetividade-formalidade-08",
+    "topicId": "clareza-objetividade-formalidade",
+    "difficulty": "intermediario",
+    "theme": "O acesso à cultura e ao lazer nas periferias urbanas",
+    "excerpt": "A cultura é fundamental para o ser humano se desenvolver bem, mas, infelizmente, nos bairros mais pobres das grandes cidades, quase não tem cinemas ou teatros, deixando os moradores sem acesso a essas coisas importantes.",
+    "prompt": "Assinale a alternativa que identifica corretamente os dois desvios principais de formalidade e precisão no trecho:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Emprego de gerúndio incorreto em 'deixando' e erro de concordância em 'os moradores'.",
+        "wrongExplanation": "O gerúndio 'deixando' está gramaticalmente adequado para expressar consequência, e 'os moradores' concorda regularmente com o contexto."
+      },
+      {
+        "id": "b",
+        "text": "Uso inadequado da crase em 'à cultura' e erro de acentuação em 'cidades'.",
+        "wrongExplanation": "Não há crase no trecho ('A cultura' é sujeito) e a palavra 'cidades' está grafada corretamente sem acento."
+      },
+      {
+        "id": "c",
+        "text": "Emprego do verbo 'ter' com sentido de existir ('quase não tem') e uso de termo genérico ('essas coisas')."
+      },
+      {
+        "id": "d",
+        "text": "Ausência de pontuação antes da conjunção 'mas' e excesso de termos estrangeiros.",
+        "wrongExplanation": "A vírgula antes de 'mas' está presente e correta no excerto, e não existem termos estrangeiros no texto."
+      },
+      {
+        "id": "e",
+        "text": "Uso de pronome relativo inadequado e inversão da ordem sujeito-predicado na primeira frase.",
+        "wrongExplanation": "Não há pronome relativo no trecho e a primeira oração segue a ordem direta tradicional."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Na norma-padrão escrita, recomenda-se 'há' ou 'existem' em lugar de 'tem' impessoal ('quase não há cinemas'). Além disso, 'essas coisas importantes' é vago e deve ser substituído por 'equipamentos culturais' ou 'bens culturais'.",
+    "didacticTip": "Substitua o verbo 'ter' impessoal por 'haver' ou 'existir' e elimine palavras-ônibus como 'coisa', 'algo' e 'negócio' ao escrever sua introdução.",
+    "practicalExample": "Apesar do papel formativo da arte na cidadania, a concentração de equipamentos culturais nas áreas centrais das metrópoles marginaliza a população periférica."
+  },
+  {
+    "id": "clareza-objetividade-formalidade-09",
+    "topicId": "clareza-objetividade-formalidade",
+    "difficulty": "intermediario",
+    "theme": "Evasão escolar no ensino médio brasileiro",
+    "excerpt": "Quando a gente observa a realidade das escolas brasileiras, percebe-se que muitos jovens abandonam os estudos porque precisam ajudar em casa ou porque a escola não chama a atenção deles.",
+    "prompt": "Qual revisão garante uniformidade de registro formal e maior precisão lexical ao excerto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Na minha visão de estudante, a escola precisa mudar bastante para segurar os jovens que hoje preferem sair para ganhar dinheiro.",
+        "wrongExplanation": "Adota primeira pessoa subjetiva ('Na minha visão') e mantém expressões informais como 'segurar os jovens'."
+      },
+      {
+        "id": "b",
+        "text": "Quando você olha para as escolas do Brasil, percebe que os jovens saem do colégio porque precisam trabalhar e acham as aulas muito chatas.",
+        "wrongExplanation": "O uso de 'você' cria interlocução informal com o leitor e 'muito chatas' mantém o registro coloquial."
+      },
+      {
+        "id": "c",
+        "text": "Quando nós vemos a realidade escolar do país, nota-se que os alunos deixam de estudar por falta de dinheiro e porque não gostam da escola.",
+        "wrongExplanation": "Mistura primeira pessoa do plural ('nós vemos') com construção impessoal ('nota-se') e usa expressão vaga ('não gostam da escola')."
+      },
+      {
+        "id": "d",
+        "text": "Ao analisar a realidade escolar brasileira, constata-se que a evasão juvenil decorre tanto da necessidade de ingresso precoce no trabalho quanto da baixa atratividade pedagógica."
+      },
+      {
+        "id": "e",
+        "text": "Observando as escolas brasileiras atualmente, a gente nota que muitos adolescentes largam os estudos para ajudar sua família e evitar aulas cansativas.",
+        "wrongExplanation": "Conserva 'a gente' e o verbo coloquial 'largam', incompatíveis com a norma-padrão."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "A reescrita correta elimina a locução informal 'a gente', adota impessoalidade consistente ('constata-se') e traduz as ideias originais em termos precisos e claros ('evasão juvenil', 'ingresso precoce no trabalho', 'baixa atratividade pedagógica').",
+    "didacticTip": "Mantenha uniformidade no tratamento impessoal da introdução: evite misturar 'a gente' ou 'você' com construções em terceira pessoa.",
+    "practicalExample": "No Brasil, a persistência da evasão no ensino médio evidencia um problema estrutural motivado pela vulnerabilidade econômica das famílias e pelo distanciamento entre o currículo escolar e as demandas juvenis."
+  },
+  {
+    "id": "clareza-objetividade-formalidade-10",
+    "topicId": "clareza-objetividade-formalidade",
+    "difficulty": "intermediario",
+    "theme": "Segurança alimentar e combate à fome no Brasil",
+    "excerpt": "O Brasil produz uma enorme quantidade de alimentos todos os anos para exportar para fora, contudo, ainda há famílias que sofrem com a fome, o que mostra uma contradição social grave.",
+    "prompt": "Qual ajuste melhora imediatamente a concisão e elimina a redundância presente no período?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Retirar a palavra 'contudo' e unir as duas orações apenas com vírgula.",
+        "wrongExplanation": "Remover 'contudo' prejudicaria a coesão adversativa entre a alta produção de alimentos e a persistência da fome, além de gerar erro de pontuação."
+      },
+      {
+        "id": "b",
+        "text": "Adicionar 'atualmente hoje' antes de 'todos os anos' para situar o leitor no tempo presente.",
+        "wrongExplanation": "'Atualmente hoje' criaria outro pleonasmo vicioso, agravando o problema de redundância."
+      },
+      {
+        "id": "c",
+        "text": "Substituir 'famílias que sofrem com a fome' por 'gente que passa aperto na hora de comer'.",
+        "wrongExplanation": "Essa troca substituiria uma formulação clara por uma expressão coloquial e imprecisa."
+      },
+      {
+        "id": "d",
+        "text": "Trocar 'produz uma enorme quantidade de alimentos' por 'faz comida demais o tempo inteiro'.",
+        "wrongExplanation": "'Faz comida demais o tempo inteiro' é informal, impreciso e reduz o rigor lexical do texto."
+      },
+      {
+        "id": "e",
+        "text": "Suprimir a expressão 'para fora' após 'exportar', pois o verbo já contém a ideia de envio ao exterior."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "'Exportar para fora' é um pleonasmo vicioso, já que o prefixo 'ex-' em exportar significa enviar para fora do país. Cortar 'para fora' torna o trecho mais enxuto e correto.",
+    "didacticTip": "Fique atento a redundâncias clássicas como 'exportar para fora', 'encarar de frente', 'há anos atrás' e 'elo de ligação'.",
+    "practicalExample": "Embora o Brasil figure entre os maiores exportadores mundiais de alimentos, milhões de cidadãos ainda enfrentam a insegurança alimentar, revelando profunda desigualdade na distribuição de renda."
+  },
+  {
+    "id": "clareza-objetividade-formalidade-11",
+    "topicId": "clareza-objetividade-formalidade",
+    "difficulty": "intermediario",
+    "theme": "O preconceito linguístico na sociedade brasileira",
+    "excerpt": "O preconceito linguístico acontece quando alguém julga o outro pelo jeito que fala, achando que só existe um jeito certo, sendo que o Brasil tem muitas culturas diferentes e cada região fala de um modo próprio.",
+    "prompt": "Qual reescrita eleva o nível de formalidade e evita a repetição lexical presente em 'jeito', 'fala' e 'modo'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O preconceito linguístico ocorre quando se desvaloriza a fala de outra pessoa por acreditar que há só uma forma legal de se comunicar no país.",
+        "wrongExplanation": "A expressão 'forma legal' é coloquial e ambígua neste contexto, mantendo o registro informal."
+      },
+      {
+        "id": "b",
+        "text": "Esse preconceito rola porque muitas pessoas não entendem que cada lugar do Brasil possui um jeito bem diferente de conversar no dia a dia.",
+        "wrongExplanation": "O verbo 'rola' e a expressão 'jeito bem diferente' mantêm oralidade incompatível com o texto dissertativo."
+      },
+      {
+        "id": "c",
+        "text": "O preconceito linguístico manifesta-se na desqualificação das variedades regionais e sociais da língua, ignorando a diversidade cultural constitutiva do Brasil."
+      },
+      {
+        "id": "d",
+        "text": "Julgar os outros pela forma de falar é algo muito feio que acontece bastante no Brasil, pois nossa cultura é bem grande e variada.",
+        "wrongExplanation": "Expressões como 'algo muito feio' e 'bem grande' expressam juízo subjetivo e vocabulário pobre."
+      },
+      {
+        "id": "e",
+        "text": "A discriminação contra quem fala diferente acontece todo dia porque as pessoas querem mandar no jeito como todo mundo deve se expressar.",
+        "wrongExplanation": "Mantém coloquialismos ('todo dia', 'querem mandar no jeito') e generalização imprecisa ('todo mundo')."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "A reescrita correta substitui termos repetidos e imprecisos ('jeito que fala', 'modo próprio') por conceitos adequados à linguística e à norma-padrão ('variedades regionais e sociais da língua', 'diversidade cultural').",
+    "didacticTip": "Em temas específicos, utilize termos próprios do campo do conhecimento (como 'variedades linguísticas' ou 'norma-padrão') para ganhar concisão e autoridade.",
+    "practicalExample": "Embora a diversidade cultural brasileira se expresse também na multiplicidade de falares regionais, o preconceito linguístico ainda marginaliza grupos sociais cuja expressão se afasta da norma-padrão."
+  },
+  {
+    "id": "clareza-objetividade-formalidade-12",
+    "topicId": "clareza-objetividade-formalidade",
+    "difficulty": "dificil",
+    "theme": "Os impactos da inteligência artificial nas relações de trabalho",
+    "excerpt": "A rápida expansão de sistemas automatizados no ambiente corporativo brasileiro, que antes pareciam distantes da realidade produtiva nacional e hoje reorganizam funções técnicas em ritmo acelerado sem que haja regulamentação trabalhista correspondente, gerando incertezas sobre o futuro profissional de milhões de trabalhadores, exige análise urgente.",
+    "prompt": "Qual falha estrutural compromete sobretudo a clareza desse parágrafo introdutório?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O uso excessivo de orações intercaladas e extensas entre o sujeito e o verbo principal ('exige'), prejudicando a legibilidade."
+      },
+      {
+        "id": "b",
+        "text": "A utilização de gírias tecnológicas incompreensíveis para leitores fora da área de computação.",
+        "wrongExplanation": "O trecho não contém gírias tecnológicas; seu vocabulário é formal, mas a sintaxe é sobrecarregada."
+      },
+      {
+        "id": "c",
+        "text": "A presença de primeira pessoa implícita que transforma o texto em relato autobiográfico.",
+        "wrongExplanation": "Não há marcas de primeira pessoa nem narrativa pessoal no parágrafo."
+      },
+      {
+        "id": "d",
+        "text": "A ausência total de referência ao contexto brasileiro ou às relações de trabalho.",
+        "wrongExplanation": "O ambiente corporativo brasileiro e a regulamentação trabalhista estão explicitamente mencionados no período."
+      },
+      {
+        "id": "e",
+        "text": "A contradição lógica entre o início do período e o seu encerramento sobre regulamentação.",
+        "wrongExplanation": "As ideias são semanticamente coerentes entre si; o problema reside na extensão exagerada de um único período com muitas subordinações."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "O período tem mais de cinquenta palavras separando o sujeito ('A rápida expansão...') do verbo principal ('exige'), além de acumular oração adjetiva, coordenada e gerúndio, cansando o leitor e obscurecendo a tese.",
+    "didacticTip": "Divida a introdução em dois ou três períodos bem articulados (contextualização, problematização e tese) em vez de construir uma única frase labiríntica.",
+    "practicalExample": "A rápida expansão da inteligência artificial já reorganiza funções produtivas no mercado brasileiro. Contudo, a ausência de regulamentação trabalhista e de qualificação profissional amplia a insegurança sobre a manutenção de empregos."
+  },
+  {
+    "id": "clareza-objetividade-formalidade-13",
+    "topicId": "clareza-objetividade-formalidade",
+    "difficulty": "dificil",
+    "theme": "Privacidade de dados e vigilância algorítmica na internet",
+    "excerpt": "Na sociedade pós-moderna hodierna, os indivíduos imersos no ciberespaço globalizado entregam voluntariamente suas informações pessoais às corporações digitais, as quais instrumentalizam tais subsídios informacionais com vistas à maximização lucrativa em detrimento da autonomia cidadã.",
+    "prompt": "Do ponto de vista da clareza e da objetividade estilística, qual avaliação é mais precisa sobre esse trecho?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O trecho é exemplar porque quanto mais rebuscado e raro for o vocabulário na introdução, maior será a nota atribuída ao estilo.",
+        "wrongExplanation": "O estilo prolixo e artificialmente rebuscado prejudica a fluidez comunicativa; clareza vale mais que palavras raras."
+      },
+      {
+        "id": "b",
+        "text": "Embora gramaticalmente correto, o trecho incorre em empolamento artificial e redundância ('sociedade pós-moderna hodierna', 'subsídios informacionais'), reduzindo a naturalidade e a concisão."
+      },
+      {
+        "id": "c",
+        "text": "O excerto falha exclusivamente por conter desvios graves de concordância nominal em 'corporações digitais'.",
+        "wrongExplanation": "A concordância em 'corporações digitais' está plenamente correta no feminino plural."
+      },
+      {
+        "id": "d",
+        "text": "O parágrafo deve ser descartado por utilizar termos coloquiais e marcas de oralidade incompatíveis com a dissertação.",
+        "wrongExplanation": "O trecho apresenta o oposto da coloquialidade: excesso de formalismo artificial e vocabulário empolado."
+      },
+      {
+        "id": "e",
+        "text": "A frase apresenta ambiguidade porque o pronome 'as quais' pode retomar 'informações pessoais' em vez de 'corporações digitais'.",
+        "wrongExplanation": "Como as informações pessoais não 'instrumentalizam subsídios informacionais', o sentido contextual deixa claro que 'as quais' retoma 'corporações digitais'."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Linguagem formal não equivale a escrever difícil ou redundante. Expressões como 'pós-moderna hodierna' e 'subsídios informacionais com vistas à maximização lucrativa' soam artificiais e prejudicam a objetividade.",
+    "didacticTip": "Busque elegância com simplicidade culta: prefira palavras exatas e diretas em vez de sinônimos rebuscados acumulados para impressionar o leitor.",
+    "practicalExample": "Na era digital, usuários frequentemente compartilham dados pessoais sem plena consciência de seu uso comercial, o que favorece a manipulação algorítmica e ameaça a privacidade cidadã."
+  },
+  {
+    "id": "clareza-objetividade-formalidade-14",
+    "topicId": "clareza-objetividade-formalidade",
+    "difficulty": "dificil",
+    "theme": "Envelhecimento populacional e políticas de cuidado no Brasil",
+    "excerpt": "O Brasil está envelhecendo rapidamente, o que exige atenção especial às pessoas idosas, pois a falta de estrutura familiar e estatal para cuidar desse público cresce a cada dia e precisa ser debatida seriamente pelo país inteiro.",
+    "prompt": "Qual reescrita transforma essa introdução em um parágrafo mais objetivo, analítico e livre de expressões desgastadas ('cresce a cada dia', 'país inteiro')?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A população idosa aumenta sem parar no território nacional, razão pela qual devemos nos preocupar bastante com o bem-estar dos mais velhos.",
+        "wrongExplanation": "Emprega primeira pessoa do plural subjetiva ('devemos nos preocupar bastante') e expressão vaga ('sem parar')."
+      },
+      {
+        "id": "b",
+        "text": "Cada vez mais, o Brasil ganha muitos idosos e todo mundo precisa pensar com carinho em como cuidar bem dessas pessoas no dia a dia.",
+        "wrongExplanation": "Permanece com clichê inicial ('Cada vez mais') e linguagem afetiva informal ('todo mundo', 'com carinho')."
+      },
+      {
+        "id": "c",
+        "text": "Desde os tempos antigos, os idosos merecem respeito, porém hoje em dia o país inteiro esquece de criar locais bons para eles viverem.",
+        "wrongExplanation": "Utiliza lugar-comum ('Desde os tempos antigos') e coloquialismo ('hoje em dia', 'locais bons')."
+      },
+      {
+        "id": "d",
+        "text": "O envelhecimento acelerado da população brasileira evidencia a insuficiência de redes de apoio familiar e de políticas públicas de cuidado voltadas à pessoa idosa."
+      },
+      {
+        "id": "e",
+        "text": "Vê-se todos os dias que o Brasil tem mais idosos atualmente, fato que gera vários problemas difíceis para as famílias resolverem sozinhas.",
+        "wrongExplanation": "Apoia-se em expressão imprecisa ('vários problemas difíceis') e generalização temporal cotidiana ('Vê-se todos os dias')."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "A reescrita correta sintetiza a transição demográfica e aponta os dois eixos centrais da tese (insuficiência de apoio familiar e de políticas públicas) com vocabulário técnico-formal e concisão.",
+    "didacticTip": "Troque fórmulas gastas como 'cresce a cada dia' ou 'país inteiro' por substantivos precisos que definam a dimensão social e institucional do problema.",
+    "practicalExample": "O envelhecimento acelerado da população brasileira evidencia a urgência de ampliar redes de cuidado à pessoa idosa, diante da sobrecarga das famílias e da insuficiência de serviços públicos especializados."
+  },
+  {
+    "id": "clareza-objetividade-formalidade-15",
+    "topicId": "clareza-objetividade-formalidade",
+    "difficulty": "dificil",
+    "theme": "Consumo sustentável e descarte de resíduos sólidos no Brasil",
+    "prompt": "Analise as cinco propostas de frase-tese abaixo para concluir uma introdução sobre o descarte irregular de lixo. Qual delas apresenta maior rigor formal, clareza sintática e objetividade argumentativa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Portanto, percebemos que o lixo jogado errado nas ruas dá muito problema ambiental e mostra que as pessoas não têm educação nenhuma hoje.",
+        "wrongExplanation": "Apresenta primeira pessoa subjetiva ('percebemos'), coloquialismo ('jogado errado', 'dá muito problema') e generalização exagerada ('não têm educação nenhuma')."
+      },
+      {
+        "id": "b",
+        "text": "Desse modo, fica claro que o consumo exagerado e a falta de coleta seletiva, que são coisas bem comuns por aqui, prejudicam bastante a natureza brasileira.",
+        "wrongExplanation": "Contém termos vagos e orais ('coisas bem comuns por aqui', 'prejudicam bastante'), incompatíveis com o registro formal."
+      },
+      {
+        "id": "c",
+        "text": "Sendo assim, cabe afirmar que a problemática do lixo urbano envolve fatores múltiplos que impactam negativamente diversos setores da realidade do país.",
+        "wrongExplanation": "Embora formal, é extremamente vaga ('fatores múltiplos', 'diversos setores'), sem clareza analítica sobre o posicionamento."
+      },
+      {
+        "id": "d",
+        "text": "Assim, é preciso que a sociedade acorde para o perigo da poluição causada pelo lixo, pois se nada mudar o planeta inteiro vai sofrer muito no futuro.",
+        "wrongExplanation": "Emprega metáfora coloquial ('a sociedade acorde') e tom alarmista vago ('o planeta inteiro vai sofrer muito')."
+      },
+      {
+        "id": "e",
+        "text": "Logo, a persistência do descarte inadequado de resíduos sólidos no Brasil resulta tanto da cultura do consumismo quanto da fragilidade da gestão pública de reciclagem."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "A frase-tese correta combina conectivo conclusivo adequado ao fechamento da introdução ('Logo'), vocabulário exato ('resíduos sólidos', 'gestão pública de reciclagem') e estrutura paralela clara ('tanto... quanto...').",
+    "didacticTip": "Construa a frase-tese final da introdução com paralelismo sintático ('tanto X quanto Y'), garantindo clareza, elegância formal e objetividade.",
+    "practicalExample": "Embora o Brasil possua legislação voltada ao manejo de resíduos, o descarte irregular ainda se mantém expressivo. Logo, esse cenário decorre tanto da cultura do consumismo quanto da fragilidade da coleta seletiva."
+  }
+]

@@ -1,0 +1,630 @@
+[
+  {
+    "id": "introducao-citacao-01",
+    "topicId": "introducao-citacao",
+    "difficulty": "facil",
+    "theme": "Desafios da educação inclusiva no Brasil",
+    "excerpt": "O educador brasileiro Paulo Freire afirmava que, se a educação sozinha não transforma a sociedade, sem ela tampouco a sociedade muda. No entanto, no Brasil contemporâneo, a efetivação da educação inclusiva ainda enfrenta barreiras estruturais e pedagógicas que limitam a permanência de estudantes com deficiência nas escolas.",
+    "prompt": "Qual é a principal função da citação a Paulo Freire na abertura desse parágrafo introdutório?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Substituir a apresentação do tema e da tese, dispensando o posicionamento autoral."
+      ,
+        "wrongExplanation": "A citação não substitui o tema nem a tese; ambos aparecem logo depois, no segundo período da introdução."
+      },
+      {
+        "id": "b",
+        "text": "Contextualizar a relevância social da educação para, em seguida, contrastá-la com a realidade brasileira."
+      },
+      {
+        "id": "c",
+        "text": "Apresentar um dado estatístico oficial sobre a evasão escolar de alunos com deficiência."
+      ,
+        "wrongExplanation": "O trecho traz uma reflexão filosófico-pedagógica de Paulo Freire, e não números ou levantamentos estatísticos."
+      },
+      {
+        "id": "d",
+        "text": "Comprovar que o sistema educacional brasileiro já superou as desigualdades de acesso."
+      ,
+        "wrongExplanation": "O segundo período afirma justamente o contrário, ao apontar barreiras estruturais e pedagógicas persistentes."
+      },
+      {
+        "id": "e",
+        "text": "Introduzir um relato pessoal sobre a rotina escolar do autor na educação básica."
+      ,
+        "wrongExplanation": "O texto mantém a impessoalidade da dissertação formal, usando uma referência teórica em vez de experiência pessoal."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A citação indireta estabelece a importância transformadora da educação como ponto de partida e cria o contraste necessário para problematizar as falhas atuais na inclusão escolar.",
+    "didacticTip": "Use citações na abertura apenas como ponte para o tema central e para a sua tese, nunca como frase isolada.",
+    "practicalExample": "Conforme o filósofo Immanuel Kant, o ser humano é aquilo que a educação faz dele. Todavia, a falta de acessibilidade nas escolas brasileiras compromete essa formação cidadã."
+  },
+  {
+    "id": "introducao-citacao-02",
+    "topicId": "introducao-citacao",
+    "difficulty": "facil",
+    "theme": "Impactos do consumo excessivo na sociedade atual",
+    "excerpt": "Na obra 'Modernidade Líquida', o sociólogo Zygmunt Bauman analisa a fragilidade dos vínculos humanos e a transformação de cidadãos em consumidores constantes. Sob essa ótica, observa-se que a busca desenfreada por bens materiais no Brasil alimenta o endividamento familiar e o descarte irresponsável de resíduos.",
+    "prompt": "No parágrafo apresentado, de que maneira o repertório citado é utilizado?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Como citação direta entre aspas, reproduzindo literalmente uma frase inteira do sociólogo."
+      ,
+        "wrongExplanation": "Não há reprodução literal entre aspas da fala do autor; o texto resume a ideia central da obra com palavras próprias."
+      },
+      {
+        "id": "b",
+        "text": "Como citação indireta, retomando um conceito do autor e articulando-o ao problema do consumismo."
+      },
+      {
+        "id": "c",
+        "text": "Como argumento de autoridade sem relação com o restante do parágrafo introdutório."
+      ,
+        "wrongExplanation": "A expressão 'Sob essa ótica' conecta diretamente o conceito de Bauman à tese sobre endividamento e descarte."
+      },
+      {
+        "id": "d",
+        "text": "Como definição jurídica de um artigo constitucional sobre proteção ambiental."
+      ,
+        "wrongExplanation": "O trecho menciona uma obra sociológica de Bauman, sem citar leis ou artigos da Constituição Federal."
+      },
+      {
+        "id": "e",
+        "text": "Como exemplo de senso comum utilizado para evitar a formalidade exigida no texto."
+      ,
+        "wrongExplanation": "O conceito de modernidade líquida pertence à sociologia contemporânea e confere legitimidade acadêmica ao parágrafo."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Quando o estudante apresenta com suas próprias palavras o conceito de um pensador, realiza uma citação indireta. Isso evita erros de memorização literal e mantém o foco na tese.",
+    "didacticTip": "Prefira a citação indireta se você não tiver certeza palavra por palavra da frase original do autor.",
+    "practicalExample": "Para o sociólogo Zygmunt Bauman, as relações contemporâneas tornaram-se fluidas e descartáveis. Essa dinâmica se reflete no aumento do consumo impulsivo entre jovens."
+  },
+  {
+    "id": "introducao-citacao-03",
+    "topicId": "introducao-citacao",
+    "difficulty": "facil",
+    "theme": "Garantia do direito à saúde pública",
+    "excerpt": "A Constituição Federal de 1988, em seu artigo 6º, assegura a saúde como um direito social fundamental a todos os cidadãos. Entretanto, a precariedade no atendimento básico e as longas filas em hospitais públicos evidenciam que essa garantia legal ainda não se concretiza plenamente no país.",
+    "prompt": "Por que a referência ao artigo 6º da Constituição Federal funciona bem na introdução acima?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque mostra que o texto constitucional resolveu todos os problemas do sistema de saúde."
+      ,
+        "wrongExplanation": "O parágrafo destaca justamente a distância entre a previsão da lei e a realidade precária dos atendimentos."
+      },
+      {
+        "id": "b",
+        "text": "Porque dispensa o uso de conectivos entre a contextualização e o ponto de vista defendido."
+      ,
+        "wrongExplanation": "O conector adversativo 'Entretanto' é essencial no trecho para marcar a oposição entre a norma e a prática."
+      },
+      {
+        "id": "c",
+        "text": "Porque contrapõe uma norma jurídica real à realidade deficiente, fundamentando a tese crítica."
+      },
+      {
+        "id": "d",
+        "text": "Porque permite ao autor copiar trechos longos da lei para preencher linhas da introdução."
+      ,
+        "wrongExplanation": "A menção é breve, objetiva e integrada ao raciocínio crítico, sem transcrição extensa e improdutiva."
+      },
+      {
+        "id": "e",
+        "text": "Porque direciona a discussão apenas para o contexto histórico da década de 1980."
+      ,
+        "wrongExplanation": "Embora cite a Constituição de 1988, o foco do parágrafo recai sobre a falta de efetivação atual desse direito."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Citar um artigo real da Carta Magna cria uma base normativa sólida e permite demonstrar, por contraste, o descumprimento prático do direito na sociedade brasileira.",
+    "didacticTip": "Ao citar a Constituição de 1988 na introdução, articule a lei à falha social usando um conectivo de oposição.",
+    "practicalExample": "O artigo 225 da Constituição de 1988 garante a todos o direito ao meio ambiente equilibrado. Contudo, o avanço do desmatamento ilegal ameaça esse princípio no Brasil."
+  },
+  {
+    "id": "introducao-citacao-04",
+    "topicId": "introducao-citacao",
+    "difficulty": "facil",
+    "theme": "Combate ao preconceito linguístico no Brasil",
+    "prompt": "Ao iniciar uma redação dissertativo-argumentativa com uma citação direta, qual cuidado gramatical e de sentido é indispensável?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Colocar o nome do autor entre parênteses sem comentar a frase em nenhum momento do parágrafo."
+      ,
+        "wrongExplanation": "Deixar a citação solta, sem explicação ou ligação com o tema, prejudica a coesão e torna o repertório improdutivo."
+      },
+      {
+        "id": "b",
+        "text": "Empregar aspas na fala literal, identificar corretamente o autor e relacionar a ideia ao tema."
+      },
+      {
+        "id": "c",
+        "text": "Escrever a frase citada em letras maiúsculas para destacá-la da tese apresentada."
+      ,
+        "wrongExplanation": "Na norma padrão da língua portuguesa, citações diretas curtas no corpo do texto são marcadas por aspas, não por caixa alta."
+      },
+      {
+        "id": "d",
+        "text": "Alterar livremente palavras da citação entre aspas para adaptá-la ao número de linhas."
+      ,
+        "wrongExplanation": "Quando se usam aspas, assume-se o compromisso de fidelidade ao texto original; adaptações devem ser feitas sem aspas."
+      },
+      {
+        "id": "e",
+        "text": "Atribuir qualquer provérbio popular a um filósofo famoso para valorizar o texto."
+      ,
+        "wrongExplanation": "Inventar ou distorcer a autoria de uma frase compromete a credibilidade informativa e a coerência argumentativa."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A citação direta exige respeito à autoria, delimitação por aspas e vinculação explícita à temática proposta, garantindo clareza formal e pertinência.",
+    "didacticTip": "Toda citação direta pede três passos: abrir e fechar aspas, nomear o autor real e ligar a ideia à sua tese.",
+    "practicalExample": "Nelson Mandela declarou que \"a educação é a arma mais poderosa que você pode usar para mudar o mundo\". No Brasil, porém, a desigualdade educacional ainda limita essa transformação."
+  },
+  {
+    "id": "introducao-citacao-05",
+    "topicId": "introducao-citacao",
+    "difficulty": "facil",
+    "theme": "Valorização do trabalho e dignidade humana",
+    "excerpt": "(Trecho de redação estudantil) \"A persistência vence tudo\", já dizia alguém muito sábio. A informalidade no mercado de trabalho brasileiro é um problema grave que afeta milhões de jovens e precisa ser debatida pela sociedade.",
+    "prompt": "Qual falha compromete a estratégia de citação na introdução estudantil acima?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O uso de um tema atual e relevante para a realidade brasileira contemporânea."
+      ,
+        "wrongExplanation": "A informalidade juvenil no trabalho é um tema social pertinente e legítimo para uma redação."
+      },
+      {
+        "id": "b",
+        "text": "A presença de um ponto final entre a primeira frase e a apresentação do tema."
+      ,
+        "wrongExplanation": "Dividir a introdução em períodos curtos é recomendável para a clareza; o erro está no conteúdo da citação."
+      },
+      {
+        "id": "c",
+        "text": "O emprego de uma frase vaga de senso comum sem autoria definida nem relação lógica com a informalidade."
+      },
+      {
+        "id": "d",
+        "text": "A menção aos jovens como grupo afetado pela precarização das relações trabalhistas."
+      ,
+        "wrongExplanation": "Delimitar o público impactado pelo problema contribui para tornar a abordagem mais específica."
+      },
+      {
+        "id": "e",
+        "text": "A ausência de adjetivos exagerados na segunda frase do parágrafo introdutório."
+      ,
+        "wrongExplanation": "A objetividade lexical é desejável no gênero dissertativo; a falha está na abertura genérica e sem fonte."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "A expressão 'alguém muito sábio' revela falta de fonte confiável, e o ditado motivacional não dialoga com a problemática estrutural da informalidade trabalhista.",
+    "didacticTip": "Evite expressões como 'já dizia um pensador' ou clichês motivacionais; cite autores reais com conexão direta ao tema.",
+    "practicalExample": "Segundo o artigo 1º da Declaração Universal dos Direitos Humanos, todos nascem iguais em dignidade. Contudo, a informalidade trabalhista nega proteção básica a muitos jovens brasileiros."
+  },
+  {
+    "id": "introducao-citacao-06",
+    "topicId": "introducao-citacao",
+    "difficulty": "intermediario",
+    "theme": "Desigualdade de gênero no mercado de trabalho",
+    "excerpt": "A filósofa Simone de Beauvoir argumentava que o lugar social atribuído à mulher não é fruto de um destino biológico, mas de uma construção histórica e cultural. ______, no Brasil atual, essa desigualdade ainda se manifesta na diferença salarial e na baixa presença feminina em cargos de liderança.",
+    "prompt": "Qual expressão completa a lacuna estabelecendo a relação lógica adequada entre a citação e a tese?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nesse sentido"
+      },
+      {
+        "id": "b",
+        "text": "Por outro lado"
+      ,
+        "wrongExplanation": "'Por outro lado' indica oposição, mas a segunda frase confirma na prática o que Simone de Beauvoir teorizou."
+      },
+      {
+        "id": "c",
+        "text": "Consequentemente, em oposição"
+      ,
+        "wrongExplanation": "Essa expressão combina ideias contraditórias de consequência e contraste, comprometendo a coerência textual."
+      },
+      {
+        "id": "d",
+        "text": "Apesar disso"
+      ,
+        "wrongExplanation": "'Apesar disso' sugere ruptura com a ideia anterior, quando na verdade a realidade citada ilustra a tese da filósofa."
+      },
+      {
+        "id": "e",
+        "text": "Em contrapartida"
+      ,
+        "wrongExplanation": "Não há contraposição entre a crítica de Beauvoir e o cenário brasileiro apresentado, mas sim continuidade lógica."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "Como o segundo período exemplifica e confirma o pensamento de Simone de Beauvoir no cenário nacional, 'Nesse sentido' promove continuidade coesa entre teoria e problema.",
+    "didacticTip": "Observe se o seu tema confirma ou contraria a citação escolhida antes de escolher o conectivo de transição.",
+    "practicalExample": "A filósofa Simone de Beauvoir explicou que os papéis de gênero são construídos socialmente. Nesse sentido, a sobrecarga do trabalho doméstico feminino reflete padrões históricos persistentes."
+  },
+  {
+    "id": "introducao-citacao-07",
+    "topicId": "introducao-citacao",
+    "difficulty": "intermediario",
+    "theme": "Efeitos da desinformação na esfera pública",
+    "excerpt": "(Trecho de redação estudantil) A pensadora Hannah Arendt desenvolveu o conceito de banalidade do mal ao analisar julgamentos do século XX. A disseminação de notícias falsas pelas redes sociais representa um risco à democracia brasileira, pois manipula escolhas coletivas e enfraquece o debate público.",
+    "prompt": "O que falta para que a citação a Hannah Arendt seja considerada produtiva nesse parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trocar o termo 'notícias falsas' por uma expressão em língua inglesa para parecer mais técnico."
+      ,
+        "wrongExplanation": "Em português formal, 'notícias falsas' ou 'desinformação' são formas adequadas; o problema está na falta de conexão entre as frases."
+      },
+      {
+        "id": "b",
+        "text": "Substituir toda a segunda frase por uma biografia detalhada da filósofa alemã."
+      ,
+        "wrongExplanation": "A biografia detalhada tomaria o espaço da tese e transformaria a introdução em um texto expositivo sem posicionamento."
+      },
+      {
+        "id": "c",
+        "text": "Explicitar a ponte lógica entre o conceito citado e a naturalização da mentira no ambiente digital."
+      },
+      {
+        "id": "d",
+        "text": "Excluir o tema da democracia brasileira para manter o foco exclusivo no século XX."
+      ,
+        "wrongExplanation": "O tema central exige abordar a realidade atual; abandonar o recorte contemporâneo causaria fuga temática."
+      },
+      {
+        "id": "e",
+        "text": "Inserir uma pergunta sem resposta ao final para aumentar o impacto emocional do texto."
+      ,
+        "wrongExplanation": "Uma pergunta solta não resolveria a desconexão entre o conceito de Arendt e o problema das notícias falsas."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Embora o conceito seja verdadeiro, as duas frases aparecem justapostas sem explicação de como a banalização de condutas nocivas se relaciona à aceitação acrítica da desinformação.",
+    "didacticTip": "Nunca justaponha citação e tese sem mostrar a ligação entre elas; explique como o conceito ilumina o problema atual.",
+    "practicalExample": "Para Hannah Arendt, o mal torna-se banal quando indivíduos deixam de refletir criticamente sobre seus atos. De modo análogo, o compartilhamento irrefletido de notícias falsas naturaliza a mentira nas redes."
+  },
+  {
+    "id": "introducao-citacao-08",
+    "topicId": "introducao-citacao",
+    "difficulty": "intermediario",
+    "theme": "Preservação ambiental e povos originários",
+    "excerpt": "Em 'Ideias para adiar o fim do mundo', o líder indígena e escritor Ailton Krenak critica a visão utilitarista que separa a humanidade da natureza. Essa ruptura explica por que a degradação de biomas brasileiros e a ameaça a territórios tradicionais seguem avançando apesar dos alertas climáticos.",
+    "prompt": "Qual elemento comprova que a citação na introdução acima está plenamente integrada à tese?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O uso do referente anafórico 'Essa ruptura', que retoma a crítica de Krenak para explicar a causa do problema."
+      },
+      {
+        "id": "b",
+        "text": "A inclusão da data exata de publicação do livro e do número de páginas da edição original."
+      ,
+        "wrongExplanation": "O trecho não traz ano de edição nem número de páginas, e esses dados técnicos não são necessários para integrar a ideia."
+      },
+      {
+        "id": "c",
+        "text": "A repetição literal da mesma frase de Ailton Krenak no início e no fim do parágrafo."
+      ,
+        "wrongExplanation": "Não há repetição literal da frase; o segundo período avança da crítica filosófica para a problematização ambiental."
+      },
+      {
+        "id": "d",
+        "text": "A ausência de qualquer menção aos impactos ambientais enfrentados no território brasileiro."
+      ,
+        "wrongExplanation": "O trecho menciona explicitamente a degradação de biomas brasileiros e a ameaça a territórios tradicionais."
+      },
+      {
+        "id": "e",
+        "text": "A substituição da tese por uma recomendação de leitura aos avaliadores do texto."
+      ,
+        "wrongExplanation": "A obra serve como lente analítica para sustentar a tese, e não como indicação bibliográfica ao leitor."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A expressão 'Essa ruptura' retoma diretamente a separação criticada por Krenak e a transforma na chave explicativa da tese sobre a destruição ambiental.",
+    "didacticTip": "Use expressões retomadoras como 'Essa visão' ou 'Tal conceito' para costurar o repertório citado ao seu ponto de vista.",
+    "practicalExample": "Em 'O Cidadão de Papel', Gilberto Dimenstein aponta a distância entre leis avançadas e direitos negados. Tal descompasso fica evidente na persistência do trabalho análogo à escravidão no país."
+  },
+  {
+    "id": "introducao-citacao-09",
+    "topicId": "introducao-citacao",
+    "difficulty": "intermediario",
+    "theme": "Acesso à cultura e democratização do cinema",
+    "prompt": "Para um tema sobre a democratização do acesso ao cinema no Brasil, qual escolha de citação na introdução demonstra maior pertinência temática?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Citar uma frase genérica atribuída a Albert Einstein sobre a importância da imaginação para a física."
+      ,
+        "wrongExplanation": "Uma frase genérica sobre imaginação na ciência exige esforço artificial para ser ligada ao acesso cultural no Brasil."
+      },
+      {
+        "id": "b",
+        "text": "Mencionar o artigo 215 da Constituição de 1988, que prevê a garantia do pleno exercício dos direitos culturais."
+      },
+      {
+        "id": "c",
+        "text": "Reproduzir um ditado popular sobre a necessidade de economizar dinheiro em momentos de crise."
+      ,
+        "wrongExplanation": "Provérbios de senso comum têm baixo valor argumentativo e não tratam da dimensão pública do acesso à cultura."
+      },
+      {
+        "id": "d",
+        "text": "Citar uma norma de trânsito sobre segurança viária para comparar estradas e salas de exibição."
+      ,
+        "wrongExplanation": "A comparação seria forçada e sem pertinência temática real com a política cultural e a desigualdade de acesso."
+      },
+      {
+        "id": "e",
+        "text": "Inventar uma fala atribuída a um cineasta clássico afirmando que o ingresso sempre foi barato."
+      ,
+        "wrongExplanation": "Inventar declarações falsas viola o compromisso com a veracidade e compromete toda a credibilidade da introdução."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "O artigo 215 da Constituição Federal trata diretamente da obrigação estatal de garantir os direitos culturais e o acesso às fontes da cultura nacional, oferecendo base precisa para a problematização.",
+    "didacticTip": "Escolha citações ligadas ao núcleo do tema (cultura, educação, cidadania), evitando frases genéricas que servem para qualquer assunto.",
+    "practicalExample": "A Constituição de 1988, no artigo 215, assegura a todos o acesso às fontes da cultura nacional. Contudo, a concentração de cinemas em áreas nobres restringe esse direito às parcelas mais ricas."
+  },
+  {
+    "id": "introducao-citacao-10",
+    "topicId": "introducao-citacao",
+    "difficulty": "intermediario",
+    "theme": "Evasão escolar no ensino médio brasileiro",
+    "excerpt": "O educador Darcy Ribeiro advertiu que a crise da educação no Brasil não é uma crise, mas um projeto. Essa constatação ajuda a compreender a persistência da evasão escolar entre jovens de baixa renda, fenômeno impulsionado pela necessidade de trabalho precoce e pela precariedade de parte da rede pública.",
+    "prompt": "De que modo o parágrafo introdutório acima articula citação, delimitação temática e encaminhamento argumentativo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Apresenta a citação como verdade incontestável e deixa o leitor deduzir sozinho qual é o tema da redação."
+      ,
+        "wrongExplanation": "O segundo período explicita claramente o tema da evasão escolar entre jovens de baixa renda e suas causas."
+      },
+      {
+        "id": "b",
+        "text": "Parte de uma afirmação crítica sobre a política educacional para delimitar a evasão juvenil e antecipar duas causas."
+      },
+      {
+        "id": "c",
+        "text": "Contradiz a fala de Darcy Ribeiro ao defender que a rede pública oferece condições plenas de permanência."
+      ,
+        "wrongExplanation": "O trecho menciona a precariedade de parte da rede pública, concordando com a perspectiva crítica de Darcy Ribeiro."
+      },
+      {
+        "id": "d",
+        "text": "Substitui a tese por uma lista de dados numéricos detalhados sobre reprovação escolar."
+      ,
+        "wrongExplanation": "Não há dados numéricos no parágrafo; o que se apresenta é uma tese com duas causas centrais anunciadas."
+      },
+      {
+        "id": "e",
+        "text": "Restringe o debate ao ensino superior privado, afastando-se da educação básica."
+      ,
+        "wrongExplanation": "O recorte citado aborda especificamente a evasão escolar no contexto da rede pública e do trabalho precoce."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A introdução utiliza a frase crítica de Darcy Ribeiro como ponto de partida, delimita o fenômeno da evasão escolar juvenil e já indica os dois eixos causais que sustentam a tese.",
+    "didacticTip": "Uma introdução eficiente conecta a citação ao recorte exato do tema e já anuncia os motivos do problema.",
+    "practicalExample": "Immanuel Kant afirmou que o ser humano é resultado da educação recebida. No Brasil, porém, a desigualdade de acesso e o trabalho precoce alimentam a evasão escolar no ensino médio."
+  },
+  {
+    "id": "introducao-citacao-11",
+    "topicId": "introducao-citacao",
+    "difficulty": "intermediario",
+    "theme": "Direitos das pessoas em situação de vulnerabilidade urbana",
+    "excerpt": "No livro 'Quarto de Despejo', Carolina Maria de Jesus retrata a exclusão vivida nas favelas ao comparar a periferia ao espaço onde se descarta o que a cidade prefere não ver. Décadas depois, a falta de saneamento básico e de moradia digna nas metrópoles brasileiras mostra que essa invisibilidade social permanece atual.",
+    "prompt": "Qual recurso torna eficaz o uso da referência à autora Carolina Maria de Jesus nessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A atualização temporal pela expressão 'Décadas depois', ligando a obra literária à exclusão urbana atual."
+      },
+      {
+        "id": "b",
+        "text": "O uso de linguagem coloquial para imitar o registro de um diário pessoal na dissertação."
+      ,
+        "wrongExplanation": "O parágrafo emprega norma padrão formal e objetiva, sem imitar marcas de oralidade ou diário íntimo."
+      },
+      {
+        "id": "c",
+        "text": "A omissão de problemas concretos das metrópoles para manter o texto apenas no campo literário."
+      ,
+        "wrongExplanation": "O texto cita problemas concretos, como a falta de saneamento básico e de moradia digna nas cidades brasileiras."
+      },
+      {
+        "id": "d",
+        "text": "A negação da importância da obra literária para compreender a desigualdade socioespacial."
+      ,
+        "wrongExplanation": "Pelo contrário, o parágrafo valoriza a metáfora da autora para explicar a permanência da exclusão urbana."
+      },
+      {
+        "id": "e",
+        "text": "A apresentação de uma citação direta longa que ocupa quase todo o espaço do parágrafo."
+      ,
+        "wrongExplanation": "A referência à obra é feita de modo sintético e indireto, deixando espaço adequado para a tese."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A transição 'Décadas depois' projeta a denúncia social de 'Quarto de Despejo' para o presente, justificando a tese sobre a persistência da invisibilidade urbana.",
+    "didacticTip": "Ao citar obras literárias na introdução, mostre que o retrato feito pelo autor continua atual no problema discutido.",
+    "practicalExample": "Em 'Vidas Secas', Graciliano Ramos expõe a marginalização de famílias retirantes. Ainda hoje, a ausência de políticas contínuas de assistência mantém populações rurais em vulnerabilidade."
+  },
+  {
+    "id": "introducao-citacao-12",
+    "topicId": "introducao-citacao",
+    "difficulty": "dificil",
+    "theme": "Envelhecimento populacional e respeito à pessoa idosa",
+    "excerpt": "Em sua obra 'Ética a Nicômaco', Aristóteles define a justiça como a virtude que orienta o equilíbrio nas relações da pólis, assegurando a cada cidadão o que lhe é devido. Contudo, no Brasil contemporâneo, a negligência familiar e a insuficiência de estruturas de cuidado revelam que a população idosa ainda é privada dessa justiça social.",
+    "prompt": "Analisando a progressão argumentativa dessa introdução, por que a citação indireta a Aristóteles evita o chamado 'repertório de bolso'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque cita um filósofo antigo, e qualquer pensador da Antiguidade garante automaticamente legitimidade sem explicação."
+      ,
+        "wrongExplanation": "Mesmo filósofos clássicos podem virar repertório de bolso se forem citados de forma genérica e desligada da tese."
+      },
+      {
+        "id": "b",
+        "text": "Porque substitui a apresentação de causas do problema por uma explicação histórica sobre Atenas."
+      ,
+        "wrongExplanation": "O texto não descreve Atenas; ele extrai o conceito de justiça e imediatamente aponta duas causas atuais da exclusão dos idosos."
+      },
+      {
+        "id": "c",
+        "text": "Porque utiliza aspas para provar que o autor memorizou exatamente uma tradução do grego antigo."
+      ,
+        "wrongExplanation": "Não há citação direta entre aspas no trecho, e sim uma síntese conceitual bem adaptada ao argumento."
+      },
+      {
+        "id": "d",
+        "text": "Porque extrai um conceito específico da obra e o aplica diretamente ao desamparo vivido pelos idosos hoje."
+      },
+      {
+        "id": "e",
+        "text": "Porque evita mencionar o Brasil contemporâneo, mantendo a discussão em nível filosófico abstrato."
+      ,
+        "wrongExplanation": "O segundo período traz explicitamente o recorte 'no Brasil contemporâneo', concretizando a discussão temática."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "Repertório produtivo é aquele cujo conceito específico ilumina o problema central. Ao vincular a noção aristotélica de justiça distributiva à privação sofrida pelos idosos, o texto torna a citação funcional.",
+    "didacticTip": "Fuja do repertório decorado que serve para qualquer tema; adapte o conceito exato da obra ao recorte da proposta.",
+    "practicalExample": "Para Aristóteles, a finalidade da política é promover o bem comum. No entanto, a falta de acessibilidade urbana impede que cidadãos idosos usufruam plenamente dos espaços públicos."
+  },
+  {
+    "id": "introducao-citacao-13",
+    "topicId": "introducao-citacao",
+    "difficulty": "dificil",
+    "theme": "Saúde mental dos estudantes e pressão por desempenho",
+    "excerpt": "(Trecho 1) O sociólogo Émile Durkheim analisou a coesão social no século XIX. Desse modo, a ansiedade entre estudantes brasileiros decorre da sobrecarga escolar e da competição por vagas universitárias.\n(Trecho 2) Na obra 'Sociedade do Cansaço', o filósofo Byung-Chul Han aponta que o excesso de cobrança por desempenho transforma o indivíduo em explorador de si mesmo. Sob essa perspectiva, a ansiedade entre estudantes brasileiros agrava-se diante da sobrecarga escolar e da pressão competitiva por resultados.",
+    "prompt": "Comparando os dois trechos introdutórios, qual análise avalia corretamente a qualidade do uso da citação?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O Trecho 1 é superior porque Émile Durkheim é um autor mais antigo e dispensa relação lógica com a ansiedade estudantil."
+      ,
+        "wrongExplanation": "A antiguidade do autor não compensa a desconexão temática; no Trecho 1, o conector 'Desse modo' cria uma falsa relação lógica."
+      },
+      {
+        "id": "b",
+        "text": "Ambos os trechos apresentam repertório improdutivo, pois citam pensadores estrangeiros em um tema sobre o Brasil."
+      ,
+        "wrongExplanation": "Pensadores estrangeiros são plenamente válidos quando seus conceitos explicam fenômenos presentes na realidade brasileira."
+      },
+      {
+        "id": "c",
+        "text": "O Trecho 2 falha porque utiliza 'Sob essa perspectiva', expressão que impede a formulação clara de uma tese."
+      ,
+        "wrongExplanation": "'Sob essa perspectiva' é um articulador adequado que vincula o conceito filosófico à tese apresentada na sequência."
+      },
+      {
+        "id": "d",
+        "text": "O Trecho 1 resolve melhor a coesão ao usar 'Desse modo' para ligar coesão social diretamente à sobrecarga escolar."
+      ,
+        "wrongExplanation": "No Trecho 1, o leitor não compreende como o estudo da coesão social no século XIX explica a sobrecarga atual, tornando o elo artificial."
+      },
+      {
+        "id": "e",
+        "text": "O Trecho 2 constrói uma ponte conceitual pertinente ao relacionar a autocobrança por desempenho ao adoecimento mental estudantil."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "No Trecho 2, o conceito de Byung-Chul Han sobre a pressão por desempenho dialoga diretamente com a ansiedade provocada pela sobrecarga e pela competição escolar, tornando a citação coerente e produtiva.",
+    "didacticTip": "Teste sua citação perguntando: 'Se eu remover esse autor, o argumento perde fundamento?' Se a resposta for não, aprofunde a conexão.",
+    "practicalExample": "Segundo Byung-Chul Han, a sociedade contemporânea cultua a produtividade contínua até a exaustão. Essa lógica atinge os jovens brasileiros, intensificando quadros de ansiedade no ambiente escolar."
+  },
+  {
+    "id": "introducao-citacao-14",
+    "topicId": "introducao-citacao",
+    "difficulty": "dificil",
+    "theme": "Invisibilidade do trabalho de cuidado no Brasil",
+    "excerpt": "De acordo com a Declaração Universal dos Direitos Humanos de 1948, toda pessoa tem direito ao trabalho em condições justas e à proteção contra o desemprego. Todavia, a desvalorização histórica das atividades de cuidado, exercidas majoritariamente por mulheres, perpetua jornadas exaustivas e a ausência de amparo previdenciário no Brasil.",
+    "prompt": "Em relação à estrutura desse parágrafo introdutório, qual afirmação descreve corretamente o papel da citação?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Atua como premissa normativa que, ao ser confrontada pelo conectivo 'Todavia', fundamenta a denúncia de desigualdade na tese."
+      },
+      {
+        "id": "b",
+        "text": "Funciona como definição etimológica do termo 'cuidado', evitando que o texto precise apresentar uma tese explícita."
+      ,
+        "wrongExplanation": "O documento de 1948 não define o termo 'cuidado' etimologicamente, e o segundo período apresenta uma tese bem delimitada."
+      },
+      {
+        "id": "c",
+        "text": "Serve para restringir o problema apenas aos países europeus do pós-guerra, deixando o Brasil em segundo plano."
+      ,
+        "wrongExplanation": "Embora o documento seja internacional e de 1948, o parágrafo aplica seu princípio diretamente à realidade brasileira."
+      },
+      {
+        "id": "d",
+        "text": "Impede a progressão do parágrafo porque mistura direitos humanos gerais com questões trabalhistas específicas."
+      ,
+        "wrongExplanation": "Direitos trabalhistas justos integram o texto da Declaração Universal, tornando a associação totalmente coerente."
+      },
+      {
+        "id": "e",
+        "text": "Exige que o restante do parágrafo copie outros cinco artigos do documento para validar a citação inicial."
+      ,
+        "wrongExplanation": "Uma única referência bem articulada ao princípio do documento já basta na introdução, sem necessidade de acúmulo de artigos."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A Declaração de 1948 estabelece o padrão ideal de justiça trabalhista. Ao ser contrastada via 'Todavia', essa premissa transforma a realidade das cuidadoras brasileiras em um problema argumentativo claro.",
+    "didacticTip": "Construa o raciocínio em três blocos: ideal citado, ruptura com 'todavia/entretanto' e tese com as causas da falha.",
+    "practicalExample": "A Declaração Universal dos Direitos Humanos de 1948 assegura remuneração digna a todo trabalhador. Entretanto, a informalidade do trabalho doméstico e de cuidado nega esse direito a milhões de brasileiras."
+  },
+  {
+    "id": "introducao-citacao-15",
+    "topicId": "introducao-citacao",
+    "difficulty": "dificil",
+    "theme": "Segurança alimentar e desperdício de alimentos",
+    "excerpt": "O geógrafo Josué de Castro, em 'Geografia da Fome', demonstrou que a escassez alimentar não decorre apenas de limites naturais, mas de escolhas econômicas e desigualdades políticas. ______",
+    "prompt": "Qual continuação completa a introdução acima preservando a fidelidade à citação, a coerência lógica e o foco temático?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Por isso, o Brasil nunca enfrentou dificuldades de acesso à alimentação desde o século passado."
+      ,
+        "wrongExplanation": "Essa continuação nega a existência do problema e contraria a proposta temática sobre insegurança alimentar."
+      },
+      {
+        "id": "b",
+        "text": "Logo, a fome deve ser entendida exclusivamente como resultado inevitável de secas e enchentes."
+      ,
+        "wrongExplanation": "Josué de Castro afirmou justamente o oposto: a fome não decorre apenas de fatores naturais, mas de desigualdades políticas."
+      },
+      {
+        "id": "c",
+        "text": "Sob essa análise, a coexistência entre o desperdício em cadeias produtivas e a insegurança alimentar de famílias vulneráveis evidencia um problema estrutural urgente no Brasil."
+      },
+      {
+        "id": "d",
+        "text": "Entretanto, livros escritos há muitas décadas não contribuem para entender problemas econômicos do século XXI."
+      ,
+        "wrongExplanation": "Desqualificar a própria citação logo após apresentá-la gera contradição interna e anula a força do repertório."
+      },
+      {
+        "id": "e",
+        "text": "Dessa forma, o autor escreveu outras obras importantes sobre a geografia das regiões brasileiras."
+      ,
+        "wrongExplanation": "Essa frase desvia para dados bibliográficos secundários sem apresentar o tema atual nem a tese do parágrafo."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "A continuação correta retoma o raciocínio de Josué de Castro ('Sob essa análise') e o conecta à contradição central do tema atual: o desperdício convivendo com a fome por falhas estruturais.",
+    "didacticTip": "Ao finalizar uma introdução iniciada por citação, verifique se a tese dialoga com a ideia central do autor citado.",
+    "practicalExample": "Josué de Castro revelou que a fome tem raízes políticas e econômicas. Sob essa perspectiva, o desperdício de alimentos em contraste com a miséria no Brasil expõe falhas de distribuição e gestão."
+  }
+]

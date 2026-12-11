@@ -1,0 +1,569 @@
+[
+  {
+    "id": "contextualizacao-tema-01",
+    "topicId": "contextualizacao-tema",
+    "difficulty": "facil",
+    "theme": "Desafios da reciclagem e gestão de resíduos sólidos",
+    "excerpt": "O crescimento acelerado das áreas urbanas ampliou o consumo de bens industrializados e, consequentemente, a geração diária de resíduos. No entanto, no Brasil, a reciclagem ainda alcança uma parcela reduzida do lixo produzido, quadro agravado pela escassez de coleta seletiva e pelo descarte irregular.",
+    "prompt": "Qual é a função do primeiro período nessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Contextualizar o tema, situando a origem social e urbana do aumento de resíduos."
+      },
+      {
+        "id": "b",
+        "text": "Apresentar uma solução definitiva para eliminar o uso de produtos industrializados.",
+        "wrongExplanation": "O primeiro período apenas descreve uma transformação urbana e econômica, sem propor qualquer solução prática."
+      },
+      {
+        "id": "c",
+        "text": "Narrar um episódio específico ocorrido em uma cooperativa de reciclagem brasileira.",
+        "wrongExplanation": "Não há narrativa de caso particular nem menção a cooperativas no período inicial do parágrafo."
+      },
+      {
+        "id": "d",
+        "text": "Substituir a tese ao explicar todas as falhas da coleta seletiva municipal.",
+        "wrongExplanation": "A tese com os fatores de agravamento aparece somente ao final da segunda frase, não na abertura do parágrafo."
+      },
+      {
+        "id": "e",
+        "text": "Negar que o consumo urbano tenha relação com a produção de lixo no país.",
+        "wrongExplanation": "Ao contrário, o período estabelece relação direta entre urbanização, consumo e geração de resíduos."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A primeira frase situa o leitor em um fenômeno amplo e real (urbanização e aumento do consumo), criando a base lógica para problematizar a baixa reciclagem no Brasil.",
+    "didacticTip": "Use a contextualização inicial para situar o cenário em que o problema ocorre antes de apresentar sua crítica principal.",
+    "practicalExample": "A expansão do consumo descartável nas metrópoles intensificou a pressão sobre aterros sanitários, expondo falhas na política de reciclagem brasileira."
+  },
+  {
+    "id": "contextualizacao-tema-02",
+    "topicId": "contextualizacao-tema",
+    "difficulty": "facil",
+    "theme": "Violência nos estádios de futebol",
+    "excerpt": "Desde os primórdios da humanidade, o ser humano convive com conflitos em diferentes espaços da sociedade. Hoje em dia, a violência nos estádios brasileiros também preocupa autoridades e torcedores, exigindo reflexão urgente.",
+    "prompt": "Por que a expressão inicial 'Desde os primórdios da humanidade' torna a contextualização pouco produtiva?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque cita o Brasil logo na primeira linha, restringindo o assunto cedo demais.",
+        "wrongExplanation": "A menção ao Brasil aparece apenas na segunda frase e é desejável para delimitar o espaço do debate."
+      },
+      {
+        "id": "b",
+        "text": "Porque é um clichê genérico que não estabelece vínculo específico com o futebol ou com os estádios."
+      },
+      {
+        "id": "c",
+        "text": "Porque contém erro de concordância verbal na construção da primeira oração.",
+        "wrongExplanation": "Não há erro de concordância em 'o ser humano convive'; o problema é a generalidade vazia da ideia."
+      },
+      {
+        "id": "d",
+        "text": "Porque antecipa dados estatísticos recentes antes mesmo de apresentar o assunto.",
+        "wrongExplanation": "Nenhum dado estatístico recente é apresentado no trecho; a abertura recorre justamente a uma fórmula vaga."
+      },
+      {
+        "id": "e",
+        "text": "Porque impede o leitor de perceber que a violência é um problema preocupante.",
+        "wrongExplanation": "O leitor entende o assunto pela segunda frase, mas a abertura genérica desperdiça espaço com uma fórmula batida."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Fórmulas como 'Desde os primórdios da humanidade' servem para quase qualquer assunto e não esclarecem as particularidades históricas ou sociais da violência nos estádios.",
+    "didacticTip": "Substitua aberturas vagas como 'desde a antiguidade' ou 'atualmente no mundo' por contextos ligados diretamente ao universo do tema.",
+    "practicalExample": "O futebol consolidou-se como patrimônio cultural brasileiro, mas episódios recorrentes de violência entre torcidas afastam famílias dos estádios."
+  },
+  {
+    "id": "contextualizacao-tema-03",
+    "topicId": "contextualizacao-tema",
+    "difficulty": "facil",
+    "theme": "Importância da doação de órgãos no Brasil",
+    "prompt": "Qual estratégia oferece uma contextualização pertinente e produtiva para iniciar uma redação sobre os desafios da doação de órgãos no Brasil?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Relatar detalhadamente uma cirurgia fictícia ocorrida na família do autor.",
+        "wrongExplanation": "Relatos pessoais ou fictícios fogem da impessoalidade e da abordagem argumentativa exigidas no gênero."
+      },
+      {
+        "id": "b",
+        "text": "Afirmar apenas que a medicina mudou bastante nos últimos mil anos.",
+        "wrongExplanation": "Uma afirmação vaga sobre mil anos de medicina não cria vínculo concreto com o transplante e a doação de órgãos."
+      },
+      {
+        "id": "c",
+        "text": "Contrastar os avanços técnicos dos transplantes com a persistência de longas filas de espera no país."
+      },
+      {
+        "id": "d",
+        "text": "Explicar toda a anatomia do coração humano antes de mencionar a existência de doadores.",
+        "wrongExplanation": "Explicações anatômicas minuciosas fogem do recorte social e ético da doação de órgãos."
+      },
+      {
+        "id": "e",
+        "text": "Criticar diretamente os leitores que ainda não preencheram um cadastro hospitalar.",
+        "wrongExplanation": "Interpelar ou culpar o leitor adota tom panfletário inadequado à dissertação formal."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Contrastar a capacidade médica atual dos transplantes com a escassez de doações situa o problema de forma precisa e prepara o terreno para discutir causas como desinformação e recusa familiar.",
+    "didacticTip": "Sempre que o tema envolver um serviço ou conquista social, contextualize mostrando o contraste entre o potencial existente e os entraves reais.",
+    "practicalExample": "Embora o Brasil possua um dos maiores sistemas públicos de transplantes do mundo, milhares de pacientes aguardam por órgãos devido à desinformação familiar."
+  },
+  {
+    "id": "contextualizacao-tema-04",
+    "topicId": "contextualizacao-tema",
+    "difficulty": "facil",
+    "theme": "Impactos do excesso de ruídos urbanos na saúde",
+    "excerpt": "O livro 'Vidas Secas', de Graciliano Ramos, retrata as dificuldades enfrentadas por uma família sertaneja diante da seca no Nordeste. No cenário atual das grandes cidades, o excesso de buzinas, obras e trânsito intenso provoca poluição sonora prejudicial ao descanso e à saúde auditiva da população.",
+    "prompt": "Qual falha compromete a contextualização literária utilizada nessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A obra citada realmente não existe na literatura brasileira.",
+        "wrongExplanation": "'Vidas Secas' é uma obra real e clássica de Graciliano Ramos; o problema está na falta de vínculo com a poluição sonora."
+      },
+      {
+        "id": "b",
+        "text": "A menção às grandes cidades não deveria aparecer no segundo período.",
+        "wrongExplanation": "A menção às grandes cidades é pertinente ao tema da poluição sonora urbana; o desajuste está na obra escolhida para abrir o texto."
+      },
+      {
+        "id": "c",
+        "text": "O segundo período apresenta uma explicação clara sobre os efeitos do ruído urbano.",
+        "wrongExplanation": "Explicar efeitos do ruído urbano é coerente com o tema; a falha está na desconexão com o livro citado antes."
+      },
+      {
+        "id": "d",
+        "text": "O contexto sobre seca sertaneja não possui relação lógica pertinente com a poluição sonora urbana."
+      },
+      {
+        "id": "e",
+        "text": "Graciliano Ramos escreveu apenas poesias e não romances sobre o sertão.",
+        "wrongExplanation": "Graciliano Ramos é romancista consagrado e 'Vidas Secas' trata de fato da seca no sertão; a falha é de pertinência temática."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "Citar uma obra famosa sem relação lógica com o assunto cria repertório forçado ('repertório de bolso'), pois a seca sertaneja não ilumina o debate sobre ruído nas metrópoles.",
+    "didacticTip": "Antes de escolher um livro ou filme para contextualizar, pergunte se o conflito da obra dialoga diretamente com a questão central do tema.",
+    "practicalExample": "A aceleração do ritmo urbano multiplicou fontes contínuas de ruído, tornando a poluição sonora um problema silencioso para a saúde pública nas metrópoles."
+  },
+  {
+    "id": "contextualizacao-tema-05",
+    "topicId": "contextualizacao-tema",
+    "difficulty": "facil",
+    "theme": "Desafios da alfabetização na idade certa",
+    "excerpt": "A aquisição da leitura e da escrita nos primeiros anos escolares é determinante para a autonomia cidadã. No Brasil, contudo, desigualdades regionais e déficits estruturais nas redes de ensino ainda impedem muitas crianças de se alfabetizarem na idade adequada.",
+    "prompt": "Como a contextualização inicial contribui para a qualidade desse parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Desvia o foco da escola para tratar de carreiras universitárias.",
+        "wrongExplanation": "O trecho permanece focado nos primeiros anos escolares e na alfabetização infantil, sem desviar para universidades."
+      },
+      {
+        "id": "b",
+        "text": "Impede o uso do conector 'contudo' ao adotar um tom completamente neutro.",
+        "wrongExplanation": "O conector 'contudo' é perfeitamente compatível porque opõe o valor ideal da alfabetização à dificuldade enfrentada no país."
+      },
+      {
+        "id": "c",
+        "text": "Repete o título da prova sem explicar o valor da leitura para a cidadania.",
+        "wrongExplanation": "O período inicial explica justamente por que a leitura e a escrita são determinantes para a autonomia do cidadão."
+      },
+      {
+        "id": "d",
+        "text": "Substitui a tese ao afirmar que todas as escolas brasileiras já superaram o déficit.",
+        "wrongExplanation": "A segunda frase afirma o oposto: que desigualdades e déficits ainda impedem a alfabetização adequada."
+      },
+      {
+        "id": "e",
+        "text": "Apresenta a importância social da alfabetização, legitimando a crítica feita na frase seguinte."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "Ao destacar que ler e escrever garantem autonomia cidadã, o contexto inicial confere peso ético e social ao problema apresentado logo em seguida.",
+    "didacticTip": "Apresentar a importância de um direito ou habilidade na primeira frase torna muito mais forte a denúncia de sua precariedade na frase seguinte.",
+    "practicalExample": "Dominar a leitura na infância abre caminhos para o exercício pleno da cidadania, mas a desigualdade educacional ainda atrasa esse direito no Brasil."
+  },
+  {
+    "id": "contextualizacao-tema-06",
+    "topicId": "contextualizacao-tema",
+    "difficulty": "intermediario",
+    "theme": "Precarização do trabalho por aplicativos",
+    "excerpt": "A transformação digital redefiniu as relações econômicas ao permitir serviços intermediados por aplicativos em poucos cliques. Embora essa modalidade ofereça flexibilidade aparente aos entregadores e motoristas, a ausência de garantias trabalhistas expõe milhares de brasileiros à vulnerabilidade social e financeira.",
+    "prompt": "De que maneira a contextualização inicial se articula com o posicionamento adotado no parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Situa a inovação tecnológica como pano de fundo para contrapor praticidade ao consumidor e precarização laboral."
+      },
+      {
+        "id": "b",
+        "text": "Defende que todos os aplicativos digitais devem ser proibidos imediatamente por atrasarem a economia.",
+        "wrongExplanation": "O parágrafo não propõe a proibição dos aplicativos; ele critica a ausência de garantias trabalhistas nesse modelo."
+      },
+      {
+        "id": "c",
+        "text": "Limita-se a elogiar a rapidez das entregas urbanas sem apontar qualquer conflito social.",
+        "wrongExplanation": "Após mencionar os serviços em poucos cliques, o texto aponta explicitamente a vulnerabilidade social e financeira dos trabalhadores."
+      },
+      {
+        "id": "d",
+        "text": "Afasta-se do contexto brasileiro ao tratar exclusivamente de legislações europeias.",
+        "wrongExplanation": "Nenhuma legislação europeia é mencionada; o trecho refere-se expressamente a milhares de brasileiros."
+      },
+      {
+        "id": "e",
+        "text": "Confunde trabalho por aplicativo com trabalho rural sazonal no início do século XX.",
+        "wrongExplanation": "O parágrafo situa o fenômeno diretamente na transformação digital contemporânea e nos serviços por aplicativos."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "O autor usa a transformação digital como contexto atual e pertinente para revelar uma contradição central: a conveniência tecnológica convive com a desproteção trabalhista.",
+    "didacticTip": "Em temas ligados a mudanças contemporâneas, contextualize mostrando os dois lados do fenômeno antes de firmar sua tese crítica.",
+    "practicalExample": "A expansão das plataformas digitais dinamizou entregas urbanas, porém consolidou rotinas exaustivas sem proteção previdenciária aos trabalhadores."
+  },
+  {
+    "id": "contextualizacao-tema-07",
+    "topicId": "contextualizacao-tema",
+    "difficulty": "intermediario",
+    "theme": "Desafios do acesso ao esporte nas periferias",
+    "excerpt": "Na Grécia Antiga, os Jogos Olímpicos já reuniam cidades-estado em torno da prática esportiva. Atualmente, no Brasil, o acesso ao esporte nas regiões periféricas é limitado pela falta de equipamentos públicos adequados e pelo investimento concentrado apenas no alto rendimento.",
+    "prompt": "O que falta entre a primeira e a segunda frase para que a contextualização grega seja ainda mais produtiva?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Listar os nomes de todos os atletas gregos vencedores da Antiguidade.",
+        "wrongExplanation": "Enumerar atletas antigos acrescentaria informação excessiva e irrelevante para o debate social brasileiro."
+      },
+      {
+        "id": "b",
+        "text": "Retirar a menção às regiões periféricas do Brasil para manter o texto apenas na Grécia.",
+        "wrongExplanation": "O recorte sobre periferias brasileiras é indispensável ao tema; o ajuste necessário está na conexão entre os dois períodos."
+      },
+      {
+        "id": "c",
+        "text": "Explicitar qual valor social do esporte grego (como formação cidadã ou integração) contrasta com a exclusão atual."
+      },
+      {
+        "id": "d",
+        "text": "Substituir o tema do esporte pela análise da arquitetura dos templos gregos.",
+        "wrongExplanation": "Falar sobre templos gregos provocaria fuga do tema esportivo proposto."
+      },
+      {
+        "id": "e",
+        "text": "Trocar 'Atualmente' por 'Portanto' para estabelecer relação de conclusão imediata.",
+        "wrongExplanation": "Não há relação conclusiva entre a realização de jogos na Grécia e a precariedade nas periferias brasileiras."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Mencionar os Jogos Olímpicos antigos apenas como curiosidade deixa a ligação rasa; explicitar que o esporte ali cumpria papel formativo ou integrador cria uma ponte lógica com a exclusão periférica atual.",
+    "didacticTip": "Quando usar um fato histórico para contextualizar, destaque qual ideia ou valor daquele momento dialoga com o problema de hoje.",
+    "practicalExample": "Desde a Grécia Antiga, o esporte é reconhecido como instrumento de formação integral; contudo, nas periferias brasileiras, sua democratização esbarra na falta de infraestrutura."
+  },
+  {
+    "id": "contextualizacao-tema-08",
+    "topicId": "contextualizacao-tema",
+    "difficulty": "intermediario",
+    "theme": "Impactos dos jogos de apostas on-line na economia familiar",
+    "excerpt": "Nos últimos anos, a publicidade massiva em transmissões esportivas e redes sociais popularizou as plataformas de apostas virtuais no Brasil. Contudo, a facilidade de acesso digital e a promessa de ganho rápido têm levado milhares de famílias ao endividamento e ao adoecimento psicológico.",
+    "prompt": "Por que a escolha do contexto publicitário e midiático funciona bem nessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque substitui completamente a necessidade de mencionar os riscos econômicos das apostas.",
+        "wrongExplanation": "Os riscos econômicos e psicológicos são apresentados na segunda frase; a publicidade serve como porta de entrada contextual."
+      },
+      {
+        "id": "b",
+        "text": "Porque demonstra conhecimento atualizado sobre o vetor de expansão do problema no país."
+      },
+      {
+        "id": "c",
+        "text": "Porque comprova que apenas atletas profissionais participam de apostas esportivas.",
+        "wrongExplanation": "O trecho menciona a popularização entre milhares de famílias brasileiras, não apenas entre atletas."
+      },
+      {
+        "id": "d",
+        "text": "Porque transforma o texto em uma crítica exclusiva contra o jornalismo esportivo.",
+        "wrongExplanation": "O foco do parágrafo recai sobre o endividamento e o impacto das plataformas de apostas, não sobre o jornalismo."
+      },
+      {
+        "id": "e",
+        "text": "Porque evita qualquer menção temporal, mantendo o parágrafo em um plano abstrato.",
+        "wrongExplanation": "A expressão 'Nos últimos anos' e a referência às redes sociais situam o fenômeno concretamente no presente."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Contextualizar com a presença constante da publicidade em esportes e redes explica de maneira concreta por que as apostas virtuais ganharam escala rapidamente no Brasil.",
+    "didacticTip": "Contextualizar com o cenário social recente funciona muito bem quando você identifica o elemento que impulsiona o fenômeno analisado.",
+    "practicalExample": "Amparadas por forte apelo publicitário, as apostas on-line banalizaram riscos financeiros e ampliaram o superendividamento de jovens e famílias."
+  },
+  {
+    "id": "contextualizacao-tema-09",
+    "topicId": "contextualizacao-tema",
+    "difficulty": "intermediario",
+    "theme": "Combate ao trabalho análogo à escravidão no Brasil",
+    "excerpt": "Embora a abolição formal da escravatura no Brasil tenha ocorrido em 1888, práticas degradantes de exploração laboral ainda persistem no país. Essa permanência decorre da vulnerabilidade econômica de trabalhadores e da insuficiência na fiscalização de áreas rurais e urbanas.",
+    "prompt": "Qual estratégia de contextualização estrutura a abertura desse parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Definição etimológica do verbo explorar em dicionários de língua portuguesa.",
+        "wrongExplanation": "Não há definição de palavras nem citação de dicionário na abertura do parágrafo."
+      },
+      {
+        "id": "b",
+        "text": "Comparação entre legislações trabalhistas de países asiáticos e sul-americanos.",
+        "wrongExplanation": "O parágrafo trata exclusivamente da realidade brasileira sem comparar países asiáticos."
+      },
+      {
+        "id": "c",
+        "text": "Apresentação de um caso policial individual ocorrido em uma fazenda específica.",
+        "wrongExplanation": "O texto não relata um caso individual; ele aborda o fenômeno em escala nacional e estrutural."
+      },
+      {
+        "id": "d",
+        "text": "Citação literal de um discurso parlamentar contemporâneo sobre economia agrária.",
+        "wrongExplanation": "Nenhum discurso parlamentar é citado no trecho apresentado."
+      },
+      {
+        "id": "e",
+        "text": "Alusão a um marco histórico nacional para evidenciar uma continuidade crítica no presente."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "Retomar a abolição formal de 1888 permite contrapor a conquista jurídica passada à sobrevivência da exploração contemporânea, reforçando o caráter estrutural do problema.",
+    "didacticTip": "Marcos históricos nacionais são excelentes contextualizações quando você mostra o que mudou na lei e o que ainda resiste na prática.",
+    "practicalExample": "Mais de um século após a abolição formal, o trabalho análogo à escravidão persiste no Brasil diante da miséria social e da fiscalização insuficiente."
+  },
+  {
+    "id": "contextualizacao-tema-10",
+    "topicId": "contextualizacao-tema",
+    "difficulty": "intermediario",
+    "theme": "Desafios da proteção aos dados pessoais na internet",
+    "excerpt": "Na obra '1984', George Orwell imagina uma sociedade submetida à vigilância constante do poder central. Fora da ficção, a coleta massiva de dados pessoais por empresas digitais levanta debates urgentes sobre privacidade no Brasil, impulsionada pela falta de educação digital e pelo uso comercial de informações dos usuários.",
+    "prompt": "Por que a expressão 'Fora da ficção' desempenha papel fundamental nessa contextualização?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque afirma que o livro de Orwell foi escrito como reportagem jornalística brasileira.",
+        "wrongExplanation": "A expressão reconhece justamente que '1984' é uma obra de ficção e marca a passagem dela para a realidade atual."
+      },
+      {
+        "id": "b",
+        "text": "Porque restringe a discussão apenas a leitores interessados em literatura britânica.",
+        "wrongExplanation": "Pelo contrário, a expressão abre o diálogo para o problema real da privacidade digital que atinge usuários brasileiros."
+      },
+      {
+        "id": "c",
+        "text": "Porque descarta a utilidade da citação anterior antes de começar a redação.",
+        "wrongExplanation": "Ela não descarta a obra; ao contrário, aproxima a distopia literária da vigilância algorítmica contemporânea."
+      },
+      {
+        "id": "d",
+        "text": "Porque faz a ponte coesiva entre o universo ficcional da obra e a realidade concreta do tema."
+      },
+      {
+        "id": "e",
+        "text": "Porque substitui a formulação da tese ao finalizar a análise sobre empresas digitais.",
+        "wrongExplanation": "A tese aparece após o uso da expressão, apontando a falta de educação digital e a exploração comercial dos dados."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "Expressões de transição como 'Fora da ficção' ou 'Analogamente, na realidade contemporânea' conectam o repertório cultural ao problema real, evitando que a referência pareça solta.",
+    "didacticTip": "Sempre que usar um livro, filme ou série para contextualizar, crie uma expressão de transição clara que traga a reflexão para o Brasil atual.",
+    "practicalExample": "A vigilância retratada em '1984' encontra paralelo contemporâneo na exposição irrestrita de dados pessoais em redes digitais pouco transparentes."
+  },
+  {
+    "id": "contextualizacao-tema-11",
+    "topicId": "contextualizacao-tema",
+    "difficulty": "intermediario",
+    "theme": "Consumo excessivo de alimentos ultraprocessados",
+    "prompt": "Ao contextualizar o avanço dos alimentos ultraprocessados no Brasil, qual abertura evita clichês e cria melhor base argumentativa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A comida faz parte da vida humana desde que os primeiros povos surgiram na Terra.",
+        "wrongExplanation": "Essa frase é um clichê genérico e óbvio que não situa as transformações atuais da alimentação industrializada."
+      },
+      {
+        "id": "b",
+        "text": "Muitas pessoas gostam de salgadinhos e refrigerantes porque eles têm sabor agradável.",
+        "wrongExplanation": "A observação reduz um problema de saúde pública a gosto pessoal simplório, em tom informal e pouco analítico."
+      },
+      {
+        "id": "c",
+        "text": "Com a urbanização e as jornadas laborais extensas, preparações rápidas ganharam espaço na rotina alimentar."
+      },
+      {
+        "id": "d",
+        "text": "Cada cidadão escolhe livremente o que compra no supermercado sem influência alguma.",
+        "wrongExplanation": "Negar influências econômicas e publicitárias ignora aspectos centrais do debate social sobre ultraprocessados."
+      },
+      {
+        "id": "e",
+        "text": "A gastronomia brasileira possui pratos típicos deliciosos reconhecidos no exterior.",
+        "wrongExplanation": "Elogiar pratos típicos turísticos não cria ponte direta para explicar o avanço do consumo de ultraprocessados."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Relacionar o consumo de ultraprocessados às rotinas urbanas aceleradas e às longas jornadas de trabalho contextualiza o problema socialmente, abrindo espaço para discutir saúde e acesso econômico.",
+    "didacticTip": "Procure explicar que mudança histórica ou rotina social recente favorece o surgimento do problema que você vai criticar.",
+    "practicalExample": "A rotina urbana acelerada reduziu o tempo dedicado ao preparo de refeições, favorecendo a substituição de alimentos in natura por ultraprocessados."
+  },
+  {
+    "id": "contextualizacao-tema-12",
+    "topicId": "contextualizacao-tema",
+    "difficulty": "dificil",
+    "theme": "Desafios da saúde preventiva masculina no Brasil",
+    "excerpt": "O conceito de cidadania envolve o acesso pleno aos direitos sociais básicos, como a saúde pública. No Brasil, contudo, a resistência de muitos homens a buscar atendimento médico preventivo eleva diagnósticos tardios de doenças graves, fenômeno ligado a estereótipos de masculinidade e à incompatibilidade de horários nas unidades básicas.",
+    "prompt": "Analise a relação entre o contexto inicial e o problema delimitado nesse parágrafo e assinale a avaliação mais adequada.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Embora o contexto sobre cidadania seja válido, ele ainda é amplo e ganharia força se já mencionasse o cuidado preventivo."
+      },
+      {
+        "id": "b",
+        "text": "A primeira frase deveria ser apagada porque saúde pública nada tem a ver com cidadania.",
+        "wrongExplanation": "Saúde pública é direito social constitucionalmente ligado à cidadania; a relação é válida, embora possa ser mais específica."
+      },
+      {
+        "id": "c",
+        "text": "O segundo período contradiz o primeiro ao negar que homens possam utilizar unidades básicas.",
+        "wrongExplanation": "O texto aponta incompatibilidade de horários e resistência cultural, não proibição legal de acesso às unidades."
+      },
+      {
+        "id": "d",
+        "text": "Faltou incluir na primeira frase a lista completa de exames laboratoriais recomendados aos homens.",
+        "wrongExplanation": "Listas médicas detalhadas são desnecessárias e tornariam a introdução excessivamente técnica."
+      },
+      {
+        "id": "e",
+        "text": "A menção a estereótipos de masculinidade foge completamente do tema sobre saúde masculina.",
+        "wrongExplanation": "Estereótipos culturais sobre invulnerabilidade masculina são uma das causas centrais da baixa procura por prevenção."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "Abrir com 'cidadania envolve acesso à saúde pública' é correto, mas genérico; ajustar o contexto inicial para a importância da prevenção médica cria ligação ainda mais estreita com a tese.",
+    "didacticTip": "Ao revisar sua contextualização, tente afunilá-la já em direção ao conceito-chave do tema, evitando definições amplas demais.",
+    "practicalExample": "A medicina preventiva é decisiva para ampliar a expectativa de vida, mas muitos homens no Brasil ainda evitam consultas rotineiras por barreiras culturais e laborais."
+  },
+  {
+    "id": "contextualizacao-tema-13",
+    "topicId": "contextualizacao-tema",
+    "difficulty": "dificil",
+    "theme": "Preservação das línguas indígenas no Brasil",
+    "excerpt": "A Constituição de 1988 reconhece aos povos indígenas sua organização social, costumes e línguas. Apesar desse reconhecimento jurídico, dezenas de idiomas originários enfrentam risco de desaparecimento no território brasileiro, ameaçados pelo avanço sobre terras indígenas e pela carência de políticas educacionais bilíngues.",
+    "prompt": "Qual característica torna essa contextualização altamente funcional para a introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ela garante que nenhum idioma indígena já desapareceu antes de 1988.",
+        "wrongExplanation": "O trecho não afirma isso; apenas parte da garantia constitucional de 1988 para mostrar a ameaça presente."
+      },
+      {
+        "id": "b",
+        "text": "Ela emprega exatamente o recorte jurídico ligado às línguas indígenas, permitindo confronto direto com a realidade."
+      },
+      {
+        "id": "c",
+        "text": "Ela substitui a necessidade de tese ao finalizar com a expressão 'território brasileiro'.",
+        "wrongExplanation": "O parágrafo não termina em 'território brasileiro'; logo após vêm as causas da ameaça, compondo a tese."
+      },
+      {
+        "id": "d",
+        "text": "Ela cita o texto constitucional apenas para elogiar a história política sem problematizar nada.",
+        "wrongExplanation": "A segunda frase problematiza imediatamente o risco de desaparecimento dos idiomas originários."
+      },
+      {
+        "id": "e",
+        "text": "Ela apresenta os termos exatos de cinco troncos linguísticos indígenas do Brasil.",
+        "wrongExplanation": "O parágrafo não lista troncos linguísticos específicos; mantém foco argumentativo adequado à introdução."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Em vez de citar genericamente que 'a Constituição garante direitos a todos', o autor aciona especificamente a proteção às línguas e aos costumes indígenas, tornando a contextualização precisa e produtiva.",
+    "didacticTip": "Quando mencionar a Constituição Federal, relacione o princípio constitucional diretamente ao grupo ou direito específico tratado no tema.",
+    "practicalExample": "Embora a Carta Magna assegure o respeito às línguas indígenas, o apagamento desses idiomas avança diante da pressão territorial e da precariedade do ensino bilíngue."
+  },
+  {
+    "id": "contextualizacao-tema-14",
+    "topicId": "contextualizacao-tema",
+    "difficulty": "dificil",
+    "theme": "Dependência de telas e déficit de atenção escolar",
+    "excerpt": "Na década de 1990, poucos estudantes brasileiros possuíam computadores pessoais em casa. Hoje, smartphones conectados ocupam grande parte do tempo livre juvenil. Diante disso, o uso excessivo de telas prejudica a concentração escolar, problema intensificado pelo design viciante dos aplicativos e pela ausência de limites no ambiente familiar.",
+    "prompt": "Como o contraste temporal das duas primeiras frases atua na construção argumentativa desse parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Evidencia uma rápida transformação de hábitos tecnológicos que contextualiza o impacto atual na atenção."
+      },
+      {
+        "id": "b",
+        "text": "Comprova que o rendimento escolar na década de 1990 era perfeito e livre de obstáculos.",
+        "wrongExplanation": "O texto não idealiza a educação da década de 1990; apenas compara a presença restrita de telas antes com a onipresença atual."
+      },
+      {
+        "id": "c",
+        "text": "Defende o retorno obrigatório aos métodos analógicos sem uso de internet nas escolas.",
+        "wrongExplanation": "Não há defesa de proibição total de tecnologia, mas crítica ao uso excessivo e à falta de limites."
+      },
+      {
+        "id": "d",
+        "text": "Desloca o debate da educação básica para o mercado de fabricação de celulares.",
+        "wrongExplanation": "O foco permanece na concentração escolar e nos hábitos dos jovens, sem mudar para a indústria fabricante."
+      },
+      {
+        "id": "e",
+        "text": "Cria contradição porque computadores pessoais e smartphones não pertencem à mesma esfera digital.",
+        "wrongExplanation": "Ambos representam o acesso a dispositivos digitais pessoais, tornando a comparação temporal coerente."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "Comparar o acesso restrito da década de 1990 com a ubiquidade atual dos smartphones destaca a velocidade da mudança cultural e prepara a análise crítica sobre concentração e limites.",
+    "didacticTip": "Contrastar duas épocas próximas (sem voltar à Pré-História) ajuda a mostrar por que um problema ganhou novas proporções na atualidade.",
+    "practicalExample": "Em poucas décadas, as telas passaram de recurso pontual a companhia constante dos jovens, afetando a capacidade de foco escolar diante de estímulos incessantes."
+  },
+  {
+    "id": "contextualizacao-tema-15",
+    "topicId": "contextualizacao-tema",
+    "difficulty": "dificil",
+    "theme": "Desafios para a valorização do patrimônio cultural imaterial",
+    "prompt": "Entre as opções abaixo, qual apresenta o critério decisivo para avaliar se uma contextualização é produtiva ou improdutiva na introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O tamanho em linhas da referência inicial: quanto mais extensa a contextualização, maior a nota.",
+        "wrongExplanation": "Uma contextualização muito longa reduz espaço para a delimitação e para a tese, prejudicando o equilíbrio da introdução."
+      },
+      {
+        "id": "b",
+        "text": "A escolha obrigatória de um pensador europeu do século XIX, independentemente do tema brasileiro.",
+        "wrongExplanation": "Não há exigência de pensadores europeus; referências brasileiras, culturais ou sociais contemporâneas podem ser igualmente fortes."
+      },
+      {
+        "id": "c",
+        "text": "A capacidade de iluminar o recorte do tema e estabelecer ligação lógica direta com a tese defendida."
+      },
+      {
+        "id": "d",
+        "text": "O uso de frases universais aplicáveis a qualquer redação, facilitando a memorização prévia.",
+        "wrongExplanation": "Modelos genéricos prontos tornam o início artificial e desconectado das especificidades da proposta."
+      },
+      {
+        "id": "e",
+        "text": "A inclusão de três áreas do conhecimento distintas já na primeira linha do parágrafo.",
+        "wrongExplanation": "Acumular áreas diferentes em uma só frase costuma gerar confusão sintática e superficialidade argumentativa."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "A produtividade da contextualização mede-se pela pertinência ao recorte temático e pela conexão orgânica com a problematização e a tese apresentadas na sequência.",
+    "didacticTip": "Nunca escolha um contexto apenas porque parece bonito; escolha aquele que ajuda a explicar por que sua tese faz sentido.",
+    "practicalExample": "As manifestações culturais imateriais preservam a memória viva dos territórios brasileiros, mas sofrem desvalorização diante da falta de apoio e da padronização comercial."
+  }
+]

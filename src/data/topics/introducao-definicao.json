@@ -1,0 +1,569 @@
+[
+  {
+    "id": "introducao-definicao-01",
+    "topicId": "introducao-definicao",
+    "difficulty": "facil",
+    "theme": "Combate ao etarismo na sociedade contemporânea",
+    "excerpt": "Define-se etarismo como o preconceito e a discriminação direcionados a indivíduos com base em sua faixa etária, afetando especialmente pessoas idosas. No Brasil atual, essa prática excludente impede a plena participação social dessa população, sustentada por estereótipos de improdutividade e pela falta de políticas de inclusão.",
+    "prompt": "Qual estratégia de abertura caracteriza o primeiro período dessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Introdução por definição conceitual, pois esclarece objetivamente o significado do termo central do tema."
+      },
+      {
+        "id": "b",
+        "text": "Introdução por citação direta de um filósofo clássico da Antiguidade.",
+        "wrongExplanation": "Não há nenhuma referência ou citação de pensadores antigos no parágrafo."
+      },
+      {
+        "id": "c",
+        "text": "Introdução por narração de um episódio ficcional vivido por um personagem.",
+        "wrongExplanation": "O trecho não apresenta personagens nem sequência narrativa; inicia com uma formulação conceitual objetiva."
+      },
+      {
+        "id": "d",
+        "text": "Introdução por comparação geográfica entre o Brasil e países europeus.",
+        "wrongExplanation": "Não há contraste entre países no texto; o foco está inteiramente na realidade brasileira após a definição do conceito."
+      },
+      {
+        "id": "e",
+        "text": "Introdução por enumeração de estatísticas demográficas de institutos de pesquisa.",
+        "wrongExplanation": "Nenhum dado estatístico ou percentual é mencionado no parágrafo introdutório."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A primeira frase apresenta o conceito preciso de 'etarismo' logo na abertura, situando o leitor quanto ao sentido do termo antes de formular a tese e os argumentos.",
+    "didacticTip": "A introdução por definição funciona muito bem quando o tema traz um conceito técnico ou social específico (como etarismo, gentrificação ou insegurança alimentar).",
+    "practicalExample": "Compreende-se por insegurança alimentar a condição em que indivíduos não possuem acesso regular e permanente a alimentos em quantidade e qualidade suficientes. No Brasil contemporâneo, esse quadro agrava-se pela concentração de renda e pelo encarecimento dos itens básicos."
+  },
+  {
+    "id": "introducao-definicao-02",
+    "topicId": "introducao-definicao",
+    "difficulty": "facil",
+    "theme": "Desafios da mobilidade sustentável nas cidades",
+    "excerpt": "Sustentabilidade urbana significa tornar as cidades sustentáveis para que o ambiente se sustente de forma sustentável no futuro. No Brasil, muitas metrópoles ainda enfrentam poluição elevada e congestionamentos diários.",
+    "prompt": "Qual falha compromete a definição apresentada na abertura desse parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O conceito definido não tem relação nenhuma com problemas urbanos atuais.",
+        "wrongExplanation": "Sustentabilidade urbana tem relação direta com o tema; o erro está na maneira circular como o termo foi explicado."
+      },
+      {
+        "id": "b",
+        "text": "A definição é tautológica (circular), pois repete a mesma palavra sem explicar seu significado real."
+      },
+      {
+        "id": "c",
+        "text": "Faltou mencionar o nome de um ministro brasileiro responsável pelo transporte público.",
+        "wrongExplanation": "Não é necessário citar autoridades específicas para definir um conceito na introdução."
+      },
+      {
+        "id": "d",
+        "text": "A segunda frase deveria começar com uma pergunta retórica sem ponto final.",
+        "wrongExplanation": "A segunda frase pode perfeitamente ser declarativa; o problema real está na circularidade da definição inicial."
+      },
+      {
+        "id": "e",
+        "text": "É proibido usar verbos no tempo presente ao definir conceitos em redações.",
+        "wrongExplanation": "Pelo contrário, definições conceituais empregam normalmente o presente do indicativo para expressar validade geral."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Definir 'sustentabilidade' repetindo 'sustentáveis', 'sustente' e 'sustentável' não esclarece o conceito ao leitor: trata-se de redundância circular (tautologia).",
+    "didacticTip": "Ao definir um termo na introdução, nunca use a própria palavra definida (nem seus derivados diretos) dentro da explicação.",
+    "practicalExample": "Entende-se por mobilidade urbana sustentável o modelo de deslocamento coletivo que integra eficiência espacial, acessibilidade social e redução de impactos ambientais. Contudo, as metrópoles brasileiras distanciam-se desse padrão devido à priorização do transporte individual e ao subfinanciamento público."
+  },
+  {
+    "id": "introducao-definicao-03",
+    "topicId": "introducao-definicao",
+    "difficulty": "facil",
+    "theme": "Promoção da cidadania plena no Brasil",
+    "excerpt": "Segundo o dicionário, cidadania é o conjunto de direitos e deveres de um indivíduo na sociedade. No Brasil, existem muitos problemas que dificultam a vida da população nas grandes cidades.",
+    "prompt": "Por que abrir a redação com a expressão 'Segundo o dicionário...' costuma ser uma escolha fraca para a introdução por definição?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque dicionários não trazem definições corretas das palavras da língua portuguesa.",
+        "wrongExplanation": "Dicionários registram os sentidos da língua, mas reproduzi-los mecanicamente em redações resulta em abertura clichê e pouco analítica."
+      },
+      {
+        "id": "b",
+        "text": "Porque a palavra 'cidadania' não possui definição social relevante para redações.",
+        "wrongExplanation": "Cidadania é um conceito central em temas sociais e políticos; a limitação está na fórmula batida de citar 'o dicionário'."
+      },
+      {
+        "id": "c",
+        "text": "Porque essa fórmula genérica soa mecânica e geralmente produz definições vagas que não articulam o conceito à tese."
+      },
+      {
+        "id": "d",
+        "text": "Porque é obrigatório transcrever o número da página e a edição da obra lexicográfica.",
+        "wrongExplanation": "Não se exige número de página em redações dissertativas; o problema é o caráter escolarizado e pouco autoral da fórmula."
+      },
+      {
+        "id": "e",
+        "text": "Porque definições só podem ser usadas no encerramento final do texto, após toda a argumentação.",
+        "wrongExplanation": "A introdução é justamente o lugar adequado para definições conceituais, desde que formuladas com autonomia e finalidade argumentativa."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "'Segundo o dicionário' é um clichê de abertura que entrega uma definição rasa e sem autoria crítica, além de dificultar a construção de uma tese articulada (como se vê na segunda frase vaga).",
+    "didacticTip": "Em vez de escrever 'Segundo o dicionário', apresente o conceito diretamente em linguagem formal (ex.: 'Compreende-se por X...' ou 'X caracteriza-se por...') e ligue-o logo à problematização.",
+    "practicalExample": "A cidadania plena pressupõe não apenas a posse formal de direitos, mas também a garantia material de acesso à saúde, à educação e à participação política. No Brasil, essa efetivação permanece incompleta devido à desigualdade socioeconômica e às falhas nos serviços públicos."
+  },
+  {
+    "id": "introducao-definicao-04",
+    "topicId": "introducao-definicao",
+    "difficulty": "facil",
+    "theme": "Letramento digital como ferramenta contra golpes virtuais",
+    "prompt": "Qual alternativa apresenta a melhor abertura por definição para uma introdução sobre a importância do letramento digital no combate a fraudes on-line?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Letramento digital significa saber mexer no celular para baixar aplicativos e mandar mensagens para amigos todos os dias.",
+        "wrongExplanation": "A definição é coloquial ('saber mexer') e reduz o conceito ao uso operacional básico, ignorando a leitura crítica e a segurança digital."
+      },
+      {
+        "id": "b",
+        "text": "Fraudes on-line são crimes que pessoas más cometem na internet para roubar dinheiro de quem não presta atenção.",
+        "wrongExplanation": "Além de simplista e moralizante ('pessoas más'), a frase não define o conceito de letramento digital proposto pelo tema."
+      },
+      {
+        "id": "c",
+        "text": "O dicionário afirma que letramento é aprender a ler letras e números no papel durante o ensino fundamental.",
+        "wrongExplanation": "A alternativa recorre ao clichê do dicionário e ignora a especificidade do termo 'letramento digital'."
+      },
+      {
+        "id": "d",
+        "text": "Compreende-se por letramento digital a capacidade de utilizar tecnologias da informação de modo crítico, ético e seguro na vida cotidiana."
+      },
+      {
+        "id": "e",
+        "text": "A internet é uma rede mundial de computadores interligados por cabos e satélites criada no século XX.",
+        "wrongExplanation": "A frase traz uma definição técnica de internet, e não do conceito de letramento digital."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "A definição é precisa, formal e já destaca as dimensões crítica e segura do letramento digital, preparando diretamente o vínculo com a prevenção a golpes virtuais.",
+    "didacticTip": "Selecione na definição os traços do conceito que serão úteis para a sua tese (neste caso, 'crítico, ético e seguro' antecipa a proteção contra fraudes).",
+    "practicalExample": "Compreende-se por letramento digital a capacidade de usar tecnologias de forma crítica, ética e segura. Contudo, a expansão dos golpes virtuais no Brasil evidencia a carência dessa competência, agravada pela exclusão educacional e pela sofisticação das fraudes digitais."
+  },
+  {
+    "id": "introducao-definicao-05",
+    "topicId": "introducao-definicao",
+    "difficulty": "facil",
+    "theme": "Combate à intolerância e valorização da diversidade cultural",
+    "excerpt": "Define-se empatia social como a habilidade de reconhecer as vivências e necessidades de outros grupos com respeito à dignidade humana. A tolerância também envolve conviver com diferenças religiosas, étnicas e culturais dentro de uma comunidade plural.",
+    "prompt": "O que falta para que esse trecho funcione efetivamente como introdução de uma redação dissertativo-argumentativa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Falta acrescentar uma terceira definição de dicionário sobre respeito familiar.",
+        "wrongExplanation": "Mais definições apenas tornariam o parágrafo ainda mais expositivo e distante de uma tese argumentativa."
+      },
+      {
+        "id": "b",
+        "text": "Falta eliminar a definição de empatia, pois introduções não podem explicar conceitos.",
+        "wrongExplanation": "Explicar conceitos é justamente a base da introdução por definição; o que falta é a etapa argumentativa seguinte."
+      },
+      {
+        "id": "c",
+        "text": "Falta substituir os substantivos por adjetivos subjetivos em primeira pessoa.",
+        "wrongExplanation": "O gênero dissertativo-argumentativo privilegia impessoalidade e objetividade, não subjetividade em primeira pessoa."
+      },
+      {
+        "id": "d",
+        "text": "Falta especificar a etimologia grega da palavra 'empatia' antes do ponto final.",
+        "wrongExplanation": "Etimologia não é obrigatória e não resolve a ausência de problematização e posicionamento crítico."
+      },
+      {
+        "id": "e",
+        "text": "Falta problematizar o conceito na realidade brasileira e apresentar tese com argumentos."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "Uma introdução por definição não pode limitar-se a explicar palavras como um verbete: após definir o conceito, é indispensável contrastá-lo com o problema brasileiro e anunciar a tese e seus argumentos.",
+    "didacticTip": "Lembre-se da fórmula de ouro da introdução por definição: 1) Definição clara; 2) Contraste ou aplicação à realidade brasileira; 3) Tese com os dois argumentos.",
+    "practicalExample": "A tolerância cultural pressupõe o respeito ativo às diferentes identidades que compõem uma sociedade plural. No entanto, a persistência de episódios de intolerância no Brasil contraria esse princípio, sustentada por estereótipos históricos e pela impunidade."
+  },
+  {
+    "id": "introducao-definicao-06",
+    "topicId": "introducao-definicao",
+    "difficulty": "intermediario",
+    "theme": "Enfrentamento à insegurança alimentar no Brasil",
+    "excerpt": "Segundo parâmetros internacionais, a segurança alimentar ocorre quando todas as pessoas têm acesso físico, social e econômico regular a alimentos nutritivos e suficientes. No Brasil contemporâneo, contudo, esse conceito permanece distante da realidade de milhões de famílias, quadro agravado pela desigualdade de renda e pelo desperdício na cadeia produtiva.",
+    "prompt": "Qual estratégia torna essa introdução por definição altamente produtiva?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A definição serve como parâmetro ideal que, por contraste ('contudo'), evidencia a gravidade do problema e embasa os argumentos finais."
+      },
+      {
+        "id": "b",
+        "text": "O parágrafo evita citar a desigualdade de renda para manter o foco apenas na explicação biológica dos nutrientes.",
+        "wrongExplanation": "O texto menciona explicitamente 'desigualdade de renda' e 'desperdício na cadeia produtiva' como argumentos da tese."
+      },
+      {
+        "id": "c",
+        "text": "A introdução transforma o termo 'segurança alimentar' em sinônimo de proteção policial nos supermercados.",
+        "wrongExplanation": "A definição apresentada é fiel ao sentido socioeconômico e nutricional do conceito, sem confundi-lo com segurança pública."
+      },
+      {
+        "id": "d",
+        "text": "O conector 'contudo' indica que o conceito internacional está errado e deve ser rejeitado.",
+        "wrongExplanation": "'Contudo' não rejeita o conceito, mas contrapõe esse ideal normativo à realidade brasileira excludente."
+      },
+      {
+        "id": "e",
+        "text": "A frase inicial dispensa a menção ao Brasil contemporâneo na sequência do parágrafo.",
+        "wrongExplanation": "A segunda frase situa explicitamente o recorte 'No Brasil contemporâneo' para formular a tese."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "Definir 'segurança alimentar' com critérios objetivos ('acesso físico, social e econômico regular') cria uma régua clara para demonstrar, por contraste, por que o Brasil ainda falha e quais causas explicam esse abismo.",
+    "didacticTip": "Definir um ideal positivo (como 'segurança alimentar' ou 'saúde integral') permite usar o contraste com a realidade para estruturar a tese com muita clareza.",
+    "practicalExample": "De acordo com a Organização Mundial da Saúde, a saúde engloba completo bem-estar físico, mental e social. Contudo, no Brasil, o descaso com os transtornos psíquicos contraria essa definição, alimentado pelo estigma cultural e pela escassez de atendimento público."
+  },
+  {
+    "id": "introducao-definicao-07",
+    "topicId": "introducao-definicao",
+    "difficulty": "intermediario",
+    "theme": "Exercício da cidadania e participação política juvenil",
+    "excerpt": "Entende-se por cidadania o ato de possuir um documento de registro civil e comparecer às urnas para votar obrigatoriamente a cada eleição. Apesar disso, muitos jovens brasileiros sentem-se distantes dos debates políticos atuais devido à desinformação e à descrença nas instituições.",
+    "prompt": "Qual limitação conceitual enfraquece a definição escolhida na primeira frase?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A frase atribui importância excessiva aos jovens brasileiros no processo eleitoral.",
+        "wrongExplanation": "O recorte juvenil aparece apenas na segunda frase e é totalmente pertinente ao tema proposto."
+      },
+      {
+        "id": "b",
+        "text": "A definição é reducionista, pois limita a cidadania ao voto e ao documento, ignorando direitos sociais e participação contínua."
+      },
+      {
+        "id": "c",
+        "text": "O termo 'apesar disso' não estabelece relação adversativa válida entre duas orações.",
+        "wrongExplanation": "'Apesar disso' estabelece oposição gramaticalmente válida; a falha é semântica na definição restritiva da primeira frase."
+      },
+      {
+        "id": "d",
+        "text": "Os jovens de 16 anos são proibidos por lei de votar em eleições municipais e federais.",
+        "wrongExplanation": "Na legislação brasileira, o voto é facultativo a partir dos 16 anos, não proibido."
+      },
+      {
+        "id": "e",
+        "text": "Não se deve relacionar participação política juvenil à desinformação na tese.",
+        "wrongExplanation": "Desinformação e descrença institucional são argumentos válidos e pertinentes para o tema."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Reduzir cidadania a 'ter documento' e 'votar' empobrece o conceito sociopolítico, que envolve acesso efetivo a direitos civis, políticos e sociais, além de fiscalização e engajamento cívico contínuo.",
+    "didacticTip": "Antes de fechar sua definição inicial, verifique se ela não reduz um conceito amplo a apenas um aspecto burocrático ou superficial.",
+    "practicalExample": "Mais do que o direito ao voto, a cidadania compreende a participação ativa na vida pública e o acesso efetivo aos direitos sociais. Contudo, o afastamento dos jovens brasileiros desse processo decorre da lacuna na educação política e da disseminação de desinformação."
+  },
+  {
+    "id": "introducao-definicao-08",
+    "topicId": "introducao-definicao",
+    "difficulty": "intermediario",
+    "theme": "Gentrificação urbana e direito à cidade",
+    "excerpt": "Denomina-se gentrificação o processo de transformação e valorização imobiliária de áreas urbanas que acaba encarecendo o custo de vida local e expulsando moradores tradicionais de menor renda. [TRANSIÇÃO], em diversas metrópoles brasileiras, esse fenômeno aprofunda a segregação socioespacial, impulsionado pela especulação imobiliária e pela ausência de proteção habitacional às populações vulneráveis.",
+    "prompt": "Qual expressão preenche [TRANSIÇÃO] com maior precisão coesiva para ligar a definição conceitual à tese sobre o Brasil?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Em sentido completamente inverso",
+        "wrongExplanation": "A segunda frase exemplifica e analisa a própria gentrificação nas metrópoles brasileiras, não havendo inversão de sentido."
+      },
+      {
+        "id": "b",
+        "text": "Embora esse processo nunca aconteça",
+        "wrongExplanation": "Afirmar que o processo nunca acontece contradiz a tese de que ele aprofunda a segregação nas metrópoles."
+      },
+      {
+        "id": "c",
+        "text": "Ao concretizar-se na realidade nacional"
+      },
+      {
+        "id": "d",
+        "text": "Para finalizar a discussão urbana",
+        "wrongExplanation": "Trata-se da parte intermediária do parágrafo introdutório, momento de apresentar a tese, e não de finalizar a discussão."
+      },
+      {
+        "id": "e",
+        "text": "Sem relação com a moradia popular",
+        "wrongExplanation": "A definição tratou justamente da expulsão de moradores de menor renda, o que tem relação direta com moradia popular."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "'Ao concretizar-se na realidade nacional' faz a ponte precisa entre o conceito geral de gentrificação e sua manifestação crítica nas metrópoles brasileiras.",
+    "didacticTip": "Quando a definição já descreve um processo problemático (como gentrificação ou bullying), use transições de aplicação ('Ao concretizar-se no Brasil', 'Sob essa lógica, no cenário nacional') em vez de conectores de oposição.",
+    "practicalExample": "Gentrificação é o processo de revitalização mercadológica de bairros que eleva o custo de vida e desloca antigos residentes de baixa renda. Ao concretizar-se nas metrópoles brasileiras, esse fenômeno acentua a segregação urbana devido à especulação imobiliária e à omissão estatal."
+  },
+  {
+    "id": "introducao-definicao-09",
+    "topicId": "introducao-definicao",
+    "difficulty": "intermediario",
+    "theme": "Analfabetismo funcional e desafios da compreensão leitora",
+    "excerpt": "O analfabetismo funcional caracteriza-se pela capacidade de decodificar letras e palavras simples sem compreender o sentido global de textos mais complexos ou utilizá-los criticamente no cotidiano. Esse conceito difere do analfabetismo absoluto, no qual o indivíduo não domina a leitura nem a escrita básica. Ambos os quadros fazem parte dos estudos educacionais realizados no país.",
+    "prompt": "Qual é o principal problema desse parágrafo como introdução de uma redação dissertativo-argumentativa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A definição de analfabetismo funcional está cientificamente errada.",
+        "wrongExplanation": "A definição apresentada distingue corretamente decodificação básica e compreensão crítica de textos."
+      },
+      {
+        "id": "b",
+        "text": "O texto mistura definições em língua inglesa sem tradução adequada.",
+        "wrongExplanation": "Não há nenhuma palavra estrangeira no trecho."
+      },
+      {
+        "id": "c",
+        "text": "O parágrafo cita dados numéricos sem informar o instituto responsável.",
+        "wrongExplanation": "Não há números ou estatísticas citados no parágrafo."
+      },
+      {
+        "id": "d",
+        "text": "O texto permanece puramente expositivo-informativo, pois define e compara conceitos sem formular tese nem antecipar argumentos."
+      },
+      {
+        "id": "e",
+        "text": "É inadequado diferenciar analfabetismo funcional de analfabetismo absoluto em provas escolares.",
+        "wrongExplanation": "A distinção pode ser útil se for rapidamente conectada a uma tese crítica; o erro está em parar na explicação informativa."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "O parágrafo parece um trecho de livro didático ou verbete enciclopédico: explica conceitos, mas não se posiciona diante do problema nem apresenta os dois eixos causais que sustentariam a argumentação.",
+    "didacticTip": "Cuidado para que a introdução por definição não vire um texto puramente informativo: gaste no máximo uma frase definindo e use o restante do parágrafo para problematizar e defender sua tese.",
+    "practicalExample": "O analfabetismo funcional consiste na dificuldade de interpretar criticamente textos mesmo após a decodificação das palavras. No Brasil, a persistência desse entrave limita o exercício da cidadania, em razão da precarização do ensino básico e da escassez de incentivo à leitura."
+  },
+  {
+    "id": "introducao-definicao-10",
+    "topicId": "introducao-definicao",
+    "difficulty": "intermediario",
+    "theme": "Desafios do combate à aporofobia (aversão às pessoas pobres) no Brasil",
+    "prompt": "Para um tema pouco familiar à maioria dos leitores, como 'Desafios no enfrentamento à aporofobia no Brasil', qual introdução por definição demonstra maior clareza conceitual e força argumentativa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Aporofobia é uma palavra difícil que poucos brasileiros conhecem, mas que aparece frequentemente em debates acadêmicos. Assim, todos precisam estudar mais vocabulário.",
+        "wrongExplanation": "A opção comenta apenas a dificuldade da palavra sem definir seu significado nem construir tese sobre o tema."
+      },
+      {
+        "id": "b",
+        "text": "Define-se aporofobia como ter medo de lugares altos ou fechados nas cidades grandes. Por isso, o transporte público precisa de maior segurança urbana.",
+        "wrongExplanation": "A definição está incorreta: aporofobia significa aversão ou hostilidade às pessoas pobres, não medo de altura ou locais fechados."
+      },
+      {
+        "id": "c",
+        "text": "Segundo um site de curiosidades, fobia significa medo exagerado. Logo, quem não ajuda moradores de rua sofre de problemas psicológicos graves.",
+        "wrongExplanation": "A redução etimológica de 'fobia' a transtorno psicológico individual distorce o sentido sociológico e político da aporofobia."
+      },
+      {
+        "id": "d",
+        "text": "A pobreza sempre existiu em todas as sociedades desde os tempos antigos e sempre haverá diferenças entre ricos e pobres no Brasil.",
+        "wrongExplanation": "A frase não define aporofobia e adota uma postura fatalista de senso comum."
+      },
+      {
+        "id": "e",
+        "text": "Cunhado pela filósofa Adela Cortina, o termo aporofobia designa a aversão, o preconceito e a hostilidade dirigidos especificamente às pessoas em situação de pobreza. No Brasil contemporâneo, essa prática excludente consolida-se na arquitetura hostil e na negligência social, sustentada pela desigualdade histórica e pela criminalização da vulnerabilidade."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "A opção define o conceito com precisão, atribui corretamente sua formulação à filósofa espanhola Adela Cortina e articula a definição à realidade brasileira e a dois argumentos consistentes.",
+    "didacticTip": "Quando o tema trouxer um conceito menos conhecido (como aporofobia ou etarismo), a introdução por definição é especialmente recomendada para demonstrar domínio imediato do recorte.",
+    "practicalExample": "O conceito de aporofobia refere-se à rejeição e hostilidade voltadas às pessoas pobres. No cenário brasileiro, essa discriminação manifesta-se na exclusão espacial e no descaso institucional, alimentados pela desigualdade socioeconômica e pela estigmatização da pobreza."
+  },
+  {
+    "id": "introducao-definicao-11",
+    "topicId": "introducao-definicao",
+    "difficulty": "intermediario",
+    "theme": "Políticas de prevenção ao trabalho análogo à escravidão no Brasil",
+    "excerpt": "Define-se trabalho como toda atividade humana remunerada ou não que transforma a natureza e produz bens ou serviços úteis à sociedade. Apesar dessa importância, o trabalho análogo à escravidão ainda persiste no Brasil devido à ganância de empregadores e à fragilidade da fiscalização.",
+    "prompt": "Qual ajuste conceitual tornaria a definição inicial dessa introdução muito mais precisa e alinhada ao tema?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Substituir a definição genérica de 'trabalho' pela definição jurídica de 'trabalho análogo à escravidão' (submissão a trabalho forçado, jornada exaustiva ou condições degradantes)."
+      },
+      {
+        "id": "b",
+        "text": "Manter a definição ampla de 'trabalho' e retirar a menção à fiscalização no final do parágrafo.",
+        "wrongExplanation": "Retirar um argumento válido pioraria a apresentação de argumentos e não resolveria a imprecisão conceitual da primeira frase."
+      },
+      {
+        "id": "c",
+        "text": "Definir a palavra 'Brasil' geograficamente como o maior país da América do Sul.",
+        "wrongExplanation": "Definir o país desviaria completamente do núcleo conceitual do tema proposto."
+      },
+      {
+        "id": "d",
+        "text": "Trocar a palavra 'escravidão' por 'emprego informal' para suavizar a gravidade da tese.",
+        "wrongExplanation": "Trabalho análogo à escravidão é crime tipificado e distinto da simples informalidade; suavizar o termo causaria erro conceitual."
+      },
+      {
+        "id": "e",
+        "text": "Iniciar o parágrafo explicando o significado da palavra 'ganância' segundo a psicologia.",
+        "wrongExplanation": "Definir 'ganância' desfocaria a introdução do núcleo jurídico e social do tema."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "Definir 'trabalho' em sentido amplo é genérico demais; definir diretamente 'trabalho análogo à escravidão' foca o núcleo temático real (trabalho forçado, servidão por dívida, jornada exaustiva ou condições degradantes).",
+    "didacticTip": "Defina sempre a expressão-chave específica do tema (ex.: 'trabalho análogo à escravidão'), nunca apenas uma palavra isolada e genérica ('trabalho').",
+    "practicalExample": "Caracteriza-se o trabalho análogo à escravidão pela violação extrema da dignidade humana mediante jornadas exaustivas, condições degradantes ou restrição da liberdade do trabalhador. No Brasil atual, essa prática criminosa persiste pela vulnerabilidade socioeconômica das vítimas e pela insuficiência da fiscalização laboral."
+  },
+  {
+    "id": "introducao-definicao-12",
+    "topicId": "introducao-definicao",
+    "difficulty": "dificil",
+    "theme": "Saúde mental no ambiente escolar brasileiro",
+    "excerpt": "Para a Organização Mundial da Saúde (OMS), a saúde não se restringe à ausência de enfermidades, mas compreende o pleno bem-estar físico, mental e social. Ao observar a rotina das escolas brasileiras, contudo, constata-se um distanciamento preocupante desse parâmetro, uma vez que quadros de ansiedade e sofrimento psíquico entre estudantes são agravados pela pressão por desempenho acadêmico e pela escassez de suporte psicossocial nas instituições de ensino.",
+    "prompt": "Por que a articulação entre definição e repertório institucional nesse parágrafo é considerada exemplar?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque a OMS proíbe avaliações escolares, o que confirma diretamente o primeiro argumento.",
+        "wrongExplanation": "A OMS não proíbe avaliações escolares; o texto critica a pressão excessiva por desempenho usando o conceito amplo de saúde como parâmetro."
+      },
+      {
+        "id": "b",
+        "text": "Porque a definição legitimada pela OMS amplia a compreensão de saúde para o plano mental e social, fundamentando por contraste a crítica às pressões escolares e à falta de acolhimento."
+      },
+      {
+        "id": "c",
+        "text": "Porque o parágrafo apresenta apenas causas externas à escola, preservando o ambiente educativo de críticas.",
+        "wrongExplanation": "Os dois argumentos anunciados (pressão por desempenho e escassez de suporte psicossocial nas escolas) analisam exatamente fatores internos ao contexto escolar."
+      },
+      {
+        "id": "d",
+        "text": "Porque a citação da OMS substitui a necessidade de apresentar tese e argumentos no restante da introdução.",
+        "wrongExplanation": "A introdução apresenta tanto tese quanto dois argumentos claros após a definição."
+      },
+      {
+        "id": "e",
+        "text": "Porque a definição restringe o tema exclusivamente a doenças físicas contagiosas no ambiente estudantil.",
+        "wrongExplanation": "A definição da OMS amplia explicitamente o conceito para além das enfermidades físicas, incluindo as dimensões mental e social."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Unir a estratégia de definição ao respaldo institucional da OMS confere legitimidade ao conceito e cria uma base sólida para contrastar o ideal de bem-estar integral com a realidade escolar.",
+    "didacticTip": "Sempre que possível, apoie sua definição inicial em uma instituição ou marco reconhecido (como OMS, ONU ou Constituição) para unir definição e repertório legitimado.",
+    "practicalExample": "Segundo a Organização Mundial da Saúde, saúde implica equilíbrio físico, mental e social. Nas escolas brasileiras, entretanto, esse conceito é fragilizado pelo adoecimento psíquico juvenil, impulsionado pela sobrecarga avaliativa e pela ausência de acompanhamento psicológico."
+  },
+  {
+    "id": "introducao-definicao-13",
+    "topicId": "introducao-definicao",
+    "difficulty": "dificil",
+    "theme": "Transição para a economia circular e redução do lixo urbano",
+    "prompt": "Entre as opções abaixo, qual utiliza a definição de 'economia circular' como parâmetro crítico eficaz para problematizar o modelo atual de consumo e descarte no Brasil?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Economia circular é um nome moderno dado por empresas para vender mais produtos redondos ou recicláveis nas grandes lojas do país.",
+        "wrongExplanation": "A explicação é errada e caricatural ('produtos redondos'), distorcendo completamente o conceito econômico e ambiental."
+      },
+      {
+        "id": "b",
+        "text": "A economia trata da produção, distribuição e consumo de riquezas em uma nação. Assim, reciclar lixo plástico ajuda a limpar as ruas das cidades.",
+        "wrongExplanation": "A frase define 'economia' em sentido geral, não 'economia circular', e não estabelece tese problematizadora."
+      },
+      {
+        "id": "c",
+        "text": "Em contraste com o modelo linear de extrair, produzir e descartar, a economia circular propõe o reaproveitamento contínuo de insumos e a extensão da vida útil dos bens. No Brasil, a baixa adesão a essa lógica aprofunda a crise dos resíduos sólidos, entravada pela fragilidade da coleta seletiva e pela ausência de incentivos industriais à logística reversa."
+      },
+      {
+        "id": "d",
+        "text": "Define-se economia circular como o sistema em que o dinheiro circula rapidamente entre bancos e consumidores. Desse modo, o lixo urbano cresce porque as pessoas compram alimentos embalados.",
+        "wrongExplanation": "Confunde 'economia circular' (ciclo produtivo sustentável de materiais) com circulação monetária."
+      },
+      {
+        "id": "e",
+        "text": "Circular significa andar em círculos ou repetir etapas sem sair do lugar. Portanto, a economia circular impede o crescimento tecnológico das indústrias brasileiras.",
+        "wrongExplanation": "Faz uma leitura literal equivocada do adjetivo 'circular', distorcendo o conceito de sustentabilidade produtiva."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "A alternativa define economia circular opondo-a explicitamente ao modelo linear ('extrair, produzir e descartar') e aplica essa base conceitual à crise brasileira dos resíduos sólidos com dois argumentos precisos.",
+    "didacticTip": "Definir um conceito contrapondo-o ao seu oposto (ex.: economia circular vs. modelo linear) torna a abertura especialmente nítida e argumentativa.",
+    "practicalExample": "Diferentemente do padrão linear baseado no descarte rápido, a economia circular busca manter materiais em uso pelo maior tempo possível mediante reuso e reciclagem. No Brasil, a consolidação desse modelo esbarra na precariedade da coleta seletiva e na baixa responsabilização produtiva."
+  },
+  {
+    "id": "introducao-definicao-14",
+    "topicId": "introducao-definicao",
+    "difficulty": "dificil",
+    "theme": "Combate à desinformação e alfabetização midiática",
+    "excerpt": "Compreende-se por desinformação a disseminação intencional ou estruturada de conteúdos falsos ou manipulados com o objetivo de enganar o público e obter vantagens políticas ou econômicas. No Brasil atual, esse fenômeno compromete o debate democrático e decorre unicamente da falta de acesso à internet rápida nas regiões periféricas.",
+    "prompt": "Qual contradição lógica compromete a coerência interna dessa introdução por definição?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A definição inicial ignora que conteúdos falsos podem ter intenção política ou econômica.",
+        "wrongExplanation": "A definição inicial menciona exatamente 'obter vantagens políticas ou econômicas'."
+      },
+      {
+        "id": "b",
+        "text": "O segundo período afirma que a desinformação prejudica o debate democrático, o que é impossível.",
+        "wrongExplanation": "A desinformação de fato compromete o debate democrático informado; o erro está na causa única apontada no final."
+      },
+      {
+        "id": "c",
+        "text": "O conceito de desinformação é apresentado de forma tautológica ao repetir palavras idênticas.",
+        "wrongExplanation": "A definição não é tautológica; explica adequadamente o mecanismo da desinformação."
+      },
+      {
+        "id": "d",
+        "text": "Atribuir a desinformação 'unicamente' à falta de internet rápida contradiz o próprio fenômeno definido, que se propaga justamente pela conectividade sem letramento midiático e por interesses manipuladores."
+      },
+      {
+        "id": "e",
+        "text": "Não é válido utilizar a expressão 'No Brasil atual' após definir um conceito contemporâneo.",
+        "wrongExplanation": "Situar o fenômeno 'No Brasil atual' após a definição é uma transição padrão e adequada."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "Além do reducionismo do advérbio 'unicamente', atribuir a circulação de conteúdo falso digital apenas à falta de internet rápida contraria a própria dinâmica da desinformação em redes conectadas, ignorando letramento midiático e algoritmos.",
+    "didacticTip": "Evite advérbios absolutistas como 'unicamente' ou 'exclusivamente' nos argumentos da introdução e confira se as causas anunciadas são compatíveis com a definição dada no início.",
+    "practicalExample": "Define-se desinformação como a produção e circulação deliberada de conteúdos falsos ou distorcidos para induzir o público ao erro. No Brasil, o avanço desse problema ameaça a esfera pública em razão da baixa educação midiática e da monetização algorítmica do engajamento."
+  },
+  {
+    "id": "introducao-definicao-15",
+    "topicId": "introducao-definicao",
+    "difficulty": "dificil",
+    "theme": "Invisibilidade social de populações em situação de rua",
+    "excerpt": "Na sociologia, a invisibilidade social caracteriza-se não pela ausência física de determinados grupos, mas pela indiferença coletiva e institucional que naturaliza sua exclusão e nega seu reconhecimento como sujeitos de direitos. No cenário urbano brasileiro, esse processo atinge severamente as pessoas em situação de rua, perpetuado pela aporofobia cotidiana e pela insuficiência de políticas públicas integradas de acolhimento e reinserção.",
+    "prompt": "Qual análise avalia com maior precisão a qualidade estrutural e argumentativa dessa introdução por definição?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O parágrafo falha porque define invisibilidade no sentido figurado, quando o tema exige o sentido óptico da física.",
+        "wrongExplanation": "Em redações sobre exclusão social, 'invisibilidade social' refere-se exatamente ao conceito sociológico de indiferença e negação de reconhecimento."
+      },
+      {
+        "id": "b",
+        "text": "A introdução erra ao afirmar que pessoas em situação de rua são sujeitos de direitos.",
+        "wrongExplanation": "A dignidade e os direitos fundamentais aplicam-se a todos os cidadãos, inclusive às pessoas em situação de rua."
+      },
+      {
+        "id": "c",
+        "text": "O trecho deixa a tese em aberto por não indicar nenhum fator responsável pela exclusão urbana.",
+        "wrongExplanation": "O final aponta dois fatores claros: a aporofobia cotidiana e a insuficiência de políticas públicas integradas."
+      },
+      {
+        "id": "d",
+        "text": "A definição inicial contradiz os argumentos finais ao distinguir ausência física de indiferença institucional.",
+        "wrongExplanation": "Pelo contrário, essa distinção prepara diretamente tanto o fator cultural (aporofobia) quanto o institucional (insuficiência de políticas públicas)."
+      },
+      {
+        "id": "e",
+        "text": "A introdução constrói uma definição sociológica precisa, transita organicamente para o recorte brasileiro e antecipa dois eixos complementares de natureza cultural e estatal."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "A abertura define com rigor a invisibilidade social (negando o sentido literal e afirmando o sociológico), aplica o conceito ao grupo específico no Brasil e encerra com dois argumentos distintos e simétricos.",
+    "didacticTip": "Uma técnica avançada de definição é começar negando o equívoco comum ('não por X, mas por Y') antes de aplicar o conceito ao problema brasileiro.",
+    "practicalExample": "A invisibilidade social decorre não da ausência física de grupos marginalizados, mas da naturalização de sua exclusão pela sociedade e pelo Estado. No Brasil, esse fenômeno agrava a vulnerabilidade da população em situação de rua devido ao estigma social e à escassez de políticas de reinserção."
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": "uso-conectivos-01",
+    "topicId": "uso-conectivos",
+    "difficulty": "facil",
+    "theme": "Democratização do acesso à internet no Brasil",
+    "excerpt": "O avanço das ferramentas digitais transformou a educação, os serviços públicos e o mercado de trabalho no século XXI. ______, milhões de brasileiros em áreas rurais e periféricas ainda permanecem excluídos da conectividade de qualidade.",
+    "prompt": "Qual conectivo preenche a lacuna mantendo o sentido de oposição entre os dois períodos da introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Entretanto"
+      },
+      {
+        "id": "b",
+        "text": "Portanto"
+      ,
+        "wrongExplanation": "'Portanto' expressa conclusão lógica, mas o fato de milhões permanecerem excluídos contraria o avanço citado antes."
+      },
+      {
+        "id": "c",
+        "text": "Além disso"
+      ,
+        "wrongExplanation": "'Além disso' tem valor aditivo, indicando soma de ideias semelhantes, e não contraste entre avanço e exclusão."
+      },
+      {
+        "id": "d",
+        "text": "Visto que"
+      ,
+        "wrongExplanation": "'Visto que' introduz causa e exige ligação subordinada, não funcionando como operador isolado de contraste após ponto final."
+      },
+      {
+        "id": "e",
+        "text": "Analogamente"
+      ,
+        "wrongExplanation": "'Analogamente' indica semelhança entre situações, enquanto os períodos apresentam um choque entre modernização e exclusão."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "'Entretanto' é um conectivo adversativo que contrapõe com clareza a expansão tecnológica mencionada na primeira frase à desigualdade de acesso descrita na segunda.",
+    "didacticTip": "Quando a introdução parte de um cenário positivo ou ideal e passa para um problema, use adversativos como 'entretanto', 'contudo' ou 'todavia'.",
+    "practicalExample": "A tecnologia digital facilitou a busca por informações e serviços bancários. Entretanto, a falta de infraestrutura em regiões afastadas aprofunda a exclusão digital."
+  },
+  {
+    "id": "uso-conectivos-02",
+    "topicId": "uso-conectivos",
+    "difficulty": "facil",
+    "theme": "Violência contra a mulher e subnotificação",
+    "excerpt": "A Lei Maria da Penha representa um marco jurídico essencial no combate à violência doméstica no Brasil. Todavia, a persistência de agressões e a subnotificação de denúncias revelam que a cultura machista e o medo da impunidade ainda dificultam a proteção plena às vítimas.",
+    "prompt": "Qual valor semântico o conectivo 'Todavia' estabelece no parágrafo introdutório acima?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Explicação detalhada da data em que a lei entrou em vigor."
+      ,
+        "wrongExplanation": "O trecho não traz a data de criação da lei nem explica seu funcionamento jurídico detalhado."
+      },
+      {
+        "id": "b",
+        "text": "Adversidade ou contraste entre a existência da lei protetiva e a continuidade do problema social."
+      },
+      {
+        "id": "c",
+        "text": "Alternância entre duas opções equivalentes para o combate à violência."
+      ,
+        "wrongExplanation": "Alternância é expressa por conjunções como 'ou... ou', não por 'Todavia'."
+      },
+      {
+        "id": "d",
+        "text": "Condição hipotética necessária para que a Lei Maria da Penha passe a existir."
+      ,
+        "wrongExplanation": "A lei já é apresentada como marco existente; 'Todavia' não cria hipótese condicional."
+      },
+      {
+        "id": "e",
+        "text": "Conformidade entre o avanço jurídico e a eliminação imediata das agressões."
+      ,
+        "wrongExplanation": "Não há conformidade, mas sim oposição crítica entre o marco jurídico e a persistência das agressões."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "'Todavia' pertence ao grupo das conjunções adversativas (como 'mas', 'porém', 'contudo', 'entretanto'), marcando oposição entre o avanço legal e a realidade violenta.",
+    "didacticTip": "Lembre-se de que 'todavia', 'contudo', 'entretanto' e 'no entanto' têm o mesmo valor de 'mas', sendo mais adequados para abrir períodos formais.",
+    "practicalExample": "O Brasil conta com legislação específica contra a violência doméstica. Todavia, a dependência financeira e o receio de retaliações ainda silenciam muitas mulheres."
+  },
+  {
+    "id": "uso-conectivos-03",
+    "topicId": "uso-conectivos",
+    "difficulty": "facil",
+    "theme": "Preservação do patrimônio histórico e cultural",
+    "excerpt": "O patrimônio histórico material preserva a memória coletiva de uma sociedade e fortalece o sentimento de pertencimento. ______, o abandono de museus e monumentos no Brasil ameaça apagar referências fundamentais da identidade nacional.",
+    "prompt": "Qual conectivo NÃO poderia substituir a lacuna porque alteraria o sentido de contraste exigido pelo parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Contudo"
+      ,
+        "wrongExplanation": "'Contudo' expressa oposição e se encaixa perfeitamente no contraste entre o valor do patrimônio e seu abandono."
+      },
+      {
+        "id": "b",
+        "text": "No entanto"
+      ,
+        "wrongExplanation": "'No entanto' também tem valor adversativo e mantém a relação lógica de contraste no texto."
+      },
+      {
+        "id": "c",
+        "text": "Ademais"
+      },
+      {
+        "id": "d",
+        "text": "Porém"
+      ,
+        "wrongExplanation": "'Porém' é uma conjunção adversativa legítima e preserva o sentido de oposição entre os períodos."
+      },
+      {
+        "id": "e",
+        "text": "Entretanto"
+      ,
+        "wrongExplanation": "'Entretanto' marca corretamente a quebra de expectativa diante do abandono de museus e monumentos."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "'Ademais' significa 'além disso' (valor aditivo). Usá-lo nesse ponto faria parecer que o abandono de museus é uma soma coerente com a preservação da memória, quebrando a lógica do parágrafo.",
+    "didacticTip": "Cuidado para não usar 'ademais' ou 'além disso' quando a segunda frase contradiz ou denuncia uma falha na primeira.",
+    "practicalExample": "Bens tombados guardam a trajetória cultural de gerações passadas. No entanto, a escassez de recursos para manutenção coloca em risco construções históricas em diversas cidades."
+  },
+  {
+    "id": "uso-conectivos-04",
+    "topicId": "uso-conectivos",
+    "difficulty": "facil",
+    "theme": "Evasão escolar e trabalho infantil",
+    "excerpt": "A Constituição de 1988 proíbe o trabalho infantil e garante o direito à educação básica. No Brasil atual, porém, a necessidade de complementar a renda familiar leva milhares de crianças e adolescentes a abandonar a escola, ______ compromete seu desenvolvimento intelectual e suas oportunidades futuras.",
+    "prompt": "Qual expressão preenche a lacuna mantendo a correção gramatical e retomando toda a ideia da oração anterior?",
+    "options": [
+      {
+        "id": "a",
+        "text": "onde"
+      ,
+        "wrongExplanation": "'Onde' só deve retomar lugar físico concreto, e não uma situação ou processo inteiro como o abandono escolar."
+      },
+      {
+        "id": "b",
+        "text": "cujo"
+      ,
+        "wrongExplanation": "'Cujo' indica posse entre dois substantivos e não pode substituir o sujeito oracional antes do verbo 'compromete'."
+      },
+      {
+        "id": "c",
+        "text": "mas que"
+      ,
+        "wrongExplanation": "'Mas que' introduz oposição inadequada aqui, pois comprometer o futuro é consequência direta de abandonar a escola."
+      },
+      {
+        "id": "d",
+        "text": "o que"
+      },
+      {
+        "id": "e",
+        "text": "a fim de"
+      ,
+        "wrongExplanation": "'A fim de' indica finalidade intencional, como se o abandono ocorresse com o objetivo de prejudicar o futuro."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "A expressão 'o que' (pronome demonstrativo 'o' + relativo 'que') retoma toda a oração anterior (o fato de abandonar a escola) e introduz corretamente sua consequência.",
+    "didacticTip": "Use ', o que + verbo' após uma vírgula para retomar um fato inteiro e apresentar seu efeito negativo ou positivo.",
+    "practicalExample": "Muitos adolescentes deixam os estudos para trabalhar precocemente, o que limita sua qualificação profissional e perpetua ciclos de baixa renda."
+  },
+  {
+    "id": "uso-conectivos-05",
+    "topicId": "uso-conectivos",
+    "difficulty": "facil",
+    "theme": "Doação de sangue e conscientização social",
+    "excerpt": "Embora a doação voluntária de sangue seja um gesto seguro e vital para salvar vidas, os estoques dos hemocentros brasileiros enfrentam quedas frequentes. Esse cenário decorre não apenas da falta de campanhas informativas contínuas, ______ de mitos persistentes sobre o procedimento.",
+    "prompt": "Qual expressão completa corretamente a estrutura correlativa 'não apenas..., ______' no segundo período?",
+    "options": [
+      {
+        "id": "a",
+        "text": "porém apenas"
+      ,
+        "wrongExplanation": "Essa combinação rompe a correlação aditiva iniciada por 'não apenas' e gera repetição desnecessária."
+      },
+      {
+        "id": "b",
+        "text": "portanto também"
+      ,
+        "wrongExplanation": "'Portanto' tem valor conclusivo, incompatível com a adição entre duas causas paralelas do problema."
+      },
+      {
+        "id": "c",
+        "text": "conquanto"
+      ,
+        "wrongExplanation": "'Conquanto' é conjunção concessiva ('embora'), não formando par correlativo com 'não apenas'."
+      },
+      {
+        "id": "d",
+        "text": "ou seja"
+      ,
+        "wrongExplanation": "'Ou seja' introduz explicação ou reformulação, enquanto a frase acrescenta uma segunda causa distinta da primeira."
+      },
+      {
+        "id": "e",
+        "text": "mas também"
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "A correlação aditiva clássica 'não apenas... mas também' permite apresentar com equilíbrio e clareza os dois eixos causais que sustentam a tese introdutória.",
+    "didacticTip": "A dupla 'não apenas..., mas também' (ou 'não só..., como também') é excelente para anunciar dois argumentos na última frase da introdução.",
+    "practicalExample": "A baixa adesão à doação de sangue resulta não apenas de receios infundados sobre a coleta, mas também da divulgação insuficiente fora de períodos críticos."
+  },
+  {
+    "id": "uso-conectivos-06",
+    "topicId": "uso-conectivos",
+    "difficulty": "intermediario",
+    "theme": "Segurança no trânsito e imprudência viária",
+    "excerpt": "(Trecho de redação estudantil) O Brasil possui um Código de Trânsito rigoroso desde 1997. Sendo assim, os altos índices de acidentes nas rodovias mostram que a imprudência dos motoristas e a fiscalização falha continuam provocando tragédias diárias.",
+    "prompt": "Qual erro de conectivo ocorre no início do segundo período dessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Empregou-se 'Sendo assim' (conclusivo) em um ponto em que o sentido exige oposição ao rigor da lei citada antes."
+      },
+      {
+        "id": "b",
+        "text": "Faltou usar 'onde' antes de 'os altos índices' para indicar o local exato de cada rodovia brasileira."
+      ,
+        "wrongExplanation": "'Índices de acidentes' não constitui lugar físico para justificar 'onde'; o erro está na relação lógica do conector."
+      },
+      {
+        "id": "c",
+        "text": "A expressão 'Sendo assim' só pode aparecer no primeiro período de qualquer texto dissertativo."
+      ,
+        "wrongExplanation": "'Sendo assim' é um conector de retomada conclusiva que não serve para abrir textos sem premissa anterior."
+      },
+      {
+        "id": "d",
+        "text": "O conectivo 'e' entre 'imprudência' e 'fiscalização' deveria ser trocado por 'todavia'."
+      ,
+        "wrongExplanation": "Os dois substantivos somam causas do problema, de modo que a conjunção aditiva 'e' está plenamente correta."
+      },
+      {
+        "id": "e",
+        "text": "A preposição 'desde' impede que o parágrafo trate de problemas ocorridos no século XXI."
+      ,
+        "wrongExplanation": "'Desde 1997' indica continuidade até o presente, articulando-se naturalmente ao cenário atual."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "'Sendo assim' indica consequência lógica, sugerindo que ter uma lei rigorosa produziria muitos acidentes. Como a realidade contraria a lei, o conector correto seria 'Contudo' ou 'Entretanto'.",
+    "didacticTip": "Confira sempre se o segundo período confirma ou contraria o primeiro antes de escolher entre conectivos conclusivos ('sendo assim') e adversativos ('contudo').",
+    "practicalExample": "O Código de Trânsito Brasileiro estabelece punições severas para infrações graves. Contudo, o excesso de velocidade e o consumo de álcool ao volante mantêm elevados os índices de sinistros."
+  },
+  {
+    "id": "uso-conectivos-07",
+    "topicId": "uso-conectivos",
+    "difficulty": "intermediario",
+    "theme": "Enchentes urbanas e impermeabilização do solo",
+    "excerpt": "O crescimento desordenado das cidades brasileiras intensificou a impermeabilização do solo e a ocupação de áreas de risco. ______, períodos de chuvas intensas têm provocado enchentes recorrentes que atingem sobretudo as populações mais vulneráveis.",
+    "prompt": "Qual conectivo expressa com exatidão a relação entre o crescimento desordenado e a ocorrência de enchentes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Em contrapartida"
+      ,
+        "wrongExplanation": "'Em contrapartida' marca contraste, mas as enchentes são efeito direto da impermeabilização do solo, e não oposição."
+      },
+      {
+        "id": "b",
+        "text": "Por conseguinte"
+      },
+      {
+        "id": "c",
+        "text": "Apesar disso"
+      ,
+        "wrongExplanation": "'Apesar disso' indicaria que as chuvas provocam enchentes contra a lógica esperada, invertendo a relação causal real."
+      },
+      {
+        "id": "d",
+        "text": "Conquanto"
+      ,
+        "wrongExplanation": "'Conquanto' é concessivo e subordina uma oração ao subjuntivo, não funcionando após ponto final para introduzir consequência."
+      },
+      {
+        "id": "e",
+        "text": "Todavia"
+      ,
+        "wrongExplanation": "'Todavia' introduz oposição ou ressalva, incompatível com a sequência de causa e efeito descrita nos dois períodos."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "'Por conseguinte' (equivalente a 'portanto', 'consequentemente') liga a causa urbana apresentada no primeiro período à sua consequência socioambiental no segundo.",
+    "didacticTip": "Use 'por conseguinte', 'logo' ou 'desse modo' quando o segundo período da introdução apresentar o efeito direto do fato citado no primeiro.",
+    "practicalExample": "A substituição da vegetação por asfalto reduz a absorção da água pluvial. Por conseguinte, temporais sazonais resultam em alagamentos severos nas regiões metropolitanas."
+  },
+  {
+    "id": "uso-conectivos-08",
+    "topicId": "uso-conectivos",
+    "difficulty": "intermediario",
+    "theme": "Desperdício de água e crise hídrica",
+    "excerpt": "______ o Brasil concentre parcela expressiva da água doce superficial do planeta, a má gestão dos recursos hídricos e o desperdício na rede de distribuição ameaçam o abastecimento em diversas regiões.",
+    "prompt": "Qual conjunção preenche corretamente a lacuna observando o modo verbal de 'concentre' (presente do subjuntivo)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Entretanto"
+      ,
+        "wrongExplanation": "'Entretanto' é conjunção coordenativa adversativa e não inicia oração subordinada com o verbo no subjuntivo ('concentre')."
+      },
+      {
+        "id": "b",
+        "text": "Visto que"
+      ,
+        "wrongExplanation": "'Visto que' tem sentido causal e exige modo indicativo ('concentra'), além de criar relação lógica incorreta."
+      },
+      {
+        "id": "c",
+        "text": "Embora"
+      },
+      {
+        "id": "d",
+        "text": "Portanto"
+      ,
+        "wrongExplanation": "'Portanto' é conclusivo e não admite abertura de período com oração subordinada concessiva no subjuntivo."
+      },
+      {
+        "id": "e",
+        "text": "Porque"
+      ,
+        "wrongExplanation": "'Porque' expressa causa no modo indicativo, tornando ilógica a ideia de que ter muita água causa falta de abastecimento."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "'Embora' é uma conjunção subordinativa concessiva que rege o modo subjuntivo ('concentre') e estabelece o contraste entre a abundância hídrica natural e os problemas de gestão.",
+    "didacticTip": "Conjunções concessivas como 'embora', 'conquanto' e 'ainda que' exigem verbo no subjuntivo e permitem condensar contexto e tese em um período.",
+    "practicalExample": "Embora o país disponha de grandes bacias hidrográficas, a poluição dos rios e as perdas no encanamento comprometem a segurança hídrica de milhões de habitantes."
+  },
+  {
+    "id": "uso-conectivos-09",
+    "topicId": "uso-conectivos",
+    "difficulty": "intermediario",
+    "theme": "Inclusão de pessoas surdas no mercado de trabalho",
+    "excerpt": "(Trecho de redação estudantil) A legislação brasileira prevê reserva de vagas para pessoas com deficiência, onde muitas empresas ainda deixam de oferecer intérpretes de Libras e adaptação comunicativa em seus ambientes.",
+    "prompt": "Por que o uso do conectivo 'onde' está inadequado na norma padrão nesse trecho introdutório?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque 'onde' deve ser substituído obrigatoriamente por 'aonde' sempre que houver o verbo 'oferecer'."
+      ,
+        "wrongExplanation": "'Aonde' exige ideia de movimento ou destino (como 'ir a algum lugar'), o que também não ocorre nesse contexto."
+      },
+      {
+        "id": "b",
+        "text": "Porque 'onde' não pode aparecer depois de vírgula em nenhum parágrafo de redação formal."
+      ,
+        "wrongExplanation": "'Onde' pode aparecer após vírgula quando retoma corretamente um lugar físico em oração explicativa."
+      },
+      {
+        "id": "c",
+        "text": "Porque 'legislação brasileira' é um termo plural e exigiria a forma 'ondes' para concordar."
+      ,
+        "wrongExplanation": "O pronome relativo 'onde' é invariável (não existe 'ondes'), e 'legislação' está no singular."
+      },
+      {
+        "id": "d",
+        "text": "Porque 'onde' retoma lugar físico, e aqui o antecedente é abstrato ('legislação'), exigindo 'embora' ou 'no entanto'."
+      },
+      {
+        "id": "e",
+        "text": "Porque a frase deveria usar 'mas porém' juntos para reforçar a oposição entre lei e empresa."
+      ,
+        "wrongExplanation": "'Mas porém' constitui pleonasmo vicioso na norma padrão; basta um único conector adversativo ou concessivo."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "Na norma padrão, 'onde' refere-se exclusivamente a lugar espacial. Como 'legislação brasileira' não é espaço físico e há oposição entre lei e prática empresarial, deve-se usar 'embora' ou 'no entanto'.",
+    "didacticTip": "Substitua 'onde' por 'em que' ou 'no qual' quando retomar conceitos, leis ou situações, e use conectores adversativos quando houver contraste.",
+    "practicalExample": "A legislação brasileira assegura reserva de vagas para pessoas com deficiência; no entanto, muitas corporações ainda falham na acessibilidade comunicativa em Libras."
+  },
+  {
+    "id": "uso-conectivos-10",
+    "topicId": "uso-conectivos",
+    "difficulty": "intermediario",
+    "theme": "Fake news e processo eleitoral",
+    "excerpt": "A circulação acelerada de notícias falsas nas plataformas digitais tem distorcido o debate democrático no Brasil. Esse fenômeno se agrava ______ a polarização social e o funcionamento de algoritmos de engajamento priorizam conteúdos sensacionalistas em detrimento da verificação factual.",
+    "prompt": "Qual conectivo preenche a lacuna com valor causal adequado à estrutura sintática do período?",
+    "options": [
+      {
+        "id": "a",
+        "text": "apesar de"
+      ,
+        "wrongExplanation": "'Apesar de' tem sentido concessivo e exigiria infinitivo ou substantivo, não se articulando ao verbo conjugado 'priorizam'."
+      },
+      {
+        "id": "b",
+        "text": "portanto"
+      ,
+        "wrongExplanation": "'Portanto' indica conclusão e não introduz a causa que faz o fenômeno da desinformação se agravar."
+      },
+      {
+        "id": "c",
+        "text": "a fim de que"
+      ,
+        "wrongExplanation": "'A fim de que' indica finalidade e exige subjuntivo ('priorizem'), como se houvesse intenção deliberada de se agravar."
+      },
+      {
+        "id": "d",
+        "text": "contanto que"
+      ,
+        "wrongExplanation": "'Contanto que' expressa condição hipotética e exige subjuntivo, mudando o fato real para mera suposição."
+      },
+      {
+        "id": "e",
+        "text": "uma vez que"
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "'Uma vez que' é uma locução conjuntiva causal que introduz perfeitamente os motivos pelos quais a desinformação se intensifica (polarização e lógica algorítmica).",
+    "didacticTip": "Operadores causais como 'uma vez que', 'visto que' e 'já que' são ideais para justificar sua tese ainda na introdução.",
+    "practicalExample": "A desinformação compromete a escolha consciente dos eleitores, uma vez que algoritmos impulsionam narrativas emocionais mais rapidamente que checagens jornalísticas."
+  },
+  {
+    "id": "uso-conectivos-11",
+    "topicId": "uso-conectivos",
+    "difficulty": "intermediario",
+    "theme": "Valorização das comunidades quilombolas",
+    "excerpt": "A Constituição Federal de 1988 reconhece às comunidades quilombolas o direito à propriedade definitiva das terras que tradicionalmente ocupam. A morosidade na titulação fundiária e os conflitos territoriais, ______, perpetuam a insegurança jurídica dessas populações.",
+    "prompt": "Qual conectivo intercalado entre vírgulas mantém a coerência adversativa e a pontuação correta na frase?",
+    "options": [
+      {
+        "id": "a",
+        "text": "no entanto"
+      },
+      {
+        "id": "b",
+        "text": "portanto"
+      ,
+        "wrongExplanation": "'Portanto' indicaria que os conflitos decorrem naturalmente do reconhecimento constitucional, gerando contradição lógica."
+      },
+      {
+        "id": "c",
+        "text": "ademais"
+      ,
+        "wrongExplanation": "'Ademais' acrescentaria uma ideia da mesma direção argumentativa, apagando o contraste entre direito reconhecido e morosidade."
+      },
+      {
+        "id": "d",
+        "text": "visto que"
+      ,
+        "wrongExplanation": "'Visto que' não pode ser deslocado entre vírgulas no interior de uma oração principal com valor adversativo."
+      },
+      {
+        "id": "e",
+        "text": "ou seja"
+      ,
+        "wrongExplanation": "'Ou seja' serve para reformular a ideia anterior, não para contrapor a morosidade fundiária ao texto constitucional."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "Deslocado entre vírgulas após o sujeito, 'no entanto' estabelece com elegância e rigor gramatical o contraste entre a garantia constitucional e os entraves fundiários reais.",
+    "didacticTip": "Deslocar conectivos como 'no entanto', 'contudo' e 'entretanto' entre vírgulas após o sujeito evita repetições mecânicas no início das frases.",
+    "practicalExample": "O direito territorial quilombola encontra respaldo na Carta Magna. A lentidão dos processos demarcatórios, entretanto, expõe essas comunidades a pressões econômicas constantes."
+  },
+  {
+    "id": "uso-conectivos-12",
+    "topicId": "uso-conectivos",
+    "difficulty": "dificil",
+    "theme": "Impactos da inteligência artificial na educação",
+    "excerpt": "(Trecho 1) Apesar da inteligência artificial facilitar pesquisas escolares, o seu uso sem orientação pedagógica pode estimular o plágio e reduzir a autonomia intelectual.\n(Trecho 2) Apesar de a inteligência artificial facilitar pesquisas escolares, o seu uso sem orientação pedagógica pode estimular o plágio e reduzir a autonomia intelectual.",
+    "prompt": "Considerando a norma padrão na introdução dissertativa, qual avaliação sobre a contração após 'Apesar de' está correta?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O Trecho 1 é o único correto, pois a preposição 'de' deve sempre se fundir ao artigo mesmo quando há sujeito de verbo no infinitivo."
+      ,
+        "wrongExplanation": "Na norma padrão formal, quando o substantivo funciona como sujeito do infinitivo ('facilitar'), evita-se a contração 'da'."
+      },
+      {
+        "id": "b",
+        "text": "O Trecho 2 segue com rigor a norma culta ao evitar a contração 'da' antes do sujeito do verbo no infinitivo ('facilitar')."
+      },
+      {
+        "id": "c",
+        "text": "Ambos estão gramaticalmente incorretos porque 'apesar de' só pode ser usado em textos narrativos."
+      ,
+        "wrongExplanation": "'Apesar de' é uma locução prepositiva concessiva perfeitamente adequada e muito produtiva em introduções dissertativas."
+      },
+      {
+        "id": "d",
+        "text": "O Trecho 2 está incorreto porque 'a inteligência artificial' precisa ser precedida de crase depois de 'apesar de'."
+      ,
+        "wrongExplanation": "Após a preposição 'de', não se emprega crase ('à'); a combinação correta com sujeito de infinitivo é 'de a'."
+      },
+      {
+        "id": "e",
+        "text": "O Trecho 1 melhora a coesão ao substituir o infinitivo por um substantivo abstrato sem sujeito."
+      ,
+        "wrongExplanation": "Ambos os trechos mantêm exatamente o mesmo verbo no infinitivo ('facilitar'), diferenciando-se apenas na contração."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Na escrita formal, não se contrai a preposição 'de' com o artigo 'a' quando 'a inteligência artificial' é o sujeito do infinitivo 'facilitar' (quem facilita é a inteligência artificial).",
+    "didacticTip": "Com 'apesar de' ou 'antes de' seguidos de sujeito + verbo no infinitivo, mantenha 'de o / de a' separados ('apesar de a lei garantir...').",
+    "practicalExample": "Apesar de a inteligência artificial oferecer apoio didático relevante, a ausência de mediação docente favorece a dependência tecnológica entre os estudantes."
+  },
+  {
+    "id": "uso-conectivos-13",
+    "topicId": "uso-conectivos",
+    "difficulty": "dificil",
+    "theme": "Enfrentamento à intolerância religiosa no Brasil",
+    "excerpt": "Na Declaração Universal dos Direitos Humanos, a liberdade de crença é reconhecida como direito inalienável. ______, episódios recorrentes de ataques a templos e praticantes de religiões de matriz africana no Brasil evidenciam o racismo religioso; ______, torna-se urgente analisar como o preconceito histórico e a impunidade alimentam essa violência.",
+    "prompt": "Qual par de conectivos completa as duas lacunas assegurando progressão lógica perfeita entre ideal, contraste e tese final?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Logo / contudo"
+      ,
+        "wrongExplanation": "Essa dupla inverte a lógica do parágrafo, tratando os ataques como consequência do direito e contrapondo a urgência da análise."
+      },
+      {
+        "id": "b",
+        "text": "Analogamente / apesar disso"
+      ,
+        "wrongExplanation": "Não há analogia entre a garantia da liberdade e os ataques religiosos, mas sim oposição clara."
+      },
+      {
+        "id": "c",
+        "text": "Contudo / dessa forma"
+      },
+      {
+        "id": "d",
+        "text": "Além disso / por outro lado"
+      ,
+        "wrongExplanation": "'Além disso' falha ao não marcar oposição ao direito de crença, e 'por outro lado' desarticula a conclusão da tese."
+      },
+      {
+        "id": "e",
+        "text": "Portanto / visto que"
+      ,
+        "wrongExplanation": "'Portanto' contradiz o ideal inicial e 'visto que' exigiria uma oração causal subordinada, não um fecho conclusivo de tese."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "'Contudo' opõe os ataques religiosos à liberdade garantida na Declaração; na sequência, 'dessa forma' retoma essa constatação para fechar a introdução com a tese que aponta duas causas centrais.",
+    "didacticTip": "Em introduções de três movimentos (contexto -> problema -> tese), combine um conector adversativo na transição e um conclusivo/retomador no fecho.",
+    "practicalExample": "A Constituição assegura o livre exercício dos cultos religiosos. Contudo, a intolerância contra tradições de matriz africana persiste; dessa forma, o estigma histórico e a omissão punitiva exigem enfrentamento."
+  },
+  {
+    "id": "uso-conectivos-14",
+    "topicId": "uso-conectivos",
+    "difficulty": "dificil",
+    "theme": "Consumo de notícias em bolhas algorítmicas",
+    "excerpt": "Os algoritmos das redes sociais personalizam o conteúdo exibido a cada usuário de acordo com suas interações prévias. Sob essa lógica, indivíduos passam a receber apenas opiniões semelhantes às suas, ______ restringe o contato com o contraditório e fragiliza o diálogo plural.",
+    "prompt": "Qual opção preenche a lacuna sem quebrar a concordância nem gerar erro de regência ou coesão?",
+    "options": [
+      {
+        "id": "a",
+        "text": "em que"
+      ,
+        "wrongExplanation": "'Em que' equivale a 'no qual/na qual' e precisaria de função adverbial ou complemento preposicionado, não servindo como sujeito de 'restringe'."
+      },
+      {
+        "id": "b",
+        "text": "cujo fato"
+      ,
+        "wrongExplanation": "'Cujo' já equivale a 'do qual/de quem' e nunca admite ser usado para retomar uma oração inteira dessa forma."
+      },
+      {
+        "id": "c",
+        "text": "conquanto"
+      ,
+        "wrongExplanation": "'Conquanto' é conjunção concessiva ('embora') e exige subjuntivo, quebrando a relação de consequência com 'restringe'."
+      },
+      {
+        "id": "d",
+        "text": "fator que"
+      },
+      {
+        "id": "e",
+        "text": "portanto que"
+      ,
+        "wrongExplanation": "'Portanto que' não é uma locução conectiva válida da norma padrão e não exerce função de sujeito relativo."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "O substantivo resumidor 'fator' seguido do pronome relativo 'que' encapsula o fenômeno de receber apenas opiniões semelhantes e funciona como sujeito claro de 'restringe'.",
+    "didacticTip": "Substantivos encapsuladores seguidos de 'que' ('fator que', 'cenário que', 'prática que') evitam o abuso repetitivo de 'o que' na introdução.",
+    "practicalExample": "Plataformas digitais filtram informações conforme o perfil do usuário, dinâmica que reforça bolhas ideológicas e reduz a tolerância ao debate divergente."
+  },
+  {
+    "id": "uso-conectivos-15",
+    "topicId": "uso-conectivos",
+    "difficulty": "dificil",
+    "theme": "Acesso ao saneamento básico e saúde infantil",
+    "excerpt": "(Versão estudantil original) A água tratada é essencial para a saúde das crianças, mas muitas cidades ainda não têm esgoto tratado, mas isso causa doenças evitáveis, e assim o problema continua crescendo.",
+    "prompt": "Qual reescrita elimina a repetição inadequada de conectivos e organiza a introdução com coesão formal superior?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A água tratada é essencial para a saúde das crianças, porém muitas cidades ainda não têm esgoto tratado, porém isso causa doenças evitáveis, e o problema continua crescendo."
+      ,
+        "wrongExplanation": "Essa versão apenas troca a repetição de 'mas' pela repetição dupla de 'porém', mantendo o encadeamento oral e frouxo."
+      },
+      {
+        "id": "b",
+        "text": "Portanto, a água tratada é essencial para a saúde das crianças; entretanto, muitas cidades não têm esgoto tratado e isso causa doenças e continua crescendo."
+      ,
+        "wrongExplanation": "Abrir a primeira frase do texto com 'Portanto' é incoerente, pois não há premissa anterior, além de manter a coordenação frouxa ao final."
+      },
+      {
+        "id": "c",
+        "text": "Embora a água tratada seja essencial para a saúde infantil, contudo muitas cidades carecem de esgoto tratado e isso provoca doenças evitáveis."
+      ,
+        "wrongExplanation": "Usar 'Embora' e 'contudo' na mesma relação entre duas orações constitui redundância gramatical incorreta na norma culta."
+      },
+      {
+        "id": "d",
+        "text": "A água tratada é essencial para a saúde das crianças, visto que muitas cidades ainda não têm esgoto tratado, onde doenças evitáveis continuam crescendo."
+      ,
+        "wrongExplanation": "'Visto que' cria relação causal ilógica (como se a importância da água decorresse da falta de esgoto) e 'onde' retoma mal 'esgoto tratado'."
+      },
+      {
+        "id": "e",
+        "text": "Embora o acesso à água tratada e ao esgotamento sanitário seja essencial para a saúde infantil, sua ausência em diversas cidades brasileiras favorece a propagação de doenças evitáveis."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "A reescrita correta elimina o encadeamento repetitivo de 'mas... mas... e assim', condensando a relação em uma oração concessiva com 'Embora' seguida da consequência clara na oração principal.",
+    "didacticTip": "Quando notar vários 'mas' e 'e' seguidos na introdução, transforme a primeira ideia em oração concessiva ('Embora...') ou divida o parágrafo em períodos claros.",
+    "practicalExample": "Embora a coleta e o tratamento de esgoto constituam direitos básicos ligados à prevenção de enfermidades, a cobertura desigual no Brasil ainda expõe crianças a infecções evitáveis."
+  }
+]

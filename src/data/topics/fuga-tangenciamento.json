@@ -1,0 +1,570 @@
+[
+  {
+    "id": "fuga-tangenciamento-01",
+    "topicId": "fuga-tangenciamento",
+    "difficulty": "facil",
+    "theme": "Desafios para a valorização de comunidades e povos tradicionais no Brasil",
+    "excerpt": "A música popular brasileira, especialmente o samba e a bossa nova, conquistou reconhecimento internacional ao longo do século XX. Desse modo, investir em festivais musicais nas grandes capitais é fundamental para fortalecer a cultura do país.",
+    "prompt": "Em relação ao tema 'Desafios para a valorização de comunidades e povos tradicionais no Brasil', como se classifica essa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Abordagem integral, pois qualquer gênero musical representa as comunidades tradicionais.",
+        "wrongExplanation": "Tratar apenas de samba e bossa nova em grandes capitais ignora o recorte específico de comunidades e povos tradicionais."
+      },
+      {
+        "id": "b",
+        "text": "Introdução exemplar, pois apresenta repertório cultural sólido e tese sobre música.",
+        "wrongExplanation": "A tese sobre festivais musicais nas capitais não responde ao tema proposto sobre povos e comunidades tradicionais."
+      },
+      {
+        "id": "c",
+        "text": "Tangenciamento severo ou fuga ao recorte central, pois trata de música urbana popular sem mencionar comunidades e povos tradicionais nem os desafios de sua valorização."
+      },
+      {
+        "id": "d",
+        "text": "Erro exclusivamente gramatical, já que o conteúdo temático está plenamente alinhado.",
+        "wrongExplanation": "A construção gramatical do trecho está correta; o problema é justamente a desconexão temática."
+      },
+      {
+        "id": "e",
+        "text": "Falta de formalidade vocabular, embora todas as palavras-chave do tema estejam presentes.",
+        "wrongExplanation": "O registro é formal, mas as palavras-chave centrais ('comunidades', 'povos tradicionais', 'valorização') estão ausentes."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Embora mencione 'cultura do país', o parágrafo restringe-se à música popular urbana e festivais em capitais, deixando de fora o núcleo do tema: comunidades e povos tradicionais (como indígenas, quilombolas e ribeirinhos) e os obstáculos para sua valorização.",
+    "didacticTip": "Sublinhe cada palavra-chave da frase temática antes de escrever e confira se todas aparecem de forma clara e integrada na sua introdução.",
+    "practicalExample": "Embora a diversidade sociocultural do Brasil seja marcada pela sabedoria de indígenas, quilombolas e ribeirinhos, a valorização de comunidades e povos tradicionais ainda enfrenta a invisibilidade histórica e ameaças a seus territórios."
+  },
+  {
+    "id": "fuga-tangenciamento-02",
+    "topicId": "fuga-tangenciamento",
+    "difficulty": "facil",
+    "theme": "O impacto dos algoritmos das redes sociais no consumo juvenil",
+    "excerpt": "A televisão brasileira exerce grande influência sobre as famílias desde a década de 1950, transmitindo novelas e telejornais que moldam opiniões. Logo, a programação televisiva aberta precisa oferecer conteúdos mais educativos para o público.",
+    "prompt": "Qual é o erro cometido por essa introdução diante do tema sobre algoritmos das redes sociais e consumo juvenil?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tangenciamento leve, pois a televisão aberta também utiliza algoritmos personalizados de redes sociais.",
+        "wrongExplanation": "A televisão aberta tradicional não opera por algoritmos de redes sociais digitais; trata-se de outro veículo de comunicação."
+      },
+      {
+        "id": "b",
+        "text": "Uso de linguagem informal que impede a compreensão do argumento sobre juventude.",
+        "wrongExplanation": "O trecho é formal, mas não aborda nem juventude, nem consumo, nem redes sociais."
+      },
+      {
+        "id": "c",
+        "text": "Excesso de problematização sobre o consumo infantil de produtos digitais.",
+        "wrongExplanation": "O parágrafo sequer menciona consumo juvenil ou produtos digitais."
+      },
+      {
+        "id": "d",
+        "text": "Fuga ao tema, pois o texto concentra-se exclusivamente na televisão aberta, ignorando redes sociais, algoritmos e consumo juvenil."
+      },
+      {
+        "id": "e",
+        "text": "Repetição literal do enunciado do tema sem apresentar contextualização histórica.",
+        "wrongExplanation": "Pelo contrário, o texto traz contextualização histórica da TV, mas não toca no tema proposto."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "Quando o tema exige discutir algoritmos das redes sociais e consumo juvenil, escrever toda a introdução sobre novelas e programação da televisão aberta configura fuga ao tema proposto.",
+    "didacticTip": "Não confunda veículos de comunicação distintos na contextualização inicial: se o tema trata de redes sociais e algoritmos, foque diretamente no ambiente digital.",
+    "practicalExample": "Na era da hiperconectividade, os algoritmos das redes sociais direcionam anúncios conforme o comportamento dos usuários, intensificando o consumo impulsivo entre jovens brasileiros devido à exposição constante e à falta de educação midiática."
+  },
+  {
+    "id": "fuga-tangenciamento-03",
+    "topicId": "fuga-tangenciamento",
+    "difficulty": "facil",
+    "theme": "Invisibilidade do trabalho de cuidado realizado por mulheres no Brasil",
+    "excerpt": "A conquista do direito ao voto pelas mulheres brasileiras em 1932 representou um avanço histórico na luta pela cidadania feminina. Hoje, a presença de mulheres na política e em cargos de chefia ainda é menor que a dos homens, revelando desigualdade de gênero.",
+    "prompt": "Por que essa introdução apresenta tangenciamento em relação ao tema 'Invisibilidade do trabalho de cuidado realizado por mulheres no Brasil'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque afirma falsamente que as mulheres conquistaram o voto apenas no século XXI.",
+        "wrongExplanation": "A referência ao voto feminino em 1932 está historicamente correta; o erro é de recorte temático."
+      },
+      {
+        "id": "b",
+        "text": "Porque nega a existência de desigualdade de gênero na sociedade brasileira atual.",
+        "wrongExplanation": "O parágrafo reconhece a desigualdade de gênero na política e em cargos de chefia, mas não aborda o trabalho de cuidado."
+      },
+      {
+        "id": "c",
+        "text": "Porque mistura questões jurídicas com linguagem literária incompatível com o gênero.",
+        "wrongExplanation": "Não há linguagem literária no trecho; a linguagem é dissertativa, porém desviada do núcleo temático."
+      },
+      {
+        "id": "d",
+        "text": "Porque não menciona o Brasil como espaço geográfico da discussão.",
+        "wrongExplanation": "A expressão 'mulheres brasileiras' situa o texto no Brasil."
+      },
+      {
+        "id": "e",
+        "text": "Porque aborda apenas a desigualdade de gênero na política e em chefias, deixando de fora o foco específico no trabalho de cuidado e sua invisibilidade."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "Tangenciar é falar sobre o assunto amplo ('desigualdade de gênero') sem atingir o recorte exigido ('invisibilidade do trabalho de cuidado' doméstico, materno ou com idosos e pessoas enfermas).",
+    "didacticTip": "Identifique o núcleo específico do tema (aqui, 'trabalho de cuidado' e 'invisibilidade') e assegure que ele seja o protagonista da tese, não apenas um tema vizinho.",
+    "practicalExample": "Apesar da relevância social das tarefas domésticas e de assistência a crianças e idosos, a invisibilidade do trabalho de cuidado realizado majoritariamente por mulheres no Brasil persiste pela naturalização de papéis de gênero e pela falta de políticas de apoio."
+  },
+  {
+    "id": "fuga-tangenciamento-04",
+    "topicId": "fuga-tangenciamento",
+    "difficulty": "facil",
+    "theme": "Desafios para o enfrentamento da evasão escolar na educação de jovens e adultos",
+    "prompt": "Qual das introduções abaixo atende INTEGRALMENTE ao tema proposto, sem fuga nem tangenciamento?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Embora a Constituição de 1988 garanta a educação como direito universal, a evasão na Educação de Jovens e Adultos (EJA) ainda é elevada no Brasil, reflexo das longas jornadas de trabalho e da inadequação curricular ao perfil desse público."
+      },
+      {
+        "id": "b",
+        "text": "O acesso à creche infantil é um desafio urgente nas periferias brasileiras, pois muitas crianças aguardam vaga na educação básica devido à escassez de investimentos municipais.",
+        "wrongExplanation": "Fala de creches e educação infantil, fugindo completamente do público específico da Educação de Jovens e Adultos."
+      },
+      {
+        "id": "c",
+        "text": "A escola pública brasileira enfrenta dificuldades financeiras há décadas, o que prejudica a qualidade do ensino em todo o país e exige maior valorização salarial dos profissionais.",
+        "wrongExplanation": "Trata da educação pública de forma genérica, sem mencionar a evasão escolar nem a Educação de Jovens e Adultos."
+      },
+      {
+        "id": "d",
+        "text": "O uso excessivo de celulares por crianças e adolescentes nas escolas tem reduzido a concentração nas aulas, tornando necessário limitar o uso de telas durante o período letivo.",
+        "wrongExplanation": "Aborda uso de celulares por adolescentes no ensino regular, sem relação com evasão na EJA."
+      },
+      {
+        "id": "e",
+        "text": "A entrada no ensino superior brasileiro ainda é desigual entre estudantes de escolas públicas e privadas, visto que a concorrência nos vestibulares favorece quem possui maior renda familiar.",
+        "wrongExplanation": "Desvia para o ingresso no ensino superior e vestibulares, ignorando o recorte da EJA."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A introdução correta contempla todos os elementos do tema: educação como direito, evasão escolar, Educação de Jovens e Adultos (EJA), recorte brasileiro e tese clara sobre os obstáculos enfrentados por esse público.",
+    "didacticTip": "Antes de finalizar a introdução, faça uma checagem rápida: seu parágrafo responde ao tema exato da prova ou apenas a um assunto parecido?",
+    "practicalExample": "Embora a Constituição assegure educação ao longo da vida, a evasão na Educação de Jovens e Adultos no Brasil persiste diante da incompatibilidade entre horários laborais exaustivos e metodologias escolares pouco flexíveis."
+  },
+  {
+    "id": "fuga-tangenciamento-05",
+    "topicId": "fuga-tangenciamento",
+    "difficulty": "facil",
+    "theme": "O papel das bibliotecas comunitárias na democratização da leitura no Brasil",
+    "excerpt": "A literatura brasileira conta com autores consagrados, como Machado de Assis e Clarice Lispector, cujas obras retratam conflitos humanos profundos. Assim, estudar os clássicos literários na escola é essencial para melhorar a interpretação de textos dos alunos.",
+    "prompt": "O que caracteriza o desvio temático observado nesse parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Erro de informação literária ao citar Machado de Assis como autor brasileiro.",
+        "wrongExplanation": "Machado de Assis e Clarice Lispector são de fato grandes autores da literatura brasileira; o erro está no desvio do tema."
+      },
+      {
+        "id": "b",
+        "text": "Tangenciamento do tema, pois o texto trata da importância escolar dos clássicos literários sem abordar as bibliotecas comunitárias nem a democratização da leitura."
+      },
+      {
+        "id": "c",
+        "text": "Inadequação vocabular por usar termos informais na análise da literatura nacional.",
+        "wrongExplanation": "A linguagem empregada no excerto é formal e correta."
+      },
+      {
+        "id": "d",
+        "text": "Excesso de enfoque exclusivo nas bibliotecas comunitárias da região Norte do país.",
+        "wrongExplanation": "O parágrafo não menciona bibliotecas comunitárias em nenhuma região."
+      },
+      {
+        "id": "e",
+        "text": "Posicionamento contrário à leitura de obras clássicas por estudantes brasileiros.",
+        "wrongExplanation": "O texto defende o estudo dos clássicos literários; o problema é ignorar o papel das bibliotecas comunitárias."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "O tema pede uma análise sobre bibliotecas comunitárias e democratização da leitura. Falar apenas sobre a utilidade dos clássicos nas escolas toca de raspão o universo dos livros, mas ignora os dois eixos centrais da proposta.",
+    "didacticTip": "Fique atento a termos específicos de políticas ou espaços sociais no tema (como 'bibliotecas comunitárias'): eles não podem desaparecer da introdução.",
+    "practicalExample": "Em um país marcado pela desigualdade de acesso a bens culturais, as bibliotecas comunitárias assumem papel estratégico na democratização da leitura no Brasil, embora ainda enfrentem falta de financiamento e de reconhecimento institucional."
+  },
+  {
+    "id": "fuga-tangenciamento-06",
+    "topicId": "fuga-tangenciamento",
+    "difficulty": "intermediario",
+    "theme": "Desafios para garantir a segurança alimentar nas periferias urbanas brasileiras",
+    "excerpt": "O Brasil consolidou-se nas últimas décadas como grande potência agroexportadora mundial, abastecendo diversos mercados internacionais com soja, milho e carne. Contudo, o desmatamento ilegal associado à expansão agrícola ameaça biomas nacionais como a Amazônia e o Cerrado.",
+    "prompt": "Por que essa introdução configura fuga ou tangenciamento extremo em relação ao tema proposto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque menciona produtos agrícolas que não fazem parte da pauta exportadora do Brasil.",
+        "wrongExplanation": "Soja, milho e carne são de fato produtos exportados pelo Brasil; o problema é a mudança de eixo temático."
+      },
+      {
+        "id": "b",
+        "text": "Porque emprega primeira pessoa do plural em todo o desenvolvimento do parágrafo.",
+        "wrongExplanation": "O trecho está totalmente redigido em terceira pessoa."
+      },
+      {
+        "id": "c",
+        "text": "Porque redireciona o debate da segurança alimentar nas periferias urbanas para a questão ambiental do desmatamento nos biomas."
+      },
+      {
+        "id": "d",
+        "text": "Porque apresenta uma tese excessivamente longa sobre o preço dos alimentos nas feiras livres.",
+        "wrongExplanation": "Não há nenhuma referência ao preço de alimentos nas feiras livres ou nas periferias urbanas."
+      },
+      {
+        "id": "e",
+        "text": "Porque utiliza um conectivo adversativo ('Contudo') entre frases que defendem a mesma ideia.",
+        "wrongExplanation": "'Contudo' contrapõe adequadamente a potência exportadora ao impacto ambiental; o erro é temático, não coesivo."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Embora parta da produção de alimentos, a segunda frase desvia o foco para o desmatamento na Amazônia e no Cerrado, abandonando completamente a 'segurança alimentar' e as 'periferias urbanas brasileiras'.",
+    "didacticTip": "Ao fazer a transição da contextualização para a tese, certifique-se de que o segundo período não puxe o texto para um problema paralelo diferente do tema.",
+    "practicalExample": "Embora o Brasil figure entre os maiores produtores mundiais de alimentos, a insegurança alimentar nas periferias urbanas permanece crítica, reflexo da desigualdade de renda e da precariedade de políticas locais de abastecimento."
+  },
+  {
+    "id": "fuga-tangenciamento-07",
+    "topicId": "fuga-tangenciamento",
+    "difficulty": "intermediario",
+    "theme": "A persistência do estigma contra pessoas em situação de rua no Brasil",
+    "excerpt": "O déficit habitacional nas metrópoles brasileiras cresceu diante da especulação imobiliária e do alto custo dos aluguéis. Assim, construir mais conjuntos habitacionais populares é a principal maneira de ampliar o número de imóveis disponíveis nas cidades.",
+    "prompt": "Qual recorte nuclear do tema foi negligenciado nessa introdução, gerando tangenciamento?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A referência ao contexto urbano brasileiro e aos altos custos dos aluguéis.",
+        "wrongExplanation": "Metrópoles brasileiras e custo dos aluguéis foram citados explicitamente."
+      },
+      {
+        "id": "b",
+        "text": "A menção à questão da moradia nas grandes cidades do país.",
+        "wrongExplanation": "O déficit habitacional e os conjuntos habitacionais tratam exatamente de moradia."
+      },
+      {
+        "id": "c",
+        "text": "A utilização de linguagem formal adequada ao texto dissertativo.",
+        "wrongExplanation": "O trecho apresenta registro formal adequado; a deficiência está no recorte do tema."
+      },
+      {
+        "id": "d",
+        "text": "O foco no estigma social e no preconceito enfrentados pelas pessoas em situação de rua."
+      },
+      {
+        "id": "e",
+        "text": "A presença de conectivo conclusivo ligando a contextualização ao encerramento.",
+        "wrongExplanation": "O conectivo conclusivo 'Assim' está presente na abertura da segunda frase."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "O tema não pede apenas soluções para o déficit habitacional, mas uma discussão sobre 'o estigma contra pessoas em situação de rua'. Falar só de construção de imóveis ignora o preconceito, a invisibilização e a violência simbólica contra essa população.",
+    "didacticTip": "Em temas que destacam 'estigma', 'preconceito' ou 'invisibilidade', trate a dimensão social e simbólica do preconceito na tese, não apenas aspectos materiais.",
+    "practicalExample": "Embora a Constituição assegure a dignidade da pessoa humana, a população em situação de rua no Brasil enfrenta profundo estigma social, alimentado pela criminalização da pobreza e pela omissão do poder público."
+  },
+  {
+    "id": "fuga-tangenciamento-08",
+    "topicId": "fuga-tangenciamento",
+    "difficulty": "intermediario",
+    "theme": "Os impactos da automedicação na saúde pública brasileira",
+    "excerpt": "O Sistema Único de Saúde (SUS) representa uma conquista histórica para a população brasileira, garantindo atendimento gratuito em postos e hospitais. Entretanto, a falta de médicos especialistas em regiões afastadas dificulta a marcação de exames e consultas pela população.",
+    "prompt": "Avaliando a relação entre esse parágrafo e o tema 'Os impactos da automedicação na saúde pública brasileira', conclui-se que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "O parágrafo aborda integralmente o tema, pois todo problema do SUS equivale à automedicação.",
+        "wrongExplanation": "Dificuldade de agendar exames é uma falha estrutural do atendimento, mas sem menção à automedicação o tema central fica ausente."
+      },
+      {
+        "id": "b",
+        "text": "O texto traz um dado incorreto ao afirmar que o SUS oferece atendimento gratuito.",
+        "wrongExplanation": "O SUS oferece atendimento público e gratuito; o erro aqui não é factual, mas de recorte temático."
+      },
+      {
+        "id": "c",
+        "text": "A introdução comete excesso de informalidade ao mencionar postos e hospitais públicos.",
+        "wrongExplanation": "Os termos utilizados são adequados e formais."
+      },
+      {
+        "id": "d",
+        "text": "O trecho é inválido apenas por não citar o ano de criação do Sistema Único de Saúde.",
+        "wrongExplanation": "Não é obrigatório informar a data de criação do SUS; o problema real é o não enfrentamento da automedicação."
+      },
+      {
+        "id": "e",
+        "text": "O parágrafo tangencia o tema ao permanecer apenas nos problemas estruturais do SUS sem conectar esse cenário à prática da automedicação e seus riscos."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "Embora a demora no atendimento público possa ser uma das causas da automedicação, o parágrafo para antes de citar o consumo de remédios sem prescrição, deixando o tema central de fora da tese.",
+    "didacticTip": "Se você contextualizar um problema estrutural mais amplo (como falhas no atendimento médico), faça a ponte explícita até a palavra-chave do tema na mesma introdução.",
+    "practicalExample": "Embora o SUS assegure acesso universal à saúde, a morosidade no atendimento e a venda facilitada de fármacos estimulam a automedicação no Brasil, prática que agrava intoxicações e oculta doenças graves."
+  },
+  {
+    "id": "fuga-tangenciamento-09",
+    "topicId": "fuga-tangenciamento",
+    "difficulty": "intermediario",
+    "theme": "Desafios para a preservação do patrimônio linguístico das regiões brasileiras",
+    "excerpt": "A globalização difundiu o ensino da língua inglesa em escolas e cursos livres por todo o Brasil, facilitando viagens internacionais e negócios corporativos. Logo, aprender inglês é indispensável para conquistar melhores vagas no mercado de trabalho globalizado.",
+    "prompt": "Qual problema temático compromete essa introdução diante da proposta sobre preservação do patrimônio linguístico das regiões brasileiras?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fuga ou tangenciamento grave, pois valoriza exclusivamente a aprendizagem do inglês corporativo sem tratar das expressões e falares regionais brasileiros."
+      },
+      {
+        "id": "b",
+        "text": "Excesso de regionalismos e gírias brasileiras que dificultam a leitura formal.",
+        "wrongExplanation": "Não há regionalismos nem gírias no trecho; o texto é formal e focado no ensino de língua estrangeira."
+      },
+      {
+        "id": "c",
+        "text": "Defesa de que o idioma inglês deve ser banido das escolas públicas brasileiras.",
+        "wrongExplanation": "O trecho defende exatamente o contrário: que aprender inglês é indispensável."
+      },
+      {
+        "id": "d",
+        "text": "Ausência de um conectivo conclusivo para iniciar a segunda frase do parágrafo.",
+        "wrongExplanation": "O conectivo conclusivo 'Logo' inicia corretamente o segundo período."
+      },
+      {
+        "id": "e",
+        "text": "Repetição mecânica do termo 'patrimônio linguístico' em todas as orações do texto.",
+        "wrongExplanation": "A expressão 'patrimônio linguístico' sequer aparece no parágrafo apresentado."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A proposta exige discutir a preservação do patrimônio linguístico das regiões brasileiras (variedades regionais, léxico local, línguas originárias e tradicionais). Defender o valor do inglês no mercado de trabalho foge do recorte proposto.",
+    "didacticTip": "Cuidado para não transformar um tema sobre identidade cultural nacional em um discurso genérico sobre competitividade ou mercado de trabalho.",
+    "practicalExample": "Embora as variedades regionais do português e as línguas tradicionais componham o patrimônio cultural do Brasil, a padronização midiática e o preconceito linguístico ameaçam a preservação dessas expressões identitárias."
+  },
+  {
+    "id": "fuga-tangenciamento-10",
+    "topicId": "fuga-tangenciamento",
+    "difficulty": "intermediario",
+    "theme": "A importância da educação midiática no combate às notícias falsas entre jovens",
+    "excerpt": "Na sociedade contemporânea, a circulação de notícias falsas pela internet tornou-se frequente e pode influenciar opiniões políticas em períodos eleitorais. Dessa forma, criar leis rígidas contra plataformas digitais é o único caminho para punir quem cria mentiras online.",
+    "prompt": "Embora trate de notícias falsas, por que essa introdução apresenta tangenciamento parcial do tema proposto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque nega a existência de notícias falsas na internet brasileira atual.",
+        "wrongExplanation": "O texto afirma claramente que a circulação de notícias falsas é frequente."
+      },
+      {
+        "id": "b",
+        "text": "Porque ignora os dois recortes específicos do tema ('educação midiática' e 'entre jovens'), concentrando-se apenas em punição legal e eleições."
+      },
+      {
+        "id": "c",
+        "text": "Porque utiliza gírias da internet incompatíveis com a norma-padrão formal.",
+        "wrongExplanation": "A linguagem empregada no excerto segue o padrão culto formal."
+      },
+      {
+        "id": "d",
+        "text": "Porque substitui o tema das notícias falsas pela discussão sobre publicidade infantil na TV.",
+        "wrongExplanation": "Não há nenhuma menção à TV ou à publicidade infantil no trecho."
+      },
+      {
+        "id": "e",
+        "text": "Porque faz referência explícita a pesquisas estatísticas inexistentes no texto.",
+        "wrongExplanation": "O parágrafo não cita dados estatísticos nem números de pesquisa."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Temas com delimitadores específicos ('educação midiática' e 'entre jovens') exigem que esses elementos orientem a tese. Reduzir a discussão apenas a punições eleitorais contra plataformas deixa os eixos centrais fora do foco.",
+    "didacticTip": "Quando o tema trouxer um recurso ou público específico ('educação midiática', 'entre jovens'), não substitua esse recorte por um debate puramente punitivo ou genérico.",
+    "practicalExample": "Diante da velocidade com que conteúdos enganosos circulam nas redes digitais, a ausência de educação midiática nas escolas deixa os jovens brasileiros vulneráveis à desinformação, exigindo formação crítica para verificar fontes."
+  },
+  {
+    "id": "fuga-tangenciamento-11",
+    "topicId": "fuga-tangenciamento",
+    "difficulty": "intermediario",
+    "theme": "Desafios para a inclusão esportiva de mulheres no Brasil",
+    "excerpt": "O futebol masculino movimenta bilhões de reais e atrai multidões aos estádios brasileiros desde meados do século XX. Nesse sentido, a paixão nacional por esse esporte comprova como o Brasil revela grandes talentos reconhecidos mundialmente.",
+    "prompt": "Qual alternativa explica corretamente a falha de recorte dessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O texto erra ao dizer que o futebol masculino atrai público no Brasil.",
+        "wrongExplanation": "O futebol masculino de fato tem grande apelo popular no Brasil; a falha é ignorar a inclusão esportiva das mulheres."
+      },
+      {
+        "id": "b",
+        "text": "A introdução apresenta uma tese altamente crítica sobre o machismo nos clubes esportivos.",
+        "wrongExplanation": "Não há qualquer crítica ao machismo nem menção às atletas mulheres no trecho."
+      },
+      {
+        "id": "c",
+        "text": "O parágrafo fica preso ao sucesso do futebol masculino sem sequer mencionar as mulheres nem os entraves à sua inclusão no esporte."
+      },
+      {
+        "id": "d",
+        "text": "O trecho utiliza vocabulário agressivo contra os torcedores brasileiros.",
+        "wrongExplanation": "O tom do parágrafo é elogioso ao futebol, sem agressividade alguma."
+      },
+      {
+        "id": "e",
+        "text": "O autor antecipa medidas executivas para reformar os estádios municipais.",
+        "wrongExplanation": "Nenhuma medida prática ou reforma de estádios é mencionada no excerto."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Elogiar o sucesso do futebol masculino sem contrapô-lo à desigualdade enfrentada pelas mulheres no esporte resulta em fuga ou tangenciamento completo, já que o sujeito central do tema ('mulheres') e o problema ('inclusão esportiva') ficam ausentes.",
+    "didacticTip": "Se começar contextualizando um fenômeno dominante (como o prestígio do esporte masculino), use imediatamente um conectivo de contraste ('Contudo') para entrar no recorte exigido.",
+    "practicalExample": "Enquanto o esporte masculino concentra investimentos e visibilidade no Brasil, a inclusão esportiva de mulheres ainda enfrenta barreiras estruturais, sustentadas por estereótipos de gênero e pela escassez de patrocínio às modalidades femininas."
+  },
+  {
+    "id": "fuga-tangenciamento-12",
+    "topicId": "fuga-tangenciamento",
+    "difficulty": "dificil",
+    "theme": "A mercantilização da saúde mental nas redes sociais",
+    "excerpt": "No livro 'A Sociedade do Cansaço', o filósofo Byung-Chul Han aponta que o excesso de cobrança por desempenho gera exaustão psíquica nos indivíduos contemporâneos. Diante disso, o aumento de casos de depressão e ansiedade no mundo atual decorre das pressões profissionais e da falta de equilíbrio emocional da população.",
+    "prompt": "Por que essa introdução, apesar de citar um repertório filosófico pertinente, ainda tangencia o tema 'A mercantilização da saúde mental nas redes sociais'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque Byung-Chul Han não é autor da obra 'A Sociedade do Cansaço'.",
+        "wrongExplanation": "Byung-Chul Han é efetivamente o autor de 'A Sociedade do Cansaço'; o problema reside no recorte da tese."
+      },
+      {
+        "id": "b",
+        "text": "Porque emprega linguagem coloquial incompatível com a referência filosófica utilizada.",
+        "wrongExplanation": "O registro linguístico do parágrafo é formal e coerente."
+      },
+      {
+        "id": "c",
+        "text": "Porque restringe a análise apenas ao Brasil quando deveria falar do mundo inteiro.",
+        "wrongExplanation": "O parágrafo inclusive diz 'no mundo atual', mas o problema não é geográfico, e sim temático."
+      },
+      {
+        "id": "d",
+        "text": "Porque adapta o tema ao repertório decorado sobre desempenho e cansaço, omitindo os dois núcleos específicos da proposta: 'mercantilização' e 'redes sociais'."
+      },
+      {
+        "id": "e",
+        "text": "Porque nega que existam transtornos de ansiedade e depressão na contemporaneidade.",
+        "wrongExplanation": "O texto reconhece explicitamente o aumento dos casos de depressão e ansiedade."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "Esse é um erro clássico de repertório pré-fabricado: o estudante encaixa Byung-Chul Han falando de exaustão no trabalho e esquece de abordar como a saúde mental virou produto de venda ('mercantilização') e discurso lucrativo nas 'redes sociais'.",
+    "didacticTip": "Nunca force o tema para caber no seu repertório favorito; faça o movimento inverso e adapte o repertório exatamente às palavras-chave do enunciado.",
+    "practicalExample": "Embora o debate sobre bem-estar psíquico tenha ganhado espaço nas plataformas digitais, a mercantilização da saúde mental nas redes sociais transforma o sofrimento em produto comercial, mediante fórmulas simplistas vendidas por influenciadores sem respaldo técnico."
+  },
+  {
+    "id": "fuga-tangenciamento-13",
+    "topicId": "fuga-tangenciamento",
+    "difficulty": "dificil",
+    "theme": "Desafios para a proteção dos rios urbanos frente à ocupação irregular no Brasil",
+    "excerpt": "A água potável é um recurso finito indispensável à sobrevivência humana e à manutenção dos ecossistemas terrestres. Contudo, o desperdício doméstico causado por banhos demorados e lavagem de calçadas agrava a escassez hídrica nas residências brasileiras, exigindo maior economia cotidiana.",
+    "prompt": "Identifique o erro preciso de delimitação temática cometido nesse parágrafo:",
+    "options": [
+      {
+        "id": "a",
+        "text": "O texto afirma incorretamente que a água potável é um recurso limitado.",
+        "wrongExplanation": "Reconhecer a água potável como recurso finito está cientificamente correto; o erro está no desvio do foco urbano e ambiental."
+      },
+      {
+        "id": "b",
+        "text": "O trecho apresenta incoerência sintática ao usar a preposição 'frente a'.",
+        "wrongExplanation": "A locução 'frente a' sequer aparece no excerto do estudante."
+      },
+      {
+        "id": "c",
+        "text": "O parágrafo critica injustamente os rios urbanos ao considerá-los perigosos.",
+        "wrongExplanation": "Os rios urbanos nem chegam a ser mencionados no parágrafo."
+      },
+      {
+        "id": "d",
+        "text": "A introdução comete excesso de prolixidade por citar mais de cinco causas ambientais.",
+        "wrongExplanation": "O trecho menciona apenas duas práticas domésticas simples (banhos demorados e lavagem de calçadas)."
+      },
+      {
+        "id": "e",
+        "text": "O texto reduz a proteção dos rios urbanos diante da ocupação irregular a um debate sobre desperdício doméstico individual, tangenciando o tema."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "O tema exige analisar 'proteção dos rios urbanos' e 'ocupação irregular' (saneamento, assoreamento, especulação imobiliária, déficit habitacional em margens). Falar apenas de fechar a torneira ou evitar banhos longos tangencia a questão estrutural.",
+    "didacticTip": "Diferencie temas de consumo individual (desperdício doméstico) de temas de planejamento urbano e ambiental (rios urbanos e ocupação irregular) antes de redigir a introdução.",
+    "practicalExample": "Embora os cursos hídricos sejam essenciais ao equilíbrio ambiental das cidades, a proteção dos rios urbanos no Brasil ainda é comprometida pela ocupação irregular de suas margens, reflexo do déficit habitacional e da ausência de saneamento básico."
+  },
+  {
+    "id": "fuga-tangenciamento-14",
+    "topicId": "fuga-tangenciamento",
+    "difficulty": "dificil",
+    "theme": "O papel da ciência no combate às pandemias e à hesitação vacinal",
+    "prompt": "Leia as cinco introduções abaixo e assinale a ÚNICA que contempla integralmente todos os elementos do tema proposto (ciência, combate às pandemias e hesitação vacinal):",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ao longo da história, o desenvolvimento de vacinas consolidou o papel decisivo da ciência no controle de pandemias. Contudo, a hesitação vacinal ainda ameaça conquistas sanitárias no Brasil, impulsionada pela desinformação digital e pela fragilidade na comunicação pública."
+      },
+      {
+        "id": "b",
+        "text": "O investimento em universidades públicas brasileiras é fundamental para formar novos pesquisadores e garantir bolsas de estudo, evitando que jovens cientistas deixem o país em busca de melhores salários.",
+        "wrongExplanation": "Foca na fuga de cérebros e no financiamento universitário, sem abordar pandemias nem hesitação vacinal."
+      },
+      {
+        "id": "c",
+        "text": "Durante epidemias históricas, os hospitais públicos enfrentaram superlotação e falta de leitos de terapia intensiva, revelando a necessidade de ampliar a rede física de atendimento médico no Brasil.",
+        "wrongExplanation": "Trata da infraestrutura hospitalar em epidemias, mas omite o papel da ciência e o fenômeno da hesitação vacinal."
+      },
+      {
+        "id": "d",
+        "text": "As redes sociais mudaram a forma como notícias de saúde circulam atualmente, permitindo que conteúdos sem base técnica alcancem milhões de usuários todos os dias em todo o mundo.",
+        "wrongExplanation": "Fala genericamente de desinformação em saúde nas redes, sem especificar ciência, pandemias ou vacinação."
+      },
+      {
+        "id": "e",
+        "text": "A melhoria das condições de higiene básica e do acesso à água tratada reduziu a mortalidade infantil ao longo do século XX, demonstrando a importância das políticas sanitárias preventivas.",
+        "wrongExplanation": "Aborda saneamento e mortalidade infantil, fugindo do foco em ciência, pandemias e hesitação vacinal."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A introdução correta articula exatamente todos os componentes da proposta: o papel histórico da ciência no controle de pandemias por vacinas e os motivos da hesitação vacinal contemporânea.",
+    "didacticTip": "Em temas compostos por mais de um núcleo (como 'ciência', 'pandemias' e 'hesitação vacinal'), garanta que a conexão lógica entre todos eles apareça claramente já na introdução.",
+    "practicalExample": "O avanço científico viabilizou vacinas capazes de conter pandemias devastadoras, mas a crescente hesitação vacinal compromete a imunização coletiva no Brasil, alimentada pela desinformação e pela desconfiança institucional."
+  },
+  {
+    "id": "fuga-tangenciamento-15",
+    "topicId": "fuga-tangenciamento",
+    "difficulty": "dificil",
+    "theme": "Desafios para a democratização do acesso à Justiça no Brasil",
+    "excerpt": "Na Constituição Federal de 1988, o artigo 5º assegura que todos são iguais perante a lei. Entretanto, a superlotação dos presídios brasileiros e a violência policial nas periferias evidenciam falhas graves na segurança pública do país, tornando urgente reformar o sistema carcerário.",
+    "prompt": "Qual análise descreve com exatidão o desvio temático desse parágrafo diante do tema 'Desafios para a democratização do acesso à Justiça no Brasil'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O texto comete erro jurídico ao afirmar que o artigo 5º da Constituição trata da igualdade perante a lei.",
+        "wrongExplanation": "O artigo 5º da Constituição de 1988 trata exatamente da igualdade perante a lei; a falha é o deslizamento para o tema carcerário."
+      },
+      {
+        "id": "b",
+        "text": "O parágrafo desliza para a temática da segurança pública e do sistema prisional, deixando de abordar as barreiras econômicas, informacionais e geográficas que dificultam o acesso da população aos tribunais e à Defensoria Pública."
+      },
+      {
+        "id": "c",
+        "text": "O trecho é completamente adequado, pois sistema prisional e acesso à Justiça são expressões sinônimas na redação.",
+        "wrongExplanation": "Sistema carcerário e democratização do acesso à Justiça são recortes diferentes; tratá-los como sinônimos gera tangenciamento."
+      },
+      {
+        "id": "d",
+        "text": "O autor usa linguagem extremamente agressiva ao mencionar a Constituição de 1988.",
+        "wrongExplanation": "A linguagem é formal e respeitosa, sem agressividade; o defeito reside apenas na mudança do foco temático."
+      },
+      {
+        "id": "e",
+        "text": "A introdução erra por citar uma lei estrangeira sem relação com o ordenamento jurídico do Brasil.",
+        "wrongExplanation": "A Constituição Federal de 1988 é a norma máxima do ordenamento jurídico brasileiro."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Embora ambos os temas envolvam o universo jurídico, 'democratização do acesso à Justiça' refere-se à possibilidade real de o cidadão reivindicar direitos (custos processuais, falta de defensores públicos, desconhecimento jurídico), e não à crise carcerária.",
+    "didacticTip": "Leia palavras com sentido amplo (como 'Justiça') dentro da expressão completa do tema ('acesso à Justiça') para não escorregar para temas parecidos como violência urbana ou presídios.",
+    "practicalExample": "Embora o artigo 5º da Constituição de 1988 garanta a inafastabilidade do Judiciário, a democratização do acesso à Justiça no Brasil ainda enfrenta entraves graves, como a desigualdade socioeconômica e a insuficiência estrutural das defensorias públicas."
+  }
+]

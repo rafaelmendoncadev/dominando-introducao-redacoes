@@ -1,0 +1,571 @@
+[
+  {
+    "id": "introducoes-inadequadas-01",
+    "topicId": "introducoes-inadequadas",
+    "difficulty": "facil",
+    "theme": "A persistência do bullying no ambiente escolar brasileiro",
+    "excerpt": "Desde os tempos mais antigos da humanidade, o ser humano convive em sociedade e enfrenta conflitos de convivência. Hoje em dia, no Brasil, essa situação continua acontecendo de várias maneiras nas escolas e em outros espaços.",
+    "prompt": "Por que esse parágrafo é considerado uma introdução inadequada para o tema proposto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque utiliza clichê generalizante ('desde os tempos mais antigos'), não menciona o bullying e não apresenta tese."
+      },
+      {
+        "id": "b",
+        "text": "Porque apresenta uma citação filosófica muito complexa logo no início da primeira oração.",
+        "wrongExplanation": "Não há nenhuma citação filosófica no parágrafo; o texto recorre apenas a afirmações genéricas de senso comum."
+      },
+      {
+        "id": "c",
+        "text": "Porque emprega vocabulário agressivo e preconceituoso contra os estudantes envolvidos.",
+        "wrongExplanation": "O trecho não contém agressividade nem preconceito; sua falha está na generalidade vazia e na falta de delimitação temática."
+      },
+      {
+        "id": "d",
+        "text": "Porque antecipa detalhadamente leis específicas que ainda serão aprovadas no futuro.",
+        "wrongExplanation": "Nenhuma lei ou medida futura é citada no excerto apresentado."
+      },
+      {
+        "id": "e",
+        "text": "Porque adota o formato de carta pessoal ao dirigir-se diretamente ao diretor da escola.",
+        "wrongExplanation": "O parágrafo está redigido em terceira pessoa, sem vocativo ou interlocução típica de carta."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A introdução começa com uma fórmula desgastada ('desde os tempos mais antigos'), evita nomear o foco do tema (bullying escolar) e não assume qualquer tese que oriente a argumentação.",
+    "didacticTip": "Fuja de aberturas que servem para qualquer tema; apresente o recorte específico logo nas primeiras linhas e defina claramente seu ponto de vista.",
+    "practicalExample": "Embora a escola deva promover acolhimento e cidadania, a persistência do bullying no ambiente escolar brasileiro revela fragilidades na mediação de conflitos e na cultura de respeito mútuo."
+  },
+  {
+    "id": "introducoes-inadequadas-02",
+    "topicId": "introducoes-inadequadas",
+    "difficulty": "facil",
+    "theme": "A importância da doação de sangue no Brasil",
+    "excerpt": "Você sabia que uma única doação de sangue pode salvar várias vidas? Pare para pensar nisso! Vá até um hemocentro próximo da sua casa e ajude quem precisa hoje mesmo!",
+    "prompt": "Qual erro de adequação ao gênero dissertativo-argumentativo torna essa introdução imprópria?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A presença de termos técnicos da hematologia difíceis para o leitor comum.",
+        "wrongExplanation": "O único termo ligado à área é 'hemocentro', palavra comum e plenamente compreensível."
+      },
+      {
+        "id": "b",
+        "text": "O uso de diálogo direto com o leitor e verbos no imperativo, característicos de campanha publicitária e não de dissertação."
+      },
+      {
+        "id": "c",
+        "text": "A defesa de uma ideia contrária à doação voluntária de sangue nos hospitais públicos.",
+        "wrongExplanation": "O texto incentiva a doação de sangue; o problema não é o conteúdo favorável, mas a forma apelativa inadequada ao gênero."
+      },
+      {
+        "id": "d",
+        "text": "A extensão excessiva do parágrafo, que ultrapassa dez períodos seguidos sem pausa.",
+        "wrongExplanation": "O parágrafo é curto, composto por apenas três frases breves, sendo o tom injuntivo o seu defeito principal."
+      },
+      {
+        "id": "e",
+        "text": "A repetição exagerada do conceito de cidadania logo na segunda oração do trecho.",
+        "wrongExplanation": "A palavra 'cidadania' sequer aparece no excerto apresentado."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "O gênero dissertativo-argumentativo exige análise crítica impessoal em terceira pessoa. Perguntas ao leitor ('Você sabia?') e comandos imperativos ('Pare', 'Vá', 'ajude') pertencem ao discurso publicitário ou panfletário.",
+    "didacticTip": "Nunca dê ordens ao leitor nem faça perguntas promocionais na introdução; analise o fenômeno social de modo objetivo e impessoal.",
+    "practicalExample": "Apesar dos avanços da medicina transfusional, os estoques dos hemocentros brasileiros frequentemente operam abaixo do ideal, em razão da desinformação e da baixa adesão à doação regular."
+  },
+  {
+    "id": "introducoes-inadequadas-03",
+    "topicId": "introducoes-inadequadas",
+    "difficulty": "facil",
+    "theme": "Desafios para combater o trabalho infantil no Brasil",
+    "excerpt": "No ano passado, vi uma criança vendendo balas no semáforo perto de casa e fiquei muito triste com aquela cena. Depois contei para minha mãe e decidimos pesquisar sobre leis trabalhistas na internet.",
+    "prompt": "Por que esse trecho não funciona como introdução de uma redação dissertativo-argumentativa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque apresenta excesso de dados históricos sobre a Revolução Industrial europeia.",
+        "wrongExplanation": "Não há nenhuma menção histórica ou europeia no parágrafo apresentado."
+      },
+      {
+        "id": "b",
+        "text": "Porque ignora completamente a existência de crianças em situação de trabalho.",
+        "wrongExplanation": "O relato trata exatamente de uma criança trabalhando no semáforo, mas em gênero textual inadequado."
+      },
+      {
+        "id": "c",
+        "text": "Porque adota estrutura narrativa em primeira pessoa com relato pessoal, em vez de apresentar contextualização e tese dissertativa."
+      },
+      {
+        "id": "d",
+        "text": "Porque faz acusações ofensivas contra as famílias em situação de pobreza.",
+        "wrongExplanation": "O trecho expressa tristeza diante da cena observada, sem ofender ou atacar as famílias."
+      },
+      {
+        "id": "e",
+        "text": "Porque emprega vocabulário jurídico excessivamente técnico ao citar leis trabalhistas.",
+        "wrongExplanation": "O texto apenas menciona 'pesquisar sobre leis trabalhistas', sem termos jurídicos especializados."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Redações dissertativo-argumentativas não devem começar com relatos autobiográficos ou narrativas pessoais ('vi uma criança', 'contei para minha mãe'). É preciso problematizar o tema em plano coletivo e formular uma tese.",
+    "didacticTip": "Transforme vivências pessoais em observação social ampla: em vez de contar o que você viu, problematize a realidade coletiva do país.",
+    "practicalExample": "Embora o Estatuto da Criança e do Adolescente proíba o trabalho precoce, milhares de jovens brasileiros ainda são submetidos à informalidade nas ruas, reflexo da vulnerabilidade socioeconômica e da fiscalização insuficiente."
+  },
+  {
+    "id": "introducoes-inadequadas-04",
+    "topicId": "introducoes-inadequadas",
+    "difficulty": "facil",
+    "theme": "A democratização do acesso ao cinema no Brasil",
+    "excerpt": "O cinema surgiu no final do século XIX com os irmãos Lumière na França. No Brasil, as primeiras exibições ocorreram no Rio de Janeiro e, ao longo das décadas, grandes estúdios se consolidaram no país.",
+    "prompt": "Qual é a principal inadequação desse parágrafo introdutório diante de uma proposta argumentativa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O uso de linguagem coloquial incompatível com a norma-padrão da língua portuguesa.",
+        "wrongExplanation": "A linguagem empregada é formal e correta; o problema está na falta de caráter argumentativo."
+      },
+      {
+        "id": "b",
+        "text": "A presença de informações falsas sobre a origem mundial do cinema francês.",
+        "wrongExplanation": "Os irmãos Lumière de fato protagonizaram o surgimento do cinema no final do século XIX; a falha é estrutural."
+      },
+      {
+        "id": "c",
+        "text": "A escolha de um tema completamente diferente da cultura cinematográfica.",
+        "wrongExplanation": "O parágrafo aborda o cinema, porém sem problematizar o acesso democrático a ele."
+      },
+      {
+        "id": "d",
+        "text": "O caráter puramente expositivo e histórico, sem problematizar a desigualdade de acesso nem apresentar tese."
+      },
+      {
+        "id": "e",
+        "text": "A inclusão de opiniões agressivas contra os donos de grandes estúdios nacionais.",
+        "wrongExplanation": "Não há nenhuma crítica agressiva no trecho; há apenas relato histórico neutro."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "A introdução apenas narra fatos históricos sobre a origem do cinema, funcionando como resumo enciclopédico. Sem problematização do recorte ('democratização do acesso') e sem tese, não há projeto argumentativo.",
+    "didacticTip": "Ao usar um dado histórico na abertura, conecte-o imediatamente ao problema atual do tema e encerre o parágrafo com uma tese clara.",
+    "practicalExample": "Desde as primeiras exibições no final do século XIX, o cinema consolidou-se como relevante expressão cultural. Contudo, no Brasil, o acesso às salas de exibição permanece restrito pela concentração geográfica e pelos altos custos dos ingressos."
+  },
+  {
+    "id": "introducoes-inadequadas-05",
+    "topicId": "introducoes-inadequadas",
+    "difficulty": "facil",
+    "theme": "Os desafios do combate à intolerância religiosa no Brasil",
+    "excerpt": "Na minha opinião, pessoas intolerantes são ignorantes que não têm respeito nenhum e deveriam ser presas imediatamente, porque ninguém merece aguentar esse tipo de gente atrasada na sociedade.",
+    "prompt": "Qual falha grave torna essa introdução inaceitável em um exame dissertativo-argumentativo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A falta de uso de conectivos de tempo para situar o início da história das religiões.",
+        "wrongExplanation": "Uma introdução não precisa obrigatoriamente de conectivo temporal; o problema central é a postura agressiva e informal."
+      },
+      {
+        "id": "b",
+        "text": "A ausência de referência ao comportamento de intolerantes dentro do texto.",
+        "wrongExplanation": "O parágrafo refere-se diretamente às pessoas intolerantes, mas de maneira ofensiva e não argumentativa."
+      },
+      {
+        "id": "c",
+        "text": "A presença de elogios excessivos às tradições religiosas de matriz africana.",
+        "wrongExplanation": "O texto não faz elogios nem menciona tradições religiosas específicas."
+      },
+      {
+        "id": "d",
+        "text": "A construção de um período longo demais com muitas orações subordinadas complexas.",
+        "wrongExplanation": "A estrutura sintática é simples e direta; o defeito reside no tom panfletário e na falta de análise."
+      },
+      {
+        "id": "e",
+        "text": "O tom ofensivo, panfletário e subjetivo ('na minha opinião', 'esse tipo de gente atrasada'), sem análise racional nem tese estruturada."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "O texto dissertativo-argumentativo demanda equilíbrio crítico, respeito aos direitos humanos e análise das raízes sociais do problema. Rótulos ofensivos ('ignorantes', 'gente atrasada') e opinião pessoal desqualificam a introdução.",
+    "didacticTip": "Substitua ataques emocionais e rótulos por uma análise objetiva das causas históricas, culturais ou institucionais do preconceito.",
+    "practicalExample": "Embora a Constituição Federal de 1988 assegure a liberdade de crença, a persistência da intolerância religiosa no Brasil evidencia a herança de preconceitos históricos e a insuficiência de ações educativas."
+  },
+  {
+    "id": "introducoes-inadequadas-06",
+    "topicId": "introducoes-inadequadas",
+    "difficulty": "intermediario",
+    "theme": "O impacto das apostas esportivas digitais na economia familiar",
+    "excerpt": "O filósofo Zygmunt Bauman desenvolveu o conceito de modernidade líquida para explicar a fluidez das relações humanas contemporâneas. No Brasil, cresce a preocupação com o endividamento causado por apostas digitais, exigindo debates sérios.",
+    "prompt": "Qual é o principal defeito estrutural dessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O repertório sociocultural é apresentado de forma isolada, sem articulação lógica com o endividamento por apostas digitais, além de terminar com tese vaga."
+      },
+      {
+        "id": "b",
+        "text": "O conceito de modernidade líquida é atribuído ao autor errado, pois foi criado por Aristóteles.",
+        "wrongExplanation": "A atribuição de 'modernidade líquida' a Zygmunt Bauman está correta; o erro está na falta de vínculo argumentativo com o tema."
+      },
+      {
+        "id": "c",
+        "text": "A palavra 'endividamento' não pertence ao vocabulário formal da língua portuguesa.",
+        "wrongExplanation": "'Endividamento' é um substantivo plenamente adequado ao padrão culto da língua."
+      },
+      {
+        "id": "d",
+        "text": "O parágrafo ignora o recorte geográfico brasileiro ao falar apenas de outros países.",
+        "wrongExplanation": "A segunda frase cita explicitamente 'No Brasil', atendendo ao recorte espacial."
+      },
+      {
+        "id": "e",
+        "text": "O trecho apresenta excesso de perguntas retóricas que impedem a definição do ponto de vista.",
+        "wrongExplanation": "Não há nenhuma pergunta retórica no excerto apresentado."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "Mencionar Zygmunt Bauman e logo em seguida saltar para apostas digitais sem explicar como a fluidez ou o imediatismo da modernidade líquida se relacionam ao vício em apostas torna o repertório meramente decorativo. Além disso, 'exigindo debates sérios' é tese genérica.",
+    "didacticTip": "Todo repertório na introdução precisa de ponte explicativa: mostre explicitamente como o conceito citado ajuda a compreender a causa do problema atual.",
+    "practicalExample": "Sob a ótica de Zygmunt Bauman, a busca por gratificações imediatas marca a contemporaneidade. Essa lógica contribui para a expansão das apostas digitais no Brasil, cujo apelo por ganho rápido intensifica o endividamento familiar."
+  },
+  {
+    "id": "introducoes-inadequadas-07",
+    "topicId": "introducoes-inadequadas",
+    "difficulty": "intermediario",
+    "theme": "Desafios da mobilidade de pessoas idosas nas cidades brasileiras",
+    "excerpt": "Para resolver a falta de acessibilidade para os idosos nas cidades, as prefeituras precisam reformar todas as calçadas, instalar elevadores nos terminais de ônibus e multar motoristas que não respeitam as vagas especiais.",
+    "prompt": "Por que esse parágrafo é inadequado como introdução de uma redação dissertativo-argumentativa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque defende que pessoas idosas não devem circular pelos espaços urbanos públicos.",
+        "wrongExplanation": "O trecho defende melhorias para a circulação de idosos; sua falha é estrutural no planejamento do texto."
+      },
+      {
+        "id": "b",
+        "text": "Porque antecipa medidas práticas de solução logo no início, omitindo a contextualização e a tese analítica do problema."
+      },
+      {
+        "id": "c",
+        "text": "Porque apresenta vocabulário excessivamente abstrato que oculta o tema da mobilidade.",
+        "wrongExplanation": "As palavras usadas ('calçadas', 'terminais de ônibus', 'vagas especiais') são bastante concretas e ligadas à mobilidade."
+      },
+      {
+        "id": "d",
+        "text": "Porque utiliza primeira pessoa do singular para narrar uma experiência familiar.",
+        "wrongExplanation": "O parágrafo está em terceira pessoa e não traz narrativa autobiográfica."
+      },
+      {
+        "id": "e",
+        "text": "Porque recorre a um provérbio popular falso para fundamentar a crítica urbana.",
+        "wrongExplanation": "Não existe nenhum provérbio popular ou citação no trecho apresentado."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A função da introdução é contextualizar o tema e apresentar a tese que será defendida, não listar imediatamente um pacote de providências executivas como 'reformar calçadas' e 'multar motoristas'.",
+    "didacticTip": "Guarde as soluções detalhadas para o encerramento do texto; na introdução, concentre-se em apresentar o problema e suas causas centrais.",
+    "practicalExample": "Embora a população idosa cresça de forma acelerada no Brasil, a infraestrutura urbana ainda negligencia suas necessidades de locomoção, reflexo do planejamento excludente e da baixa fiscalização da acessibilidade."
+  },
+  {
+    "id": "introducoes-inadequadas-08",
+    "topicId": "introducoes-inadequadas",
+    "difficulty": "intermediario",
+    "theme": "A invisibilidade dos transtornos de ansiedade entre estudantes",
+    "excerpt": "Os transtornos de ansiedade crescem entre os jovens. A escola cobra muito desempenho. As redes sociais geram comparação. Os pais nem sempre percebem os sinais. O tema merece atenção.",
+    "prompt": "Qual deficiência composicional compromete a qualidade desse parágrafo introdutório?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A presença de termos estrangeiros sem tradução ao longo de todas as cinco frases.",
+        "wrongExplanation": "Todas as palavras do trecho pertencem ao léxico corrente da língua portuguesa."
+      },
+      {
+        "id": "b",
+        "text": "A contradição entre mencionar a escola e mencionar as redes sociais no mesmo parágrafo.",
+        "wrongExplanation": "Pressão escolar e redes sociais são fatores perfeitamente compatíveis na explicação da ansiedade juvenil."
+      },
+      {
+        "id": "c",
+        "text": "A fragmentação em frases curtas e justapostas, sem conectivos que estabeleçam relação lógica entre contexto, causas e tese."
+      },
+      {
+        "id": "d",
+        "text": "O exagero na utilização de metáforas literárias que confundem o leitor sobre o assunto.",
+        "wrongExplanation": "O texto não emprega metáforas; sua linguagem é literal e excessivamente telegráfica."
+      },
+      {
+        "id": "e",
+        "text": "A escolha de um problema restrito apenas a países europeus e distante do Brasil.",
+        "wrongExplanation": "O trecho não restringe o fenômeno à Europa, embora também deixe de explicitar o recorte brasileiro."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Cinco frases isoladas sem operadores argumentativos criam efeito de lista telegráfica, impedindo a progressão fluida entre contextualização e tese e culminando em um fechamento vago ('O tema merece atenção').",
+    "didacticTip": "Articule as frases da introdução com conectivos de contraste, causa e conclusão para construir um parágrafo coeso e progressivo.",
+    "practicalExample": "No Brasil, o aumento dos transtornos de ansiedade entre estudantes revela um cenário preocupante. Esse quadro decorre tanto da pressão excessiva por desempenho acadêmico quanto da cultura de comparação estimulada pelas redes sociais."
+  },
+  {
+    "id": "introducoes-inadequadas-09",
+    "topicId": "introducoes-inadequadas",
+    "difficulty": "intermediario",
+    "theme": "Desafios para a preservação das línguas indígenas no Brasil",
+    "excerpt": "Conforme visto nos textos de apoio, o Brasil possui centenas de línguas indígenas ameaçadas de extinção e muitos jovens deixam de aprendê-las nas cidades. Assim, é muito importante preservar essas línguas para manter nossa cultura viva.",
+    "prompt": "Por que essa introdução tende a ser penalizada na avaliação de autoria e projeto de texto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque nega a diversidade cultural do território brasileiro ao afirmar que existem muitas línguas.",
+        "wrongExplanation": "Afirmar a existência de muitas línguas indígenas reconhece a diversidade cultural, não a nega."
+      },
+      {
+        "id": "b",
+        "text": "Porque emprega vocabulário ofensivo ao se referir aos jovens que vivem em áreas urbanas.",
+        "wrongExplanation": "Não há nenhuma ofensa contra os jovens no trecho apresentado."
+      },
+      {
+        "id": "c",
+        "text": "Porque utiliza um conectivo adversativo incorreto para iniciar a segunda frase.",
+        "wrongExplanation": "O conectivo 'Assim' tem valor conclusivo, não adversativo, e está gramaticalmente adequado na transição."
+      },
+      {
+        "id": "d",
+        "text": "Porque faz referência explícita aos textos motivadores ('Conforme visto nos textos de apoio'), revelando dependência da coletânea e tese superficial."
+      },
+      {
+        "id": "e",
+        "text": "Porque aborda exclusivamente a língua portuguesa oficial sem citar línguas indígenas.",
+        "wrongExplanation": "O texto menciona diretamente as línguas indígenas ameaçadas de extinção."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "A redação deve ser um texto autônomo e autoral. Citar expressamente os 'textos de apoio' demonstra falta de repertório próprio e baixa autonomia argumentativa, além de concluir com uma tese rasa ('é muito importante preservar').",
+    "didacticTip": "Nunca mencione 'segundo os textos motivadores' ou 'como mostra a coletânea'; mobilize conhecimento próprio de mundo para contextualizar o tema.",
+    "practicalExample": "Embora a Constituição de 1988 reconheça o patrimônio cultural dos povos originários, o risco de desaparecimento de dezenas de línguas indígenas no Brasil reflete o apagamento histórico e a carência de políticas educacionais bilíngues."
+  },
+  {
+    "id": "introducoes-inadequadas-10",
+    "topicId": "introducoes-inadequadas",
+    "difficulty": "intermediario",
+    "theme": "O estigma associado às doenças mentais na sociedade brasileira",
+    "excerpt": "Muitas pessoas acham que depressão é frescura e outras sabem que é uma doença séria que precisa de tratamento médico. Desse modo, existem opiniões diferentes sobre esse assunto no Brasil atual.",
+    "prompt": "Qual é a principal falha argumentativa desse parágrafo introdutório?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A utilização de linguagem excessivamente técnica da psiquiatria clínica.",
+        "wrongExplanation": "O trecho usa termos populares como 'frescura', bem distantes da linguagem médica especializada."
+      },
+      {
+        "id": "b",
+        "text": "A ausência de menção ao Brasil como espaço geográfico do debate proposto.",
+        "wrongExplanation": "A expressão 'no Brasil atual' aparece explicitamente ao final do segundo período."
+      },
+      {
+        "id": "c",
+        "text": "A confusão entre o tema da saúde mental e o tema da economia financeira.",
+        "wrongExplanation": "Não há nenhuma referência à economia ou às finanças no excerto."
+      },
+      {
+        "id": "d",
+        "text": "A repetição excessiva de datas históricas sobre a criação dos hospitais públicos.",
+        "wrongExplanation": "Nenhuma data histórica ou instituição hospitalar é mencionada no texto."
+      },
+      {
+        "id": "e",
+        "text": "A postura neutra e indecisa que apenas constata opiniões divergentes sem assumir tese nem usar registro formal ('frescura')."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "Além de empregar termo informal ('frescura'), o parágrafo limita-se a dizer que 'existem opiniões diferentes', evitando posicionar-se criticamente diante do estigma que dificulta o cuidado em saúde mental.",
+    "didacticTip": "Na introdução, não fique 'em cima do muro' dizendo que há opiniões diferentes; assuma uma tese clara que aponte por que o problema persiste.",
+    "practicalExample": "Apesar do avanço científico sobre a saúde psíquica, o estigma em torno das doenças mentais ainda silencia pacientes no Brasil, efeito da desinformação social e da precarização do atendimento público."
+  },
+  {
+    "id": "introducoes-inadequadas-11",
+    "topicId": "introducoes-inadequadas",
+    "difficulty": "intermediario",
+    "theme": "Desafios da reciclagem de lixo eletrônico no Brasil",
+    "excerpt": "A Constituição Federal de 1988, em seu artigo 225, garante a todos o direito ao meio ambiente ecologicamente equilibrado. Entretanto, o Brasil enfrenta problemas terríveis em diversas áreas ambientais, o que torna fundamental discutir os impactos da poluição moderna.",
+    "prompt": "Identifique por que essa introdução é considerada inadequada em relação à delimitação do tema proposto:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Embora inicie com repertório válido, a segunda frase permanece genérica ('problemas terríveis', 'poluição moderna') e não introduz o lixo eletrônico nem delimita tese."
+      },
+      {
+        "id": "b",
+        "text": "O artigo 225 da Constituição Federal de 1988 trata exclusivamente de direitos trabalhistas, não ambientais.",
+        "wrongExplanation": "O artigo 225 da Constituição de 1988 trata efetivamente do direito ao meio ambiente ecologicamente equilibrado; o erro está na falta de recorte."
+      },
+      {
+        "id": "c",
+        "text": "O conectivo 'Entretanto' não pode iniciar uma frase após ponto final na língua portuguesa.",
+        "wrongExplanation": "Conjunções adversativas como 'Entretanto' podem perfeitamente iniciar um novo período após ponto final."
+      },
+      {
+        "id": "d",
+        "text": "A introdução proíbe o uso de referências constitucionais em temas ligados à tecnologia.",
+        "wrongExplanation": "Referências constitucionais são bem-vindas em qualquer tema, desde que vinculadas ao recorte específico."
+      },
+      {
+        "id": "e",
+        "text": "O parágrafo está escrito na forma de versos rimados incompatíveis com a prosa dissertativa.",
+        "wrongExplanation": "O excerto está redigido em prosa contínua, sem qualquer estrutura poética."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A introdução funciona como modelo 'coringa': serve para desmatamento, queimadas, água ou lixo, pois não menciona o recorte específico ('reciclagem de lixo eletrônico') nem define os motivos da sua persistência.",
+    "didacticTip": "Mesmo ao usar uma abertura constitucional clássica, inclua todas as palavras-chave do tema na problematização e delimite uma tese específica.",
+    "practicalExample": "Embora o artigo 225 da Constituição de 1988 assegure o direito ao meio ambiente equilibrado, a baixa taxa de reciclagem de lixo eletrônico no Brasil compromete essa garantia, devido à insuficiência de pontos de coleta e à falta de educação ambiental."
+  },
+  {
+    "id": "introducoes-inadequadas-12",
+    "topicId": "introducoes-inadequadas",
+    "difficulty": "dificil",
+    "theme": "O combate ao etarismo no mercado de trabalho brasileiro",
+    "prompt": "Leia as cinco introduções abaixo sobre o etarismo profissional. Assinale aquela que é INADEQUADA por apresentar contradição interna de posicionamento:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Embora a população brasileira esteja envelhecendo, o mercado corporativo ainda marginaliza trabalhadores mais velhos. Esse cenário resulta de estereótipos sobre adaptação tecnológica e da ausência de políticas de requalificação.",
+        "wrongExplanation": "Esse parágrafo é plenamente coerente: apresenta contraste bem construído e tese com duas causas consistentes."
+      },
+      {
+        "id": "b",
+        "text": "O preconceito contra trabalhadores mais velhos é uma injustiça social que precisa ser eliminada, pois impede a inclusão produtiva; contudo, é compreensível que empresas prefiram jovens porque idosos realmente não acompanham mais o ritmo atual."
+      },
+      {
+        "id": "c",
+        "text": "O etarismo no ambiente laboral contraria o princípio constitucional da igualdade de oportunidades. No Brasil, profissionais acima de cinquenta anos enfrentam barreiras injustas de contratação, sustentadas pelo culto excessivo à juventude e pela rigidez empresarial.",
+        "wrongExplanation": "A introdução articula direito constitucional, delimitação do problema e tese coerente sem contradições."
+      },
+      {
+        "id": "d",
+        "text": "A valorização exclusiva da juventude nas seleções de emprego agrava a exclusão de profissionais experientes no Brasil. Tal prática consolida o etarismo corporativo, alimentado pela desinformação sobre o potencial produtivo da maturidade.",
+        "wrongExplanation": "O texto mantém posicionamento firme contra o etarismo e apresenta explicação clara para o fenômeno."
+      },
+      {
+        "id": "e",
+        "text": "Com o aumento da expectativa de vida, a permanência de cidadãos maduros no trabalho tornou-se essencial. Entretanto, o etarismo ainda limita esse direito, evidenciando preconceitos etários e lacunas na proteção trabalhista.",
+        "wrongExplanation": "A progressão entre transição demográfica, problema e tese está coerente e bem articulada."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "Essa introdução é inadequada porque afirma inicialmente que o preconceito etário é uma 'injustiça social', mas logo depois valida o próprio estereótipo discriminatório ('idosos realmente não acompanham mais o ritmo atual'), destruindo a coerência da tese.",
+    "didacticTip": "Verifique se a segunda metade da sua introdução não reforça justamente o preconceito ou estereótipo que você afirmou combater na primeira frase.",
+    "practicalExample": "Com o aumento da expectativa de vida no Brasil, torna-se urgente combater o etarismo nas contratações, visto que a exclusão de profissionais maduros decorre de estigmas infundados sobre produtividade e da falta de incentivo à atualização contínua."
+  },
+  {
+    "id": "introducoes-inadequadas-13",
+    "topicId": "introducoes-inadequadas",
+    "difficulty": "dificil",
+    "theme": "Desafios para a segurança viária e redução de acidentes de trânsito",
+    "excerpt": "A segurança no trânsito é um tema essencial na sociedade contemporânea, pois os carros trazem conforto, mas também acidentes. Diante disso, o número de mortes nas vias brasileiras continua alto por causa da imprudência, da falta de sinalização, do excesso de velocidade, da embriaguez ao volante, da má conservação das estradas e da impunidade judicial.",
+    "prompt": "Qual problema de planejamento textual compromete a eficácia dessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A total ausência de menção às causas dos acidentes nas vias brasileiras.",
+        "wrongExplanation": "Pelo contrário, o texto lista seis causas diferentes em sequência no mesmo período."
+      },
+      {
+        "id": "b",
+        "text": "O uso de gírias regionais na descrição dos veículos automotores.",
+        "wrongExplanation": "Não há gírias regionais no trecho; a falha está na sobrecarga de tópicos apresentados como tese."
+      },
+      {
+        "id": "c",
+        "text": "A enumeração excessiva de seis causas distintas na tese, tornando inviável aprofundar todas com consistência no restante da redação."
+      },
+      {
+        "id": "d",
+        "text": "A inclusão de estatísticas inventadas sobre a produção mundial de automóveis.",
+        "wrongExplanation": "O excerto não apresenta números ou estatísticas inventadas."
+      },
+      {
+        "id": "e",
+        "text": "O abandono completo da terceira pessoa em favor de um diálogo informal.",
+        "wrongExplanation": "Todo o parágrafo está construído em terceira pessoa impessoal."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Uma introdução eficiente deve selecionar dois eixos argumentativos claros (ou uma síntese articuladora) para sustentar a tese. Listar seis fatores desconexos ('imprudência, sinalização, velocidade, embriaguez, estradas, impunidade') dispersa o projeto de texto.",
+    "didacticTip": "Limite a tese da introdução a dois eixos bem definidos ou a uma causa ampla articulada em dois desdobramentos, garantindo profundidade analítica.",
+    "practicalExample": "Embora a legislação de trânsito brasileira estabeleça regras rígidas, o elevado índice de acidentes nas vias do país persiste devido à cultura de imprudência individual e à insuficiência de fiscalização efetiva."
+  },
+  {
+    "id": "introducoes-inadequadas-14",
+    "topicId": "introducoes-inadequadas",
+    "difficulty": "dificil",
+    "theme": "A proteção à privacidade infantil diante da exposição em redes sociais",
+    "excerpt": "Hoje em dia, muitas famílias publicam fotos e vídeos dos filhos pequenos na internet diariamente. Afinal, quem nunca compartilhou um momento fofo de uma criança? Porém, será que isso traz riscos no futuro? É sobre esses dois lados da moeda que vamos conversar.",
+    "prompt": "Assinale a alternativa que aponta corretamente TODOS os problemas que inviabilizam esse parágrafo como introdução dissertativa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Falta de pontuação adequada nas perguntas e presença de referência constitucional fora de contexto.",
+        "wrongExplanation": "As perguntas estão pontuadas corretamente com interrogação e não há nenhuma referência constitucional no texto."
+      },
+      {
+        "id": "b",
+        "text": "Excessiva extensão dos períodos e uso de jargão jurídico incompreensível para o ensino médio.",
+        "wrongExplanation": "Os períodos são curtos e a linguagem é informal ('momento fofo'), sem jargão jurídico."
+      },
+      {
+        "id": "c",
+        "text": "Fuga total ao assunto da infância e utilização de estatísticas falsas sobre plataformas digitais.",
+        "wrongExplanation": "O texto menciona famílias, filhos pequenos e redes sociais, sem apresentar estatísticas falsas."
+      },
+      {
+        "id": "d",
+        "text": "Coloquialismo ('hoje em dia', 'momento fofo', 'vamos conversar'), uso de perguntas retóricas sem resposta e ausência de tese definida ('dois lados da moeda')."
+      },
+      {
+        "id": "e",
+        "text": "Tom autoritário contra os pais e antecipação detalhada de punições criminais.",
+        "wrongExplanation": "O trecho é informal e indeciso ('dois lados da moeda'), não autoritário nem punitivo."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "O parágrafo acumula marcas de informalidade ('momento fofo', 'vamos conversar'), substitui a afirmação argumentativa por perguntas soltas e encerra de maneira indecisa ('dois lados da moeda'), sem tese.",
+    "didacticTip": "Substitua perguntas retóricas por afirmações críticas em terceira pessoa e deixe claro, ao final da introdução, qual problema será defendido.",
+    "practicalExample": "Embora a partilha de registros familiares nas redes sociais pareça inofensiva, a superexposição infantil nesse ambiente ameaça a privacidade e a segurança de crianças, impulsionada pela desinformação dos responsáveis e pela lógica de monetização digital."
+  },
+  {
+    "id": "introducoes-inadequadas-15",
+    "topicId": "introducoes-inadequadas",
+    "difficulty": "dificil",
+    "theme": "Desafios da inserção de ex-egressos do sistema prisional na sociedade",
+    "excerpt": "Segundo a Declaração Universal dos Direitos Humanos de 1948, todos nascem livres e iguais em dignidade. Portanto, se os governos aplicassem a lei corretamente, não haveria mais preconceito contra quem saiu da prisão, resolvendo definitivamente essa questão em pouco tempo.",
+    "prompt": "Qual avaliação crítica explica melhor por que a conclusão dessa introdução é inadequada?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O parágrafo não menciona em nenhum momento pessoas que deixaram o sistema prisional.",
+        "wrongExplanation": "A expressão 'quem saiu da prisão' refere-se diretamente aos egressos do sistema prisional."
+      },
+      {
+        "id": "b",
+        "text": "A Declaração Universal dos Direitos Humanos não foi promulgada em 1948, tornando o dado histórico incorreto.",
+        "wrongExplanation": "A Declaração Universal dos Direitos Humanos foi de fato proclamada em 1948 pela ONU; a falha está no raciocínio simplista da tese."
+      },
+      {
+        "id": "c",
+        "text": "O uso do conectivo 'Portanto' impede que a segunda frase se relacione com a primeira no parágrafo.",
+        "wrongExplanation": "'Portanto' estabelece relação conclusiva entre as frases; o defeito não é o conectivo, mas o conteúdo simplista da inferência."
+      },
+      {
+        "id": "d",
+        "text": "A introdução proíbe citar documentos internacionais em temas nacionais brasileiros.",
+        "wrongExplanation": "Documentos internacionais como a DUDH de 1948 são repertórios legítimos quando bem articulados ao contexto brasileiro."
+      },
+      {
+        "id": "e",
+        "text": "O trecho recorre a um simplismo irrealista ao reduzir um problema histórico complexo a uma solução mágica ('resolvendo definitivamente em pouco tempo'), sem analisar causas como estigma social e falta de reinserção."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "Prometer que apenas aplicar a lei resolveria 'definitivamente em pouco tempo' um problema estrutural revela ingenuidade argumentativa. Falta contextualizar a realidade brasileira e formular uma tese analítica sobre estigma e reinserção.",
+    "didacticTip": "Evite soluções simplistas ou promessas absolutas ('acabaria para sempre') na introdução; analise os obstáculos concretos que mantêm o problema ativo.",
+    "practicalExample": "Embora a Declaração Universal dos Direitos Humanos de 1948 assegure dignidade a todos os indivíduos, a reinserção de egressos do sistema prisional no Brasil ainda esbarra no estigma social e na escassez de políticas de qualificação profissional."
+  }
+]

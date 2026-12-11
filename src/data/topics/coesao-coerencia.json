@@ -1,0 +1,632 @@
+[
+  {
+    "id": "coesao-coerencia-01",
+    "topicId": "coesao-coerencia",
+    "difficulty": "facil",
+    "theme": "Violência nas escolas brasileiras",
+    "excerpt": "A escola deve ser um espaço de acolhimento e aprendizagem para crianças e adolescentes. Entretanto, episódios de violência no ambiente escolar têm crescido no Brasil, revelando a necessidade de analisar os fatores emocionais e institucionais ligados a esse fenômeno.",
+    "prompt": "Qual expressão garante a coesão referencial ao retomar 'episódios de violência no ambiente escolar' no final do parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "'esse fenômeno'"
+      },
+      {
+        "id": "b",
+        "text": "'A escola'"
+      ,
+        "wrongExplanation": "'A escola' inicia o primeiro período apresentando o espaço ideal, e não retoma os episódios de violência citados depois."
+      },
+      {
+        "id": "c",
+        "text": "'Entretanto'"
+      ,
+        "wrongExplanation": "'Entretanto' estabelece coesão sequencial de oposição entre frases, e não coesão referencial por retomada de termo."
+      },
+      {
+        "id": "d",
+        "text": "'no Brasil'"
+      ,
+        "wrongExplanation": "'no Brasil' é um adjunto adverbial de lugar que delimita o espaço geográfico, sem retomar um termo anterior."
+      },
+      {
+        "id": "e",
+        "text": "'crianças e adolescentes'"
+      ,
+        "wrongExplanation": "Essa expressão nomeia o público estudantil pela primeira vez na abertura, sem função de retomada anafórica."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A expressão 'esse fenômeno' realiza retomada anafórica com pronome demonstrativo + hiperônimo, evitando repetir a expressão 'violência no ambiente escolar' no mesmo parágrafo.",
+    "didacticTip": "Retome o problema central com demonstrativos ('esse fenômeno', 'essa prática', 'tal realidade') para evitar repetições cansativas.",
+    "practicalExample": "A propagação de discursos hostis no ambiente escolar preocupa famílias e educadores. Esse fenômeno demanda atenção às relações interpessoais e ao suporte psicológico nas instituições."
+  },
+  {
+    "id": "coesao-coerencia-02",
+    "topicId": "coesao-coerencia",
+    "difficulty": "facil",
+    "theme": "Descarte inadequado de resíduos sólidos",
+    "excerpt": "(Trecho de redação estudantil) O lixo urbano é um problema sério nas cidades. O lixo urbano aumenta cada vez mais porque as pessoas produzem muito lixo urbano, e o lixo urbano entope bueiros quando chove.",
+    "prompt": "Qual problema de coesão lexical prejudica diretamente a fluidez desse parágrafo introdutório?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uso de vocabulário técnico excessivamente complexo para leitores do ensino médio."
+      ,
+        "wrongExplanation": "O trecho utiliza palavras simples e cotidianas; a falha está na repetição insistente do mesmo termo."
+      },
+      {
+        "id": "b",
+        "text": "Repetição excessiva da expressão 'lixo urbano' sem uso de sinônimos ou pronomes retomadores."
+      },
+      {
+        "id": "c",
+        "text": "Contradição lógica entre afirmar que há muito lixo e dizer que ele entope bueiros."
+      ,
+        "wrongExplanation": "A relação entre excesso de lixo e entupimento de bueiros é coerente; o defeito reside na repetição lexical."
+      },
+      {
+        "id": "d",
+        "text": "Ausência total de pontuação final separando os períodos do parágrafo."
+      ,
+        "wrongExplanation": "Há dois períodos separados corretamente por ponto final; o problema é a falta de variação lexical."
+      },
+      {
+        "id": "e",
+        "text": "Emprego de citações históricas que não se relacionam com o contexto urbano atual."
+      ,
+        "wrongExplanation": "O trecho não contém nenhuma citação histórica nem referência ao passado."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A expressão 'lixo urbano' aparece quatro vezes em apenas duas frases, tornando o texto truncado e pobre. Substituições como 'resíduos sólidos', 'esses rejeitos' e 'tal material' resolveriam o problema.",
+    "didacticTip": "Releia sua introdução procurando palavras repetidas da proposta temática e substitua-as por sinônimos ou expressões equivalentes.",
+    "practicalExample": "O acúmulo de lixo urbano agrava desafios ambientais nas metrópoles. O crescimento desse volume de resíduos compromete a drenagem pluvial e sobrecarrega os aterros sanitários."
+  },
+  {
+    "id": "coesao-coerencia-03",
+    "topicId": "coesao-coerencia",
+    "difficulty": "facil",
+    "theme": "Valorização da agricultura familiar no Brasil",
+    "excerpt": "(Trecho de redação estudantil) A agricultura familiar é responsável por grande parte dos alimentos que chegam à mesa dos brasileiros. Por isso, esse modelo produtivo não tem importância econômica nem merece políticas de incentivo no país.",
+    "prompt": "Qual falha grave compromete a coerência interna dessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O emprego incorreto de vírgula após a locução conclusiva 'Por isso'."
+      ,
+        "wrongExplanation": "A vírgula após 'Por isso' no início da frase está gramaticalmente correta; a falha está na contradição de sentido."
+      },
+      {
+        "id": "b",
+        "text": "A falta de concordância verbal entre 'agricultura familiar' e o verbo 'é'."
+      ,
+        "wrongExplanation": "O sujeito singular concorda perfeitamente com o verbo 'é' no singular."
+      },
+      {
+        "id": "c",
+        "text": "A contradição lógica entre reconhecer sua importância alimentar e concluir que não tem relevância."
+      },
+      {
+        "id": "d",
+        "text": "A substituição de 'agricultura familiar' pela expressão coesiva 'esse modelo produtivo'."
+      ,
+        "wrongExplanation": "A retomada por 'esse modelo produtivo' é coesiva; o erro está na conclusão oposta à premissa inicial."
+      },
+      {
+        "id": "e",
+        "text": "O uso de um tema rural em uma redação sobre a sociedade brasileira."
+      ,
+        "wrongExplanation": "Temas ligados ao campo e à segurança alimentar são totalmente legítimos e relevantes no contexto brasileiro."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "A primeira frase afirma o papel essencial da agricultura familiar no abastecimento alimentar, mas a segunda conclui ('Por isso') que ela não tem importância, criando uma autocontradição direta.",
+    "didacticTip": "Verifique se a tese no final da introdução confirma logicamente os argumentos ou dados apresentados na abertura.",
+    "practicalExample": "A agricultura familiar abastece grande parte das mesas brasileiras. Por isso, a escassez de crédito acessível e de assistência técnica a esses produtores ameaça a segurança alimentar do país."
+  },
+  {
+    "id": "coesao-coerencia-04",
+    "topicId": "coesao-coerencia",
+    "difficulty": "facil",
+    "theme": "Importância da vacinação infantil",
+    "excerpt": "As campanhas de vacinação erradicaram ou controlaram doenças graves no Brasil ao longo das últimas décadas. ______, a queda recente na cobertura vacinal infantil preocupa especialistas por reabrir espaço para enfermidades preveníveis.",
+    "prompt": "Qual forma garante a coerência entre a primeira e a segunda frase ao preencher a lacuna?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Como prova desse sucesso atual"
+      ,
+        "wrongExplanation": "A queda na cobertura vacinal e o retorno de doenças preveníveis não comprovam sucesso, mas sim um alerta preocupante."
+      },
+      {
+        "id": "b",
+        "text": "Em decorrência desse avanço constante"
+      ,
+        "wrongExplanation": "O avanço passado na erradicação não é a causa da queda recente na cobertura vacinal infantil."
+      },
+      {
+        "id": "c",
+        "text": "Por conta dessa melhora definitiva"
+      ,
+        "wrongExplanation": "Se o texto diz que o quadro reabre espaço para doenças, não houve melhora definitiva."
+      },
+      {
+        "id": "d",
+        "text": "Na contramão desse histórico positivo"
+      },
+      {
+        "id": "e",
+        "text": "Seguindo exatamente essa conquista"
+      ,
+        "wrongExplanation": "A queda vacinal vai no sentido oposto à conquista histórica, tornando essa expressão incoerente."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "'Na contramão desse histórico positivo' combina coesão referencial ('desse histórico') com relação semântica coerente de oposição ao declínio atual das vacinações.",
+    "didacticTip": "Ao escolher expressões retomadoras com preposição ('na contramão de', 'em consonância com'), cheque se o sentido combina com a direção da frase seguinte.",
+    "practicalExample": "O Programa Nacional de Imunizações consolidou conquistas históricas na saúde pública. Na contramão desse legado, a desinformação tem reduzido a procura por vacinas infantis."
+  },
+  {
+    "id": "coesao-coerencia-05",
+    "topicId": "coesao-coerencia",
+    "difficulty": "facil",
+    "theme": "Leitura crítica e combate às notícias falsas",
+    "excerpt": "(Trecho de redação estudantil) A imprensa é fundamental para a democracia. Além disso, o futebol brasileiro conquistou muitos fãs no exterior. Portanto, combater as notícias falsas exige fortalecer a educação midiática nas escolas.",
+    "prompt": "Qual frase rompe a unidade temática e a coerência do parágrafo introdutório acima?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A primeira frase, porque cita a imprensa em um tema sobre informação."
+      ,
+        "wrongExplanation": "A função democrática da imprensa relaciona-se diretamente com o combate à desinformação."
+      },
+      {
+        "id": "b",
+        "text": "A terceira frase, porque propõe a educação midiática diante das notícias falsas."
+      ,
+        "wrongExplanation": "A terceira frase retorna ao foco central do tema, articulando educação midiática e notícias falsas."
+      },
+      {
+        "id": "c",
+        "text": "A referência ao ambiente escolar no encerramento da introdução."
+      ,
+        "wrongExplanation": "Delimitar a formação escolar em leitura crítica é pertinente e coerente com o combate às notícias falsas."
+      },
+      {
+        "id": "d",
+        "text": "A menção à democracia como contexto afetado pela desinformação."
+      ,
+        "wrongExplanation": "A relação entre informação confiável e democracia sustenta adequadamente a relevância do tema."
+      },
+      {
+        "id": "e",
+        "text": "A segunda frase, porque introduz o futebol no exterior sem qualquer nexo com notícias falsas."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "A segunda frase insere um assunto alheio ao tema (popularidade do futebol no exterior), quebrando a progressão temática e a unidade de sentido da introdução.",
+    "didacticTip": "Cada período da introdução deve preparar o próximo; elimine qualquer informação curiosa que não ajude a sustentar sua tese.",
+    "practicalExample": "A circulação de informações verificadas sustenta o debate democrático. Contudo, o avanço das notícias falsas nas redes sociais compromete escolhas coletivas e exige fortalecimento da educação midiática."
+  },
+  {
+    "id": "coesao-coerencia-06",
+    "topicId": "coesao-coerencia",
+    "difficulty": "intermediario",
+    "theme": "Acessibilidade nos transportes e espaços públicos",
+    "excerpt": "A Lei Brasileira de Inclusão estabelece o direito de pessoas com deficiência à acessibilidade urbana. Apesar disso, calçadas irregulares e ônibus sem adaptação ainda restringem a circulação autônoma desse grupo, evidenciando falhas na fiscalização e no planejamento das cidades.",
+    "prompt": "Na expressão 'desse grupo', qual recurso de coesão e concordância garante a clareza referencial do período?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O uso do pronome 'desse' em retomada anafórica associada ao substantivo coletivo 'grupo', referindo-se a 'pessoas com deficiência'."
+      },
+      {
+        "id": "b",
+        "text": "A referência direta aos motoristas de ônibus e fiscais mencionados na frase anterior."
+      ,
+        "wrongExplanation": "Motoristas de ônibus e fiscais não foram mencionados na primeira frase; o referente claro é 'pessoas com deficiência'."
+      },
+      {
+        "id": "c",
+        "text": "O emprego do demonstrativo 'este' para anunciar um grupo novo que ainda será citado depois."
+      ,
+        "wrongExplanation": "O texto usa 'desse' (de + esse) para retomar algo já citado antes, e não 'este' com valor catafórico."
+      },
+      {
+        "id": "d",
+        "text": "A repetição literal da palavra 'cidades' para ligar o início e o fim do parágrafo."
+      ,
+        "wrongExplanation": "A palavra 'cidades' aparece apenas uma vez no final do parágrafo e não explica a coesão de 'desse grupo'."
+      },
+      {
+        "id": "e",
+        "text": "A troca de um referente humano por um termo geográfico ligado às calçadas irregulares."
+      ,
+        "wrongExplanation": "'Grupo' refere-se às pessoas com deficiência, mantendo coerência humana na retomada de 'circulação autônoma'."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A combinação 'de + esse + grupo' retoma com precisão e sem ambiguidade o segmento 'pessoas com deficiência', evitando repetição literal e preservando a fluidez formal.",
+    "didacticTip": "Empregue 'esse / essa / isso' para retomar termos já citados no texto, reservando 'este / esta / isto' para o que ainda vai ser apresentado.",
+    "practicalExample": "Milhares de cidadãos com mobilidade reduzida dependem do transporte coletivo diariamente. No entanto, a falta de rampas e elevadores funcionais limita a autonomia desse público."
+  },
+  {
+    "id": "coesao-coerencia-07",
+    "topicId": "coesao-coerencia",
+    "difficulty": "intermediario",
+    "theme": "Impactos do excesso de trabalho na saúde mental",
+    "excerpt": "A cultura da hiperprodutividade tem valorizado jornadas prolongadas e disponibilidade constante por meios digitais. ______, esse ritmo extenuante intensifica casos de esgotamento profissional e compromete o equilíbrio entre trabalho e vida pessoal.",
+    "prompt": "Qual elemento coesivo completa a lacuna respeitando simultaneamente a progressão lógica e o uso correto do demonstrativo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Contudo, apesar de tal cultura"
+      ,
+        "wrongExplanation": "Há redundância entre 'Contudo' e 'apesar de', além de oposição indevida diante de uma consequência direta."
+      },
+      {
+        "id": "b",
+        "text": "Em decorrência disso"
+      },
+      {
+        "id": "c",
+        "text": "Para evitar isto"
+      ,
+        "wrongExplanation": "'Isto' costuma apontar para algo futuro, e 'para evitar' sugere finalidade positiva incompatível com o aumento do esgotamento."
+      },
+      {
+        "id": "d",
+        "text": "Em oposição a essa prática"
+      ,
+        "wrongExplanation": "O esgotamento profissional não se opõe à cultura da hiperprodutividade; ele é consequência direta dela."
+      },
+      {
+        "id": "e",
+        "text": "A fim de promover"
+      ,
+        "wrongExplanation": "Faltaria complemento verbal e haveria erro lógico ao indicar que o ritmo extenuante tem intenção de promover esgotamento."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "'Em decorrência disso' retoma o cenário de jornadas prolongadas e disponibilidade constante (com 'disso' = de + isso, valor anafórico) e o liga à consequência lógica do esgotamento.",
+    "didacticTip": "Expressões como 'em decorrência disso' ou 'diante desse cenário' unem conectivo lógico e pronome retomador em uma só ponte.",
+    "practicalExample": "A cobrança por respostas imediatas fora do expediente prolonga a jornada mental do trabalhador. Em decorrência disso, transtornos de ansiedade e esgotamento tornam-se cada vez mais frequentes."
+  },
+  {
+    "id": "coesao-coerencia-08",
+    "topicId": "coesao-coerencia",
+    "difficulty": "intermediario",
+    "theme": "Preservação das línguas e culturas indígenas",
+    "excerpt": "(Trecho de redação estudantil) A diversidade cultural indígena enriquece o patrimônio brasileiro, embora muitas línguas originárias enfrentem risco de desaparecimento. Essa valorização imediata garante que todas as comunidades já tenham materiais didáticos suficientes em suas escolas.",
+    "prompt": "Onde reside a incoerência desse parágrafo introdutório?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Na afirmação inicial de que a diversidade indígena enriquece o patrimônio cultural do país."
+      ,
+        "wrongExplanation": "Essa afirmação é verdadeira, coerente e valoriza corretamente a pluralidade cultural brasileira."
+      },
+      {
+        "id": "b",
+        "text": "No uso da conjunção 'embora' antes do verbo 'enfrentem' no presente do subjuntivo."
+      ,
+        "wrongExplanation": "A regência verbal de 'embora' com 'enfrentem' no subjuntivo está gramaticalmente impecável."
+      },
+      {
+        "id": "c",
+        "text": "Na retomada falsa por 'Essa valorização imediata', que contraria o risco de desaparecimento citado antes."
+      },
+      {
+        "id": "d",
+        "text": "Na referência às escolas comunitárias como espaços importantes para preservação linguística."
+      ,
+        "wrongExplanation": "As escolas indígenas têm papel legítimo na preservação linguística; o erro está na falsa premissa positiva de 'Essa valorização'."
+      },
+      {
+        "id": "e",
+        "text": "Na escolha de um tema cultural em vez de uma discussão exclusivamente econômica."
+      ,
+        "wrongExplanation": "Temas culturais e identitários são centrais na formação cidadã e plenamente adequados à dissertação."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "O primeiro período termina alertando para o risco de desaparecimento das línguas indígenas, mas o segundo usa 'Essa valorização imediata' como se o problema já estivesse superado, quebrando a coerência.",
+    "didacticTip": "Tenha atenção aos substantivos usados após 'Esse/Essa': eles precisam corresponder fielmente ao conteúdo da frase anterior.",
+    "practicalExample": "A pluralidade de línguas indígenas compõe a identidade nacional, embora muitas estejam ameaçadas de extinção. Esse risco de apagamento decorre da carência de políticas educacionais bilíngues contínuas."
+  },
+  {
+    "id": "coesao-coerencia-09",
+    "topicId": "coesao-coerencia",
+    "difficulty": "intermediario",
+    "theme": "Uso excessivo de telas na primeira infância",
+    "excerpt": "O contato precoce e prolongado de crianças pequenas com celulares e tablets tornou-se rotina em muitos lares. Esse hábito prejudica o desenvolvimento da linguagem e a qualidade do sono infantil, fatores que exigem reflexão sobre os limites do uso tecnológico na infância.",
+    "prompt": "Qual fator explica a boa coesão e progressão temática observada nesse trecho?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A troca abrupta de sujeito sem qualquer expressão que ligue os dois períodos do parágrafo."
+      ,
+        "wrongExplanation": "A expressão 'Esse hábito' liga diretamente os dois períodos ao retomar o contato precoce com telas."
+      },
+      {
+        "id": "b",
+        "text": "A repetição idêntica das palavras 'celulares e tablets' em todas as orações da segunda frase."
+      ,
+        "wrongExplanation": "O parágrafo não repete 'celulares e tablets'; ele utiliza 'Esse hábito' e 'uso tecnológico'."
+      },
+      {
+        "id": "c",
+        "text": "A inclusão de uma estatística inventada para dar aparência científica ao segundo período."
+      ,
+        "wrongExplanation": "Não há estatística no trecho; o autor apresenta consequências reconhecidas de forma conceitual e direta."
+      },
+      {
+        "id": "d",
+        "text": "O encadeamento fluido entre contexto ('Esse hábito'), efeitos negativos e encapsulamento final ('fatores que')."
+      },
+      {
+        "id": "e",
+        "text": "A ausência de qualquer posicionamento sobre os impactos das telas na infância."
+      ,
+        "wrongExplanation": "O posicionamento é claro ao apontar prejuízos à linguagem e ao sono e defender a necessidade de limites."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "O parágrafo progride de modo contínuo: apresenta o hábito cotidiano, retoma-o por 'Esse hábito' para apontar danos concretos e usa 'fatores que' para conduzir à tese crítica.",
+    "didacticTip": "Construa a introdução como uma corrente: cada frase pega um elo da anterior ('Esse hábito', 'fatores que') e avança um passo rumo à tese.",
+    "practicalExample": "A exposição intensa de bebês a telas digitais tem substituído brincadeiras interativas. Tal comportamento compromete estímulos cognitivos essenciais e demanda maior atenção familiar."
+  },
+  {
+    "id": "coesao-coerencia-10",
+    "topicId": "coesao-coerencia",
+    "difficulty": "intermediario",
+    "theme": "Segurança alimentar e agricultura urbana",
+    "excerpt": "(Trecho de redação estudantil) A falta de acesso regular a alimentos nutritivos afeta famílias de baixa renda nas periferias. Os moradores desses bairros enfrentam preços altos nos mercados. Eles poderiam melhorar com hortas comunitárias, mas elas muitas vezes não recebem apoio para existir, e eles acabam sem alternativas saudáveis.",
+    "prompt": "Qual falha de coesão referencial ocorre no último período desse trecho?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Falta de acentuação gráfica na palavra 'saudáveis'."
+      ,
+        "wrongExplanation": "A palavra 'saudáveis' está corretamente acentuada; o problema é a ambiguidade no uso sucessivo de pronomes pessoais."
+      },
+      {
+        "id": "b",
+        "text": "Uso de vocabulário erudito que dificulta o entendimento sobre hortas comunitárias."
+      ,
+        "wrongExplanation": "O vocabulário é simples; a dificuldade de leitura vem da sobrecarga e confusão entre pronomes."
+      },
+      {
+        "id": "c",
+        "text": "Inexistência de conexão temática entre alimentação nutritiva e preço dos alimentos."
+      ,
+        "wrongExplanation": "Preços altos e acesso a alimentos nutritivos têm ligação temática direta e coerente."
+      },
+      {
+        "id": "d",
+        "text": "Impossibilidade de mencionar moradores de periferias em uma introdução formal."
+      ,
+        "wrongExplanation": "Delimitar o público vulnerável é positivo e adequado ao gênero dissertativo."
+      },
+      {
+        "id": "e",
+        "text": "Alternância confusa entre os pronomes 'eles', 'elas' e 'eles', gerando ambiguidade sobre quem 'poderia melhorar'."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "O uso repetido de 'Eles' (podendo referir-se a moradores, preços ou bairros) seguido de 'elas' (hortas) e novamente 'eles' (moradores) cria ambiguidade e prejudica a clareza da introdução.",
+    "didacticTip": "Evite encadear vários pronomes como 'ele/eles/ela/elas' quando houver mais de um substantivo no mesmo gênero e número; prefira retomar com o substantivo ou sinônimo.",
+    "practicalExample": "A alta nos preços dos alimentos dificulta a nutrição adequada nas periferias. Nesse cenário, iniciativas de agricultura urbana poderiam ampliar a oferta saudável, mas carecem de incentivo público."
+  },
+  {
+    "id": "coesao-coerencia-11",
+    "topicId": "coesao-coerencia",
+    "difficulty": "intermediario",
+    "theme": "Preconceito contra pessoas com transtornos mentais",
+    "excerpt": "Embora os debates sobre saúde mental tenham ganhado visibilidade nos últimos anos, o estigma social em torno de transtornos psicológicos ainda silencia muitos brasileiros. Essa barreira cultural dificulta a busca por tratamento adequado e aprofunda o isolamento de quem sofre.",
+    "prompt": "Qual expressão substitui semanticamente 'o estigma social em torno de transtornos psicológicos' sem gerar perda de sentido?",
+    "options": [
+      {
+        "id": "a",
+        "text": "'Essa barreira cultural'"
+      },
+      {
+        "id": "b",
+        "text": "'os debates sobre saúde mental'"
+      ,
+        "wrongExplanation": "Essa expressão refere-se ao avanço da discussão pública, e não ao preconceito contra transtornos psicológicos."
+      },
+      {
+        "id": "c",
+        "text": "'nos últimos anos'"
+      ,
+        "wrongExplanation": "Trata-se de uma marcação temporal que não retoma o preconceito social citado depois."
+      },
+      {
+        "id": "d",
+        "text": "'tratamento adequado'"
+      ,
+        "wrongExplanation": "'Tratamento adequado' é um termo novo introduzido como aquilo que é dificultado pelo estigma."
+      },
+      {
+        "id": "e",
+        "text": "'muitos brasileiros'"
+      ,
+        "wrongExplanation": "'Muitos brasileiros' designa as pessoas silenciadas, e não o estigma cultural que as silencia."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "'Essa barreira cultural' funciona como metáfora coesiva precisa: interpreta o estigma como um obstáculo construído culturalmente e o posiciona como sujeito da frase seguinte.",
+    "didacticTip": "Renomear um conceito abstrato com uma expressão interpretativa ('essa barreira', 'tal preconceito') enriquece o vocabulário e reforça sua tese.",
+    "practicalExample": "O tabu sobre doenças psíquicas ainda inibe o pedido de ajuda médica. Tal obstáculo social atrasa diagnósticos e agrava quadros clínicos tratáveis."
+  },
+  {
+    "id": "coesao-coerencia-12",
+    "topicId": "coesao-coerencia",
+    "difficulty": "dificil",
+    "theme": "Envelhecimento populacional e previdência",
+    "excerpt": "(Trecho 1) O Brasil registra aumento expressivo na expectativa de vida nas últimas décadas. Esse avanço demográfico reflete melhorias sanitárias e médicas, mas impõe desafios urgentes às políticas públicas de cuidado e proteção à pessoa idosa.\n(Trecho 2) O Brasil registra aumento expressivo na expectativa de vida nas últimas décadas. Portanto, a juventude brasileira usa muitas redes sociais e enfrenta dificuldades no primeiro emprego.",
+    "prompt": "Por que o Trecho 1 apresenta progressão temática coerente enquanto o Trecho 2 falha na coerência?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque o Trecho 1 repete a expressão 'expectativa de vida', enquanto o Trecho 2 utiliza sinônimos variados."
+      ,
+        "wrongExplanation": "O Trecho 1 não repete 'expectativa de vida', usando 'Esse avanço demográfico', enquanto o Trecho 2 muda abruptamente de assunto."
+      },
+      {
+        "id": "b",
+        "text": "Porque o Trecho 1 mantém o foco temático articulando longevidade e políticas para idosos, já o Trecho 2 salta sem nexo para juventude."
+      },
+      {
+        "id": "c",
+        "text": "Porque o Trecho 2 usa corretamente 'Portanto' para provar que idosos vivem mais por causa das redes sociais."
+      ,
+        "wrongExplanation": "Não existe relação causal entre expectativa de vida e uso de redes sociais por jovens; por isso 'Portanto' cria uma falsa conclusão."
+      },
+      {
+        "id": "d",
+        "text": "Porque introduções dissertativas jamais podem mencionar dois grupos sociais diferentes no mesmo texto."
+      ,
+        "wrongExplanation": "É possível relacionar gerações diferentes quando há nexo lógico; no Trecho 2, falta qualquer ponte de sentido entre os dois períodos."
+      },
+      {
+        "id": "e",
+        "text": "Porque o Trecho 1 dispensa conectivos adversativos, mantendo todas as ideias em uma única direção."
+      ,
+        "wrongExplanation": "O Trecho 1 utiliza explicitamente o conector adversativo 'mas' para contrapor o avanço demográfico aos desafios urgentes."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A coerência textual exige continuidade de sentido: no Trecho 1, o segundo período retoma o dado demográfico e delimita os desafios do envelhecimento; no Trecho 2, há ruptura temática total sob um falso conectivo conclusivo.",
+    "didacticTip": "Antes de encerrar a introdução, confira se o assunto da última frase deriva naturalmente da primeira sem desvios bruscos.",
+    "practicalExample": "O envelhecimento acelerado da população brasileira evidencia avanços na saúde pública. Esse novo perfil demográfico, contudo, exige adaptação urgente da infraestrutura urbana e da rede de cuidados."
+  },
+  {
+    "id": "coesao-coerencia-13",
+    "topicId": "coesao-coerencia",
+    "difficulty": "dificil",
+    "theme": "Direitos autorais e inteligência artificial generativa",
+    "excerpt": "O desenvolvimento de sistemas capazes de gerar textos, imagens e músicas a partir de grandes bases de dados transformou a produção criativa contemporânea. ______",
+    "prompt": "Qual período dá continuidade coesa e coerente à abertura acima, utilizando corretamente o pronome relativo 'cujo(s)/cuja(s)' sem erro gramatical?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trata-se de uma inovação cujos os artistas têm criticado bastante por usar obras sem autorização."
+      ,
+        "wrongExplanation": "Na norma padrão, o pronome 'cujo/cujos' nunca pode ser seguido de artigo ('cujos os'); além disso, indica posse, não objeto direto."
+      },
+      {
+        "id": "b",
+        "text": "Essa tecnologia avançou rapidamente, cujo funcionamento depende de leis que ninguém nunca criou em nenhum país."
+      ,
+        "wrongExplanation": "Além de afirmação exagerada e falsa ('leis que ninguém nunca criou'), 'cujo' está ligado de forma frouxa a uma ideia absoluta."
+      },
+      {
+        "id": "c",
+        "text": "Essa tecnologia, cuja expansão acelerada ocorre muitas vezes sem remuneração aos autores originais, levanta impasses éticos e jurídicos sobre direitos autorais."
+      },
+      {
+        "id": "d",
+        "text": "Esse processo digital cujo traz grandes novidades artísticas dispensa qualquer regulamentação sobre propriedade intelectual."
+      ,
+        "wrongExplanation": "Não se usa 'cujo' antes de verbo ('cujo traz'); 'cujo' exige sempre um substantivo possuído logo após ele."
+      },
+      {
+        "id": "e",
+        "text": "Diante desse avanço, artistas cuja as obras foram copiadas perderam totalmente o interesse em criar arte humana."
+      ,
+        "wrongExplanation": "Há erro gramatical grave em 'cuja as obras' (o artigo 'as' é proibido após 'cuja' e falta concordância em 'cujas obras')."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Em 'cuja expansão acelerada', o pronome relativo feminino singular concorda corretamente com o substantivo seguinte ('expansão', sem artigo), estabelecendo posse ('expansão dessa tecnologia') com perfeita coerência temática.",
+    "didacticTip": "Lembre duas regras de ouro para 'cujo': nunca coloque artigo depois dele ('cujo o' é erro) e ligue sempre dois substantivos (possuidor + possuído).",
+    "practicalExample": "A inteligência artificial generativa, cujos modelos utilizam obras protegidas no treinamento, desafia os limites atuais da legislação de direitos autorais."
+  },
+  {
+    "id": "coesao-coerencia-14",
+    "topicId": "coesao-coerencia",
+    "difficulty": "dificil",
+    "theme": "Consumo de ultraprocessados e obesidade infantil",
+    "excerpt": "(Trecho de redação estudantil) A alimentação das crianças mudou muito hoje em dia porque os alimentos ultraprocessados estão em todo lugar. Isso é ruim porque faz mal, já que comer mal prejudica a saúde infantil na atualidade.",
+    "prompt": "Qual defeito de coerência e informatividade enfraquece a argumentação desse trecho introdutório?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Excesso de dados históricos sobre a indústria alimentícia do século XIX."
+      ,
+        "wrongExplanation": "O trecho não traz nenhum dado histórico; ele permanece no presente com afirmações circulares."
+      },
+      {
+        "id": "b",
+        "text": "Emprego de dois pontos e ponto e vírgula em excesso no interior de um único período."
+      ,
+        "wrongExplanation": "Não há dois pontos nem ponto e vírgula no trecho apresentado."
+      },
+      {
+        "id": "c",
+        "text": "Contradição direta ao defender que alimentos ultraprocessados melhoram a nutrição infantil."
+      ,
+        "wrongExplanation": "O trecho afirma que faz mal, e não que melhora a nutrição; o defeito é o raciocínio circular."
+      },
+      {
+        "id": "d",
+        "text": "Raciocínio tautológico e circular ('é ruim porque faz mal, já que comer mal prejudica'), sem progressão real de causas."
+      },
+      {
+        "id": "e",
+        "text": "Uso de estrangeirismos técnicos da nutrição que impedem o leitor de compreender o tema."
+      ,
+        "wrongExplanation": "Não há estrangeirismos nem termos técnicos difíceis no trecho; falta densidade argumentativa."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "A segunda frase gira em círculo repetindo a mesma ideia ('ruim' = 'faz mal' = 'comer mal prejudica') sem acrescentar informação nova nem explicar causas sociais como publicidade dirigida ou falta de acesso a alimentos in natura.",
+    "didacticTip": "Evite tautologias na introdução: em vez de dizer que um problema é ruim porque prejudica, indique suas causas concretas e efeitos específicos.",
+    "practicalExample": "A ampla oferta de ultraprocessados somada à publicidade infantil intensa transformou hábitos alimentares familiares. Como resultado, cresce a incidência de obesidade e deficiências nutricionais na infância."
+  },
+  {
+    "id": "coesao-coerencia-15",
+    "topicId": "coesao-coerencia",
+    "difficulty": "dificil",
+    "theme": "Preservação dos biomas brasileiros e desenvolvimento sustentável",
+    "excerpt": "O Brasil abriga biomas de importância ecológica global, como a Amazônia, o Cerrado e a Mata Atlântica. ______, a expansão desordenada de fronteiras produtivas e a fiscalização ambiental insuficiente ameaçam essa biodiversidade; ______, a conciliação entre preservação natural e economia sustentável representa um desafio urgente.",
+    "prompt": "Considerando coesão sequencial, retomada referencial e coerência argumentativa, qual par de expressões completa o parágrafo com maior precisão?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Logo / em oposição a essa ameaça"
+      ,
+        "wrongExplanation": "'Logo' sugere que abrigar biomas causa sua destruição, e 'em oposição' quebra o desfecho lógico sobre o desafio urgente."
+      },
+      {
+        "id": "b",
+        "text": "Ademais / entretanto"
+      ,
+        "wrongExplanation": "'Ademais' soma ideias de mesma orientação, falhando ao não contrastar a riqueza ecológica com sua destruição."
+      },
+      {
+        "id": "c",
+        "text": "Apesar disso / visto que"
+      ,
+        "wrongExplanation": "'Visto que' exige continuação subordinada causal e não fecha adequadamente a consequência lógica após ponto e vírgula."
+      },
+      {
+        "id": "d",
+        "text": "Portanto / por conseguinte"
+      ,
+        "wrongExplanation": "Ambos são conclusivos; usar 'Portanto' na primeira lacuna gera incoerência ao ligar riqueza natural à ameaça ambiental."
+      },
+      {
+        "id": "e",
+        "text": "No entanto / diante desse impasse"
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "'No entanto' contrapõe a riqueza dos biomas às ameaças que sofrem; depois do ponto e vírgula, 'diante desse impasse' encapsula o conflito entre produção e conservação para fechar a introdução com a tese.",
+    "didacticTip": "Combinar conector adversativo na transição com uma expressão encapsuladora ('diante desse impasse') antes da tese garante unidade impecável ao parágrafo.",
+    "practicalExample": "O patrimônio ambiental brasileiro desempenha papel vital no equilíbrio climático. No entanto, queimadas e desmatamento avançam sobre biomas estratégicos; diante desse impasse, equilibrar desenvolvimento e conservação torna-se prioritário."
+  }
+]

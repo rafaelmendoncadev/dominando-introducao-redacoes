@@ -1,0 +1,630 @@
+[
+  {
+    "id": "introducao-alusao-historica-01",
+    "topicId": "introducao-alusao-historica",
+    "difficulty": "facil",
+    "theme": "Precarização do trabalho na era digital",
+    "excerpt": "Durante a Primeira Revolução Industrial, iniciada na Inglaterra no século XVIII, a substituição do trabalho artesanal pelas máquinas trouxe aumento da produção, mas também longas jornadas e condições precárias para os operários. De maneira semelhante, no Brasil atual, a expansão das plataformas digitais de entrega e transporte convive com a ausência de garantias trabalhistas básicas.",
+    "prompt": "Qual é o objetivo da alusão à Primeira Revolução Industrial nesse parágrafo introdutório?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Estabelecer um paralelo histórico entre a precarização fabril do passado e os desafios atuais do trabalho por aplicativos."
+      },
+      {
+        "id": "b",
+        "text": "Narrar detalhadamente todas as invenções tecnológicas da Inglaterra do século XVIII."
+      ,
+        "wrongExplanation": "O trecho menciona apenas o essencial sobre a mecanização e as jornadas operárias, sem listar invenções técnicas."
+      },
+      {
+        "id": "c",
+        "text": "Defender que o Brasil deveria abandonar todas as tecnologias digitais e retornar ao trabalho artesanal."
+      ,
+        "wrongExplanation": "O parágrafo critica a ausência de garantias trabalhistas nas plataformas atuais, não a existência da tecnologia em si."
+      },
+      {
+        "id": "d",
+        "text": "Comprovar que as leis trabalhistas inglesas do século XVIII já protegiam plenamente os operários."
+      ,
+        "wrongExplanation": "O texto afirma justamente que havia longas jornadas e condições precárias enfrentadas pelos trabalhadores."
+      },
+      {
+        "id": "e",
+        "text": "Substituir a apresentação do tema atual por um resumo de história geral europeia."
+      ,
+        "wrongExplanation": "Logo após a referência histórica, o segundo período delimita o tema no Brasil atual e formula a tese crítica."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A alusão histórica cria um paralelo por semelhança entre dois momentos de transformação produtiva: o avanço técnico acompanhado de desproteção laboral, legitimando a crítica atual.",
+    "didacticTip": "Ao usar um fato histórico na introdução, mostre explicitamente se ele se aproxima da realidade atual ou contrasta com ela.",
+    "practicalExample": "Na Revolução Industrial, o avanço das máquinas gerou novos empregos acompanhados de exaustão operária. Analogamente, a economia de aplicativos no Brasil amplia ocupações, mas mantém trabalhadores sem amparo."
+  },
+  {
+    "id": "introducao-alusao-historica-02",
+    "topicId": "introducao-alusao-historica",
+    "difficulty": "facil",
+    "theme": "Desigualdade racial e acesso a oportunidades no Brasil",
+    "excerpt": "Embora a Lei Áurea, assinada em 1888, tenha extinguido formalmente a escravidão no Brasil, não houve políticas imediatas de integração social, educacional e econômica para a população negra liberta. Como reflexo desse processo histórico, persiste na sociedade brasileira contemporânea uma desigualdade estrutural que limita o acesso igualitário a oportunidades.",
+    "prompt": "De que forma o passado histórico é articulado ao presente nessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mediante uma relação de causa histórica e permanência de efeitos sociais na atualidade."
+      },
+      {
+        "id": "b",
+        "text": "Mediante uma oposição que nega qualquer influência do período escravocrata no século XXI."
+      ,
+        "wrongExplanation": "A expressão 'Como reflexo desse processo histórico' afirma exatamente a continuidade dos efeitos dessa herança."
+      },
+      {
+        "id": "c",
+        "text": "Pela descrição de festas populares do século XIX sem ligação com a desigualdade."
+      ,
+        "wrongExplanation": "O texto analisa consequências socioeconômicas da abolição sem amparo estatal, e não manifestações festivas."
+      },
+      {
+        "id": "d",
+        "text": "Pela apresentação de uma biografia dos governantes responsáveis pela assinatura da Lei Áurea."
+      ,
+        "wrongExplanation": "Não há foco biográfico em personagens políticos; a análise concentra-se no impacto social da ausência de inclusão."
+      },
+      {
+        "id": "e",
+        "text": "Com um recorte que restringe o problema apenas ao século XIX, sem citar o presente."
+      ,
+        "wrongExplanation": "O segundo período traz o foco para a 'sociedade brasileira contemporânea', cumprindo a exigência temática atual."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "O parágrafo demonstra que a abolição sem reparação nem inserção social gerou uma herança estrutural, explicando historicamente a raiz do problema contemporâneo.",
+    "didacticTip": "Use expressões como 'Como herança desse processo' ou 'Como reflexo histórico' quando o fato passado for a origem do problema atual.",
+    "practicalExample": "A abolição de 1888 encerrou o regime escravista formalmente, mas deixou ex-escravizados sem acesso à terra e à escola. Essa lacuna histórica ajuda a explicar a persistência do racismo estrutural no Brasil."
+  },
+  {
+    "id": "introducao-alusao-historica-03",
+    "topicId": "introducao-alusao-historica",
+    "difficulty": "facil",
+    "theme": "Desinformação e adesão às campanhas de vacinação",
+    "excerpt": "Em 1904, a Revolta da Vacina no Rio de Janeiro revelou o impacto da desinformação e da falta de diálogo público sobre medidas sanitárias na adesão da população às imunizações. Mais de um século depois, a queda na cobertura vacinal no Brasil evidencia que boatos digitais e falhas comunicativas continuam comprometendo a saúde coletiva.",
+    "prompt": "Qual elemento torna pertinente a escolha da Revolta da Vacina para iniciar esse texto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O fato de ser um episódio ocorrido fora do Brasil, permitindo comparar políticas europeias."
+      ,
+        "wrongExplanation": "A Revolta da Vacina ocorreu no Rio de Janeiro, capital brasileira à época, e não na Europa."
+      },
+      {
+        "id": "b",
+        "text": "A relação direta com conflitos envolvendo imunização, medo social e falta de esclarecimento público."
+      },
+      {
+        "id": "c",
+        "text": "A comprovação de que a vacinação obrigatória no início do século XX não teve resistência popular."
+      ,
+        "wrongExplanation": "O episódio ficou conhecido justamente pela intensa resistência popular nas ruas diante da obrigatoriedade e do desconhecimento."
+      },
+      {
+        "id": "d",
+        "text": "A possibilidade de defender que boatos virtuais já existiam na internet no ano de 1904."
+      ,
+        "wrongExplanation": "O texto não comete esse anacronismo; ele diferencia os contextos e aponta os boatos digitais como fenômeno atual."
+      },
+      {
+        "id": "e",
+        "text": "A substituição completa da tese por uma listagem cronológica de presidentes da República."
+      ,
+        "wrongExplanation": "Não há lista de presidentes, e a tese aparece claramente ao apontar boatos digitais e falhas comunicativas."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A Revolta da Vacina possui vínculo temático direto com a resistência à imunização e com o papel da comunicação pública, tornando o paralelo histórico natural e produtivo.",
+    "didacticTip": "Prefira fatos históricos que tenham conexão clara com o eixo temático da redação, evitando forçar eventos distantes.",
+    "practicalExample": "Durante a Revolta da Vacina, em 1904, a ausência de esclarecimento levou parte da população a rejeitar a imunização. Hoje, a circulação de informações falsas nas redes produz efeito semelhante sobre a saúde pública."
+  },
+  {
+    "id": "introducao-alusao-historica-04",
+    "topicId": "introducao-alusao-historica",
+    "difficulty": "facil",
+    "theme": "Liberdade de expressão e responsabilidade democrática",
+    "prompt": "Ao utilizar uma alusão histórica na introdução de uma redação dissertativo-argumentativa, qual prática deve ser evitada pelo estudante?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Apresentar o contexto histórico em poucas linhas para deixar espaço para a tese."
+      ,
+        "wrongExplanation": "A concisão no contexto histórico é uma virtude, pois preserva o foco argumentativo da introdução."
+      },
+      {
+        "id": "b",
+        "text": "Usar conectivos de transição para ligar o evento passado à realidade brasileira atual."
+      ,
+        "wrongExplanation": "Conectivos de ligação entre passado e presente são indispensáveis para garantir coesão ao parágrafo."
+      },
+      {
+        "id": "c",
+        "text": "Recorrer a aberturas clichês e vagas como 'Desde a Pré-História o ser humano enfrenta problemas'."
+      },
+      {
+        "id": "d",
+        "text": "Verificar a exatidão do período e do fato citado para não cometer erros históricos."
+      ,
+        "wrongExplanation": "Conferir a precisão histórica garante credibilidade ao repertório e evita informações incorretas."
+      },
+      {
+        "id": "e",
+        "text": "Relacionar o episódio citado ao recorte específico proposto pelo tema da redação."
+      ,
+        "wrongExplanation": "Contextualizar o evento de acordo com o recorte temático é justamente o que torna a alusão produtiva."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Aberturas como 'Desde os primórdios da humanidade' ou 'Desde a Idade Média' são genéricas, imprecisas e não contextualizam de fato o tema específico da proposta.",
+    "didacticTip": "Troque fórmulas vagas como 'Desde os tempos antigos' por marcos históricos específicos ligados ao tema.",
+    "practicalExample": "Com a redemocratização consolidada na Constituição de 1988, o Brasil superou a censura oficial do regime militar. Contudo, novos desafios ligados ao discurso de ódio ameaçam a qualidade do debate público."
+  },
+  {
+    "id": "introducao-alusao-historica-05",
+    "topicId": "introducao-alusao-historica",
+    "difficulty": "facil",
+    "theme": "Déficit habitacional e crescimento urbano",
+    "excerpt": "(Trecho de redação estudantil) Na segunda metade do século XX, o Brasil passou por um intenso êxodo rural e cresceu rapidamente nas grandes cidades. Esse processo marcou a história econômica brasileira daquele período.",
+    "prompt": "Por que esse trecho introdutório está incompleto como introdução dissertativo-argumentativa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque cita um fato histórico falso, já que não houve migração do campo para as cidades no Brasil."
+      ,
+        "wrongExplanation": "O êxodo rural na segunda metade do século XX é um fato histórico real e amplamente documentado na geografia brasileira."
+      },
+      {
+        "id": "b",
+        "text": "Porque emprega vocabulário excessivamente informal e gírias incompatíveis com a dissertação."
+      ,
+        "wrongExplanation": "A linguagem utilizada no trecho segue a norma padrão formal, sem gírias ou marcas de oralidade."
+      },
+      {
+        "id": "c",
+        "text": "Porque resume um processo histórico sem conectá-lo ao problema atual nem apresentar uma tese."
+      },
+      {
+        "id": "d",
+        "text": "Porque apresenta um parágrafo longo demais, ultrapassando o limite adequado para uma introdução."
+      ,
+        "wrongExplanation": "O trecho é bastante curto, com apenas dois períodos breves; o problema é a falta de ponte temática e tese."
+      },
+      {
+        "id": "e",
+        "text": "Porque utiliza conectivos adversativos em excesso, confundindo o ponto de vista do leitor."
+      ,
+        "wrongExplanation": "Não há nenhum conectivo adversativo no trecho; falta justamente a articulação para o problema contemporâneo."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "O parágrafo limita-se a narrar um evento do século XX, funcionando apenas como resumo expositivo, sem delimitar o déficit habitacional atual nem expressar posicionamento.",
+    "didacticTip": "Toda alusão histórica na introdução precisa responder a uma pergunta: como esse passado explica ou contrasta com o problema hoje?",
+    "practicalExample": "Na segunda metade do século XX, o êxodo rural acelerou a urbanização brasileira sem planejamento adequado. Como consequência, o déficit habitacional atual revela a exclusão socioespacial nas periferias."
+  },
+  {
+    "id": "introducao-alusao-historica-06",
+    "topicId": "introducao-alusao-historica",
+    "difficulty": "intermediario",
+    "theme": "Participação política da mulher no Brasil",
+    "excerpt": "A conquista do voto feminino no Brasil, assegurada pelo Código Eleitoral de 1932, representou um avanço decisivo para a cidadania política das mulheres. ______, quase um século depois, a sub-representação feminina nos espaços de poder demonstra que a igualdade formal ainda não se traduziu em paridade efetiva.",
+    "prompt": "Qual conectivo preenche a lacuna adequadamente, destacando o contraste entre a conquista histórica e o cenário atual?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Portanto"
+      ,
+        "wrongExplanation": "'Portanto' indica conclusão lógica, mas a sub-representação atual contraria a expectativa gerada pela conquista de 1932."
+      },
+      {
+        "id": "b",
+        "text": "Outrossim"
+      ,
+        "wrongExplanation": "'Outrossim' tem valor aditivo ('além disso'), não expressando a ruptura crítica entre o avanço legal e a desigualdade persistente."
+      },
+      {
+        "id": "c",
+        "text": "Visto que"
+      ,
+        "wrongExplanation": "'Visto que' introduz uma causa ou justificativa, o que tornaria a sub-representação uma explicação da conquista de 1932."
+      },
+      {
+        "id": "d",
+        "text": "Entretanto"
+      },
+      {
+        "id": "e",
+        "text": "Analogamente"
+      ,
+        "wrongExplanation": "'Analogamente' indica semelhança, enquanto o parágrafo contrapõe um marco positivo do passado a uma limitação atual."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "'Entretanto' estabelece a relação adversativa necessária entre o avanço histórico de 1932 e o limite contemporâneo da baixa presença feminina no poder.",
+    "didacticTip": "Quando o marco histórico citado for positivo (como uma conquista ou lei), use conectivos adversativos para introduzir o problema atual.",
+    "practicalExample": "O Código Eleitoral de 1932 garantiu às mulheres o direito ao voto no Brasil. Entretanto, obstáculos culturais e partidários ainda restringem a participação feminina nas decisões políticas."
+  },
+  {
+    "id": "introducao-alusao-historica-07",
+    "topicId": "introducao-alusao-historica",
+    "difficulty": "intermediario",
+    "theme": "Valorização da ciência e combate ao negacionismo",
+    "excerpt": "No século XVIII, o movimento iluminista consolidou a defesa do pensamento racional e da investigação científica como pilares para o progresso social e o enfrentamento de dogmas. No contexto brasileiro contemporâneo, porém, o avanço do negacionismo científico e a disseminação de discursos anticiência ameaçam retroceder em conquistas históricas da saúde e da educação.",
+    "prompt": "Qual estratégia discursiva estrutura essa introdução por alusão histórica?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Citação literal de um tratado iluminista seguida de descrição biográfica dos pensadores franceses."
+      ,
+        "wrongExplanation": "O trecho não traz citação literal nem biografias; resume o ideal iluminista para confrontá-lo com o cenário atual."
+      },
+      {
+        "id": "b",
+        "text": "Comparação por semelhança para defender que a sociedade atual valoriza a ciência mais que no século XVIII."
+      ,
+        "wrongExplanation": "O conector 'porém' indica oposição, denunciando justamente o risco de retrocesso provocado pelo negacionismo."
+      },
+      {
+        "id": "c",
+        "text": "Definição etimológica do termo 'negacionismo' antes de mencionar os efeitos na educação."
+      ,
+        "wrongExplanation": "Não há definição lexical do conceito; o texto contextualiza o valor da razão pelo Iluminismo e problematiza seu enfraquecimento."
+      },
+      {
+        "id": "d",
+        "text": "Alusão a um marco histórico de valorização da razão em contraste com o retrocesso representado pelo negacionismo."
+      },
+      {
+        "id": "e",
+        "text": "Narração de eventos políticos brasileiros do século XVIII sem vínculo com a discussão científica."
+      ,
+        "wrongExplanation": "O Iluminismo é apresentado especificamente em sua defesa da razão e da ciência, diretamente ligado ao tema proposto."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "O parágrafo evoca o Iluminismo como referência histórica de prestígio científico e, por contraste ('porém'), denuncia o negacionismo atual como ameaça a esse legado.",
+    "didacticTip": "Contrastes históricos funcionam muito bem quando o passado simboliza um ideal (Iluminismo, Constituição de 1988) violado no presente.",
+    "practicalExample": "O Iluminismo difundiu a confiança no método científico para superar o obscurantismo. Contudo, a circulação atual de teorias infundadas enfraquece a credibilidade da ciência no Brasil."
+  },
+  {
+    "id": "introducao-alusao-historica-08",
+    "topicId": "introducao-alusao-historica",
+    "difficulty": "intermediario",
+    "theme": "Proteção aos direitos humanos e combate à violência",
+    "excerpt": "Após as atrocidades da Segunda Guerra Mundial, a criação da Organização das Nações Unidas e a proclamação da Declaração Universal dos Direitos Humanos, em 1948, buscaram estabelecer limites internacionais contra a barbárie e a violação da dignidade. No Brasil atual, contudo, os altos índices de violência contra populações vulneráveis evidenciam a distância entre esse pacto civilizatório e a realidade cotidiana.",
+    "prompt": "Qual aspecto garante a coerência temporal e espacial dessa alusão histórica?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A transição clara entre o marco global do pós-guerra em 1948 e o recorte específico do Brasil contemporâneo."
+      },
+      {
+        "id": "b",
+        "text": "A afirmação de que a Segunda Guerra Mundial ocorreu diretamente no território brasileiro."
+      ,
+        "wrongExplanation": "O texto não faz essa afirmação falsa; ele trata da criação da ONU e da Declaração de 1948 como marco internacional."
+      },
+      {
+        "id": "c",
+        "text": "A substituição de qualquer análise social por datas militares das batalhas europeias."
+      ,
+        "wrongExplanation": "Não há datas de batalhas militares; o foco está no pacto humanitário pós-guerra e sua não efetivação plena."
+      },
+      {
+        "id": "d",
+        "text": "A exclusão de termos temporais para manter o leitor sem saber a que época o texto se refere."
+      ,
+        "wrongExplanation": "O parágrafo delimita com precisão os marcos temporais ('Após as atrocidades da Segunda Guerra Mundial', 'em 1948' e 'No Brasil atual')."
+      },
+      {
+        "id": "e",
+        "text": "A defesa de que o Brasil não aderiu a nenhum compromisso internacional após 1948."
+      ,
+        "wrongExplanation": "O texto parte justamente do pacto civilizatório internacional para criticar a distância entre o ideal e a prática."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A introdução situa corretamente o marco internacional no pós-guerra e, na sequência, traz a discussão para o território e o tempo exigidos pelo tema: o Brasil atual.",
+    "didacticTip": "Quando usar eventos históricos mundiais na introdução, faça sempre a passagem explícita para o contexto brasileiro atual.",
+    "practicalExample": "Após a Segunda Guerra Mundial, os países signatários da ONU reafirmaram a proteção à dignidade humana. No Brasil contemporâneo, porém, a vulnerabilidade social ainda expõe grupos minoritários à violência."
+  },
+  {
+    "id": "introducao-alusao-historica-09",
+    "topicId": "introducao-alusao-historica",
+    "difficulty": "intermediario",
+    "theme": "Concentração de terras e conflitos no campo",
+    "prompt": "Para redigir uma introdução sobre a desigualdade fundiária no Brasil usando alusão histórica, qual abordagem evita o anacronismo e fortalece a tese?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Relacionar as capitanias hereditárias e o sistema de sesmarias à concentração histórica de terras que persiste no país."
+      },
+      {
+        "id": "b",
+        "text": "Afirmar que as capitanias hereditárias foram criadas no século XX para estimular a agricultura digital."
+      ,
+        "wrongExplanation": "Essa afirmação contém erro histórico grave e anacronismo, pois as capitanias hereditárias datam do século XVI."
+      },
+      {
+        "id": "c",
+        "text": "Associar a questão agrária brasileira atual diretamente às guerras feudais da França medieval."
+      ,
+        "wrongExplanation": "O feudalismo europeu possui lógica histórica distante da colonização brasileira, tornando o vínculo pouco pertinente."
+      },
+      {
+        "id": "d",
+        "text": "Descrever a rotina das grandes navegações portuguesas sem mencionar a distribuição de terras."
+      ,
+        "wrongExplanation": "Falar apenas das navegações deixa a alusão genérica e desconectada do problema fundiário."
+      },
+      {
+        "id": "e",
+        "text": "Dizer que o período colonial brasileiro já havia resolvido os conflitos agrários com a reforma agrária."
+      ,
+        "wrongExplanation": "Essa informação é historicamente falsa; o período colonial consolidou o latifúndio agroexportador."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "As capitanias hereditárias e sesmarias implantaram grandes propriedades no Brasil colonial, constituindo uma raiz histórica direta e precisa para debater a concentração fundiária.",
+    "didacticTip": "Verifique sempre o século e a natureza do evento histórico para evitar anacronismos ao conectá-lo ao tema.",
+    "practicalExample": "Desde o período colonial, com a divisão do território em capitanias hereditárias e sesmarias, consolidou-se no Brasil um modelo de concentração fundiária. Essa herança histórica ainda alimenta disputas e desigualdades no campo."
+  },
+  {
+    "id": "introducao-alusao-historica-10",
+    "topicId": "introducao-alusao-historica",
+    "difficulty": "intermediario",
+    "theme": "Direitos trabalhistas e combate à informalidade",
+    "excerpt": "Na década de 1940, a Consolidação das Leis do Trabalho (CLT) institucionalizou garantias fundamentais ao trabalhador urbano brasileiro, como jornada regulada e férias remuneradas. Hoje, entretanto, o crescimento da informalidade e da terceirização precarizada afasta milhões de cidadãos dessa rede de proteção.",
+    "prompt": "Qual é a relação lógica entre os dois períodos desse parágrafo introdutório?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Explicação causal em que a criação da CLT provoca o fim imediato da informalidade no país."
+      ,
+        "wrongExplanation": "O segundo período mostra que a informalidade cresce hoje apesar das garantias consolidadas na CLT."
+      },
+      {
+        "id": "b",
+        "text": "Oposição entre um marco histórico de conquista de direitos e um retrocesso prático observado na atualidade."
+      },
+      {
+        "id": "c",
+        "text": "Redundância temática, pois o segundo período apenas repete com outras palavras o que ocorria em 1940."
+      ,
+        "wrongExplanation": "O segundo período introduz o cenário atual ('Hoje'), com o avanço da informalidade e da terceirização precarizada."
+      },
+      {
+        "id": "d",
+        "text": "Digressão histórica que abandona o tema do trabalho para tratar de política externa brasileira."
+      ,
+        "wrongExplanation": "Ambos os períodos permanecem estritamente focados nos direitos e nas condições de trabalho no Brasil."
+      },
+      {
+        "id": "e",
+        "text": "Neutralidade absoluta, sem qualquer posicionamento crítico sobre a situação dos trabalhadores atuais."
+      ,
+        "wrongExplanation": "Termos como 'terceirização precarizada' e 'afasta milhões de cidadãos dessa rede de proteção' marcam claro posicionamento crítico."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A introdução contrapõe a conquista institucional da CLT na década de 1940 ao cenário contemporâneo de exclusão de trabalhadores formais, evidenciando o problema central.",
+    "didacticTip": "Mostrar o contraste entre uma conquista histórica e seu esvaziamento atual deixa sua tese mais evidente logo no início.",
+    "practicalExample": "A Consolidação das Leis do Trabalho, em 1943, estabeleceu marcos essenciais de proteção laboral. Contudo, a expansão do trabalho informal contemporâneo deixa grande parcela da população desamparada."
+  },
+  {
+    "id": "introducao-alusao-historica-11",
+    "topicId": "introducao-alusao-historica",
+    "difficulty": "intermediario",
+    "theme": "Censura, vigilância digital e privacidade na internet",
+    "excerpt": "Durante o regime militar brasileiro (1964-1985), a censura estatal restringia a circulação de ideias e vigiava a vida dos cidadãos. No século XXI, embora a democracia garanta o fim dessa censura oficial, a coleta massiva de dados por plataformas digitais inaugura novas formas de controle e exposição da privacidade.",
+    "prompt": "Qual recurso argumentativo torna a transição dessa introdução sofisticada e coerente?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O reconhecimento da diferença de contexto histórico ('embora a democracia garanta...') antes de apresentar a nova forma de controle."
+      },
+      {
+        "id": "b",
+        "text": "A equiparação simplista que afirma serem idênticos o regime militar e o uso voluntário de redes sociais."
+      ,
+        "wrongExplanation": "A oração concessiva com 'embora' diferencia exatamente os dois momentos históricos, evitando uma igualação simplista."
+      },
+      {
+        "id": "c",
+        "text": "A negação da existência de censura no Brasil entre 1964 e 1985."
+      ,
+        "wrongExplanation": "A primeira frase afirma de modo claro que a censura estatal existiu naquele período histórico."
+      },
+      {
+        "id": "d",
+        "text": "A ausência de qualquer delimitação sobre o problema da privacidade digital no século XXI."
+      ,
+        "wrongExplanation": "O segundo período delimita explicitamente a coleta massiva de dados por plataformas digitais e o risco à privacidade."
+      },
+      {
+        "id": "e",
+        "text": "A troca do registro formal por gírias da internet ao tratar de plataformas digitais."
+      ,
+        "wrongExplanation": "O texto mantém vocabulário culto e preciso em toda a extensão do parágrafo."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "Ao usar a concessão 'embora a democracia garanta o fim dessa censura oficial', o autor demonstra maturidade histórica: não confunde ditadura com era digital, mas aponta a permanência do problema da vigilância sob outro formato.",
+    "didacticTip": "Use orações concessivas ('embora', 'ainda que') ao comparar épocas distintas para evitar exageros ou equivalências forçadas.",
+    "practicalExample": "No período de 1964 a 1985, o controle da informação era imposto pela censura estatal. Hoje, mesmo em contexto democrático, algoritmos e rastreamento de dados desafiam a privacidade dos usuários."
+  },
+  {
+    "id": "introducao-alusao-historica-12",
+    "topicId": "introducao-alusao-historica",
+    "difficulty": "dificil",
+    "theme": "Políticas de saneamento básico e saúde pública",
+    "excerpt": "(Versão A) Desde a Antiguidade, os romanos construíam aquedutos importantes para levar água às cidades. No Brasil atual, falta saneamento básico para muitas pessoas por causa de problemas políticos.\n(Versão B) Na transição do século XIX para o XX, reformas sanitaristas no Brasil buscaram conter epidemias nas áreas centrais, mas frequentemente empurraram populações pobres para regiões sem infraestrutura. Essa lógica excludente perdura na atualidade, refletida na desigualdade de acesso ao saneamento básico nas periferias urbanas.",
+    "prompt": "Por que a Versão B representa uma alusão histórica mais madura e pertinente do que a Versão A?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque a Versão A erra ao afirmar que os romanos construíram aquedutos na Antiguidade."
+      ,
+        "wrongExplanation": "Os aquedutos romanos são reais; o problema da Versão A é o salto histórico vago e a tese genérica ('problemas políticos')."
+      },
+      {
+        "id": "b",
+        "text": "Porque a Versão B recorre a um evento nacional diretamente ligado à segregação sanitária e precisa melhor a tese."
+      },
+      {
+        "id": "c",
+        "text": "Porque a Versão B elimina completamente a menção ao século XX e evita indicar qualquer causa do problema."
+      ,
+        "wrongExplanation": "A Versão B situa o período com exatidão e aponta a lógica histórica de segregação urbana como causa da desigualdade atual."
+      },
+      {
+        "id": "d",
+        "text": "Porque a Versão A é detalhada demais sobre a política brasileira, enquanto a Versão B omite o Brasil."
+      ,
+        "wrongExplanation": "Ocorre o contrário: a Versão A é vaga ('problemas políticos'), enquanto a Versão B analisa especificamente as periferias urbanas brasileiras."
+      },
+      {
+        "id": "e",
+        "text": "Porque apenas eventos da Antiguidade Clássica prejudicam a avaliação, independentemente de como sejam conectados."
+      ,
+        "wrongExplanation": "Referências da Antiguidade podem funcionar quando bem articuladas; a falha da Versão A está na conexão rasa e na tese imprecisa."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A Versão B seleciona um processo histórico brasileiro diretamente ligado à desigualdade urbana e sanitária, superando o salto genérico da Antiguidade para uma tese vaga.",
+    "didacticTip": "Entre um fato muito distante e vago e um processo histórico ligado diretamente às raízes do problema brasileiro, escolha o de maior pertinência causal.",
+    "practicalExample": "As reformas urbanas da Primeira República priorizaram áreas centrais e marginalizaram cortiços sem infraestrutura. Essa dinâmica histórica explica por que o acesso ao saneamento básico ainda é tão desigual nas cidades brasileiras."
+  },
+  {
+    "id": "introducao-alusao-historica-13",
+    "topicId": "introducao-alusao-historica",
+    "difficulty": "dificil",
+    "theme": "Impactos ambientais do modelo econômico extrativista",
+    "excerpt": "Desde o ciclo do pau-brasil e da mineração colonial, a ocupação econômica do território brasileiro estruturou-se sob a lógica da exploração intensiva dos recursos naturais. Essa matriz histórica, ainda influente em práticas predatórias atuais, ajuda a explicar os entraves para conciliar crescimento produtivo e preservação ambiental no século XXI.",
+    "prompt": "Qual mecanismo coesivo e conceitual confere unidade a essa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A oposição radical entre o período colonial e o século XXI, afirmando que não há relação entre ambos."
+      ,
+        "wrongExplanation": "A expressão 'Essa matriz histórica, ainda influente' estabelece continuidade, e não ruptura radical entre os períodos."
+      },
+      {
+        "id": "b",
+        "text": "A descrição exclusiva da extração do ouro em Minas Gerais, deixando o tema ambiental implícito."
+      ,
+        "wrongExplanation": "O texto cita a mineração colonial apenas como ponto inicial e explicita claramente o conflito atual com a preservação ambiental."
+      },
+      {
+        "id": "c",
+        "text": "A expressão 'Essa matriz histórica', que sintetiza o modelo extrativista colonial como fator explicativo da crise ambiental presente."
+      },
+      {
+        "id": "d",
+        "text": "O uso de um questionamento retórico sem resposta para transferir ao leitor a definição do problema."
+      ,
+        "wrongExplanation": "Não há pergunta retórica no parágrafo; todas as frases são assertivas e apresentam uma tese explícita."
+      },
+      {
+        "id": "e",
+        "text": "A inclusão de dados econômicos detalhados sobre exportação de madeira no século XVI."
+      ,
+        "wrongExplanation": "O parágrafo não apresenta estatísticas de exportação, mantendo o foco sintético no modelo histórico de exploração."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "O encapsulamento anafórico 'Essa matriz histórica' condensa o modelo extrativista do período colonial e o projeta como elemento explicativo dos desafios atuais de sustentabilidade.",
+    "didacticTip": "Sintetize o fato histórico em um substantivo conceitual ('essa matriz', 'esse legado', 'tal ruptura') para conectá-lo com elegância à tese.",
+    "practicalExample": "A economia colonial brasileira consolidou-se pela exploração imediata de bens naturais. Esse modelo histórico reverbera hoje na expansão do desmatamento e na resistência a práticas sustentáveis."
+  },
+  {
+    "id": "introducao-alusao-historica-14",
+    "topicId": "introducao-alusao-historica",
+    "difficulty": "dificil",
+    "theme": "Redemocratização e fortalecimento dos direitos sociais",
+    "excerpt": "Promulgada após mais de duas décadas de autoritarismo, a Constituição de 1988 ficou conhecida como 'Constituição Cidadã' por ampliar direitos civis, políticos e sociais no Brasil. ______",
+    "prompt": "Qual fechamento dá continuidade coerente a essa alusão histórica, transformando-a em uma introdução completa para o tema 'Desafios para o acesso à educação de jovens e adultos no Brasil'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Desse modo, o texto constitucional de 1988 encerrou definitivamente o analfabetismo no território nacional."
+      ,
+        "wrongExplanation": "Essa alternativa contradiz a realidade e esvazia a problematização do tema proposto sobre desafios educacionais."
+      },
+      {
+        "id": "b",
+        "text": "Ademais, o período militar começou em 1964 e envolveu diversas transformações na política externa."
+      ,
+        "wrongExplanation": "Voltar a detalhar 1964 desvia do tema proposto, deixando a introdução sem menção à educação de jovens e adultos."
+      },
+      {
+        "id": "c",
+        "text": "Portanto, a cidadania brasileira depende unicamente do comparecimento obrigatório às eleições municipais."
+      ,
+        "wrongExplanation": "Reduzir a cidadania ao voto municipal foge do tema específico sobre educação de jovens e adultos."
+      },
+      {
+        "id": "d",
+        "text": "Entretanto, a persistência de altas taxas de abandono e as dificuldades de oferta na Educação de Jovens e Adultos revelam que o direito universal ao ensino ainda enfrenta entraves."
+      },
+      {
+        "id": "e",
+        "text": "Logo, a Constituição de 1988 foi a sétima carta constitucional promulgada ou outorgada na história do país."
+      ,
+        "wrongExplanation": "Trata-se de uma curiosidade histórica desconectada do recorte temático sobre educação de jovens e adultos."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "O fechamento correto usa 'Entretanto' para contrapor a promessa da Constituição Cidadã ao problema real da Educação de Jovens e Adultos, delimitando com precisão o tema e a tese.",
+    "didacticTip": "Ao completar uma introdução histórica, garanta que a frase final contenha todas as palavras-chave do recorte temático.",
+    "practicalExample": "A Constituição de 1988 consagrou o retorno democrático e a educação como direito universal. Todavia, a baixa adequação de horários e a falta de investimento ainda afastam trabalhadores da Educação de Jovens e Adultos."
+  },
+  {
+    "id": "introducao-alusao-historica-15",
+    "topicId": "introducao-alusao-historica",
+    "difficulty": "dificil",
+    "theme": "Enfrentamento a crises sanitárias e desigualdade social",
+    "excerpt": "Em 1918, a pandemia de gripe espanhola atingiu o Brasil e expôs a fragilidade da assistência hospitalar diante da desigualdade de renda da população. Mais de um século depois, crises sanitárias recentes evidenciaram que a vulnerabilidade socioeconômica continua determinando quem tem maior acesso à proteção e ao cuidado em saúde.",
+    "prompt": "Qual característica explica a eficácia argumentativa da alusão histórica nesse parágrafo introdutório?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A substituição da tese por uma explicação biológica detalhada sobre mutações virais."
+      ,
+        "wrongExplanation": "O foco permanece o tempo todo no impacto social e desigual das crises sanitárias, com tese bem definida."
+      },
+      {
+        "id": "b",
+        "text": "A omissão de marcas temporais para confundir o leitor sobre quando ocorreu a gripe espanhola."
+      ,
+        "wrongExplanation": "O texto data o episódio em 1918 e usa 'Mais de um século depois' para situar claramente o presente."
+      },
+      {
+        "id": "c",
+        "text": "A negação da existência de desigualdade de renda no atendimento hospitalar do início do século XX."
+      ,
+        "wrongExplanation": "O primeiro período afirma exatamente que a pandemia expôs a fragilidade diante da desigualdade de renda."
+      },
+      {
+        "id": "d",
+        "text": "O uso de uma fórmula genérica de abertura que afirma apenas que sempre existiram doenças."
+      ,
+        "wrongExplanation": "Em vez de generalizar vagamente, o autor seleciona um marco histórico específico e o articula ao tema atual."
+      },
+      {
+        "id": "e",
+        "text": "A seleção de um evento sanitário datado e ligado à desigualdade de renda, estabelecendo continuidade coerente com o presente."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "O parágrafo evita generalizações vazias sobre o passado ao escolher um episódio concreto (1918) cuja dimensão social dialoga diretamente com a vulnerabilidade enfrentada em crises sanitárias atuais.",
+    "didacticTip": "Substitua afirmações genéricas sobre o passado por um evento histórico específico que dialogue diretamente com a causa do problema.",
+    "practicalExample": "A passagem da gripe espanhola pelo Brasil em 1918 revelou a precariedade do atendimento aos mais pobres. De modo análogo, emergências sanitárias contemporâneas continuam atingindo com mais severidade as periferias."
+  }
+]

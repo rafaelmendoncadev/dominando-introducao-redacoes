@@ -1,0 +1,568 @@
+[
+  {
+    "id": "contextualizacao-historica-cultural-social-01",
+    "topicId": "contextualizacao-historica-cultural-social",
+    "difficulty": "facil",
+    "theme": "Combate ao racismo estrutural no mercado de trabalho brasileiro",
+    "prompt": "Qual abertura de introdução apresenta uma contextualização histórica concreta e produtiva para discutir desigualdades raciais no mercado de trabalho brasileiro?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A abolição tardia da escravidão no Brasil, em 1888, ocorreu sem políticas de reparação, moradia ou inserção laboral para a população negra, deixando marcas profundas até o presente."
+      },
+      {
+        "id": "b",
+        "text": "Desde os primórdios da humanidade, os seres humanos sempre criaram diferenças entre grupos sociais por motivos diversos.",
+        "wrongExplanation": "A expressão 'desde os primórdios da humanidade' é uma generalização vaga e a-histórica que não situa o problema na realidade brasileira."
+      },
+      {
+        "id": "c",
+        "text": "Em todo o mundo atual, o trabalho é muito importante para que as pessoas consigam pagar suas contas mensais.",
+        "wrongExplanation": "A frase traz uma constatação genérica do senso comum sobre trabalho e renda, sem contextualização histórica nem relação com desigualdade racial."
+      },
+      {
+        "id": "d",
+        "text": "Antigamente, tudo era mais difícil para todos os trabalhadores porque não existiam tecnologias digitais como hoje.",
+        "wrongExplanation": "O trecho apresenta comparação vaga e imprecisa ('antigamente, tudo era mais difícil') sem identificar processo histórico específico."
+      },
+      {
+        "id": "e",
+        "text": "Nos últimos dias, muitas discussões surgiram na televisão sobre respeito e igualdade entre cidadãos.",
+        "wrongExplanation": "Referir-se a comentários recentes na televisão sem marco histórico ou estrutural não configura contextualização consistente."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A opção ancora o debate em um fato histórico brasileiro real (a abolição de 1888 sem integração social) e explica seu reflexo estrutural sobre o mercado de trabalho contemporâneo.",
+    "didacticTip": "Substitua aberturas genéricas como 'desde o início dos tempos' por marcos históricos específicos ligados à formação do problema discutido.",
+    "practicalExample": "A abolição tardia da escravidão em 1888 não foi acompanhada de políticas de integração econômica para a população negra. Como legado desse processo, o racismo estrutural ainda restringe o acesso equitativo a postos qualificados no mercado de trabalho brasileiro."
+  },
+  {
+    "id": "contextualizacao-historica-cultural-social-02",
+    "topicId": "contextualizacao-historica-cultural-social",
+    "difficulty": "facil",
+    "theme": "Valorização da cultura popular e das manifestações regionais brasileiras",
+    "excerpt": "Historicamente, a formação cultural brasileira consolidou-se pela valorização desigual de referências europeias em detrimento de saberes indígenas e africanos. Essa hierarquia simbólica ainda se reflete na marginalização de manifestações populares regionais, impulsionada pelo preconceito cultural e pela escassez de fomento público.",
+    "prompt": "Que tipo de contextualização predomina na primeira frase dessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Contextualização exclusivamente jurídica, baseada em artigos recentes do código civil.",
+        "wrongExplanation": "O parágrafo não menciona leis, códigos nem artigos jurídicos em nenhum momento."
+      },
+      {
+        "id": "b",
+        "text": "Contextualização histórico-cultural, pois relaciona a formação histórica do país à hierarquização de valores simbólicos."
+      },
+      {
+        "id": "c",
+        "text": "Contextualização estatística, apoiada em levantamentos numéricos sobre consumo de arte.",
+        "wrongExplanation": "Não há dados numéricos, percentuais ou pesquisas estatísticas citados no trecho."
+      },
+      {
+        "id": "d",
+        "text": "Contextualização biológica, centrada em características genéticas da população brasileira.",
+        "wrongExplanation": "A frase trata da formação cultural e da valorização de saberes, não de aspectos biológicos."
+      },
+      {
+        "id": "e",
+        "text": "Contextualização futurista, voltada à previsão de cenários tecnológicos das próximas décadas.",
+        "wrongExplanation": "O trecho olha para a formação histórica e suas consequências no presente, não para previsões futuras."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A abertura combina o percurso histórico de formação do Brasil com a dimensão cultural (desigualdade simbólica entre matrizes europeia, indígena e africana), preparando diretamente a tese.",
+    "didacticTip": "Ao abordar temas ligados a identidade, arte ou preconceitos, contextualizar como certos valores culturais foram construídos historicamente fortalece muito a introdução.",
+    "practicalExample": "Ao longo da formação cultural brasileira, padrões eurocêntricos foram elevados a modelo erudito, enquanto expressões indígenas e afro-brasileiras sofreram silenciamento. Esse legado ainda sustenta o preconceito contra manifestações populares regionais e a falta de incentivo estatal."
+  },
+  {
+    "id": "contextualizacao-historica-cultural-social-03",
+    "topicId": "contextualizacao-historica-cultural-social",
+    "difficulty": "facil",
+    "theme": "Segregação socioespacial e crise habitacional nas grandes cidades",
+    "excerpt": "Na segunda metade do século XX, o Brasil passou por um intenso êxodo rural que acelerou o crescimento desordenado das metrópoles sem planejamento urbano adequado. Em decorrência dessa dinâmica social, milhões de trabalhadores foram empurrados para áreas periféricas carentes de infraestrutura, cenário agravado pela especulação imobiliária e pela omissão do Estado.",
+    "prompt": "Qual é a principal função da contextualização inicial nesse parágrafo introdutório?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Demonstrar que a vida no campo era perfeita antes da década de 1950.",
+        "wrongExplanation": "O texto não idealiza a zona rural; apenas explica a velocidade do êxodo rural e a falta de planejamento urbano."
+      },
+      {
+        "id": "b",
+        "text": "Evitar que o autor precise apresentar uma tese sobre a crise habitacional atual.",
+        "wrongExplanation": "A tese aparece claramente na segunda frase ao apontar a periferização e suas duas causas principais."
+      },
+      {
+        "id": "c",
+        "text": "Explicar a origem social e urbana do problema contemporâneo antes de delimitar a tese."
+      },
+      {
+        "id": "d",
+        "text": "Substituir os argumentos por uma lista de nomes de capitais brasileiras.",
+        "wrongExplanation": "O parágrafo não lista nomes de capitais e apresenta argumentos claros no final (especulação imobiliária e omissão estatal)."
+      },
+      {
+        "id": "e",
+        "text": "Convencer o leitor de que o crescimento populacional urbano já foi totalmente resolvido.",
+        "wrongExplanation": "O texto mostra exatamente os efeitos persistentes desse crescimento desordenado na segregação socioespacial atual."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Contextualizar a urbanização acelerada e o êxodo rural situa o leitor nas raízes sociais do déficit habitacional, conferindo profundidade à tese apresentada logo em seguida.",
+    "didacticTip": "Em temas urbanos (moradia, mobilidade, violência, saneamento), o processo de urbanização acelerada do século XX no Brasil é um ponto de partida social altamente pertinente.",
+    "practicalExample": "O rápido êxodo rural brasileiro no século XX promoveu uma urbanização sem infraestrutura compatível. Como consequência social desse processo, a segregação socioespacial persiste hoje pela especulação imobiliária e pela insuficiência de políticas habitacionais."
+  },
+  {
+    "id": "contextualizacao-historica-cultural-social-04",
+    "topicId": "contextualizacao-historica-cultural-social",
+    "difficulty": "facil",
+    "theme": "Desafios para a redução da violência contra a mulher no Brasil",
+    "excerpt": "Desde que o mundo é mundo, as mulheres enfrentam dificuldades na sociedade. Hoje em dia, no Brasil, muitos casos de violência contra a mulher ainda acontecem por causa do machismo e da impunidade.",
+    "prompt": "Qual é o defeito da frase de abertura ('Desde que o mundo é mundo...') como contextualização histórica ou cultural?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ela afirma incorretamente que existe violência contra a mulher no Brasil atual.",
+        "wrongExplanation": "O problema apontado na segunda frase é real e pertinente ao tema; a falha está apenas na fórmula clichê da primeira frase."
+      },
+      {
+        "id": "b",
+        "text": "Ela utiliza conectores lógicos complexos demais para uma introdução escolar.",
+        "wrongExplanation": "Não há conectores complexos no trecho; pelo contrário, a construção é informal e simplista."
+      },
+      {
+        "id": "c",
+        "text": "Ela apresenta excesso de datas históricas que confundem a leitura da tese.",
+        "wrongExplanation": "Não existe nenhuma data histórica no parágrafo, justamente porque a frase usa uma fórmula vazia de tempo."
+      },
+      {
+        "id": "d",
+        "text": "Ela recorre a um clichê vago e impreciso que naturaliza o problema em vez de situá-lo historicamente."
+      },
+      {
+        "id": "e",
+        "text": "Ela antecipa medidas resolutivas práticas antes de delimitar o tema da redação.",
+        "wrongExplanation": "Não há antecipação de soluções práticas no parágrafo; há apenas uma abertura clichê seguida de tese simples."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "'Desde que o mundo é mundo' é lugar-comum coloquial e a-histórico: trata a violência como algo natural e eterno, em vez de situar a construção cultural patriarcal na história.",
+    "didacticTip": "Corte imediatamente expressões como 'desde os primórdios', 'desde que o mundo é mundo' ou 'sempre existiu'; nomeie o processo cultural ou histórico real.",
+    "practicalExample": "A herança cultural patriarcal consolidada ao longo da história brasileira atribuiu historicamente papéis subalternos às mulheres. Como reflexo desse processo, a violência de gênero persiste hoje impulsionada pela naturalização de abusos e por falhas na proteção estatal."
+  },
+  {
+    "id": "contextualizacao-historica-cultural-social-05",
+    "topicId": "contextualizacao-historica-cultural-social",
+    "difficulty": "facil",
+    "theme": "Impactos da Revolução Digital nas relações de trabalho",
+    "excerpt": "No século XVIII, a Primeira Revolução Industrial transformou profundamente os modos de produção e as jornadas de trabalho na Europa. [CONECTOR], no Brasil do século XXI, a consolidação das plataformas digitais inaugura novas formas de labor marcadas pela flexibilidade aparente e pela ausência de proteção trabalhista.",
+    "prompt": "Qual conector preenche adequadamente a lacuna para estabelecer continuidade e evolução histórica entre os dois períodos?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Em sentido contrário a qualquer mudança produtiva",
+        "wrongExplanation": "As plataformas digitais também representam uma transformação profunda dos modos de trabalho, não sendo o oposto de mudança produtiva."
+      },
+      {
+        "id": "b",
+        "text": "De maneira completamente desligada do passado",
+        "wrongExplanation": "A escolha de citar a Primeira Revolução Industrial serve justamente para estabelecer paralelo histórico com a transformação atual do trabalho."
+      },
+      {
+        "id": "c",
+        "text": "Portanto, o trabalho industrial acabou definitivamente",
+        "wrongExplanation": "A introdução não trata do fim do trabalho industrial e não deve começar a segunda frase com conclusão precipitada."
+      },
+      {
+        "id": "d",
+        "text": "Embora a tecnologia nunca tenha alterado o emprego",
+        "wrongExplanation": "Essa afirmação contraria diretamente a primeira frase, que destacou a transformação dos modos de produção."
+      },
+      {
+        "id": "e",
+        "text": "De modo análogo, em um novo ciclo de transformações"
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "'De modo análogo, em um novo ciclo de transformações' articula o marco histórico do século XVIII à era digital contemporânea, mantendo coerência temática sobre mudanças no trabalho.",
+    "didacticTip": "Quando usar um período histórico anterior na primeira frase, conecte-o ao presente com expressões de analogia ('De modo análogo', 'Séculos depois, cenário semelhante').",
+    "practicalExample": "A Revolução Industrial do século XVIII redefiniu profundamente as relações laborais ao submeter trabalhadores a longas jornadas sem amparo legal. De modo análogo, na era digital brasileira, a precarização retorna sob a aparência de autonomia nos aplicativos e a lacuna regulatória."
+  },
+  {
+    "id": "contextualizacao-historica-cultural-social-06",
+    "topicId": "contextualizacao-historica-cultural-social",
+    "difficulty": "intermediario",
+    "theme": "Consumo sustentável e descarte inadequado de resíduos eletrônicos",
+    "excerpt": "A Revolução Industrial iniciada na Inglaterra do século XVIII substituiu o trabalho artesanal pelas máquinas a vapor, ampliou a produção têxtil e impulsionou o comércio marítimo europeu com o uso do carvão mineral. Dessa forma, o descarte irregular de celulares e computadores no Brasil contemporâneo exige atenção imediata da sociedade.",
+    "prompt": "Qual é o principal problema na forma como a contextualização histórica foi conduzida nessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O texto detalha fatos do século XVIII (tecelagem, carvão, comércio marítimo) sem explicitar o elo conceitual com o consumo e o lixo eletrônico atual."
+      },
+      {
+        "id": "b",
+        "text": "A Revolução Industrial começou no Brasil, e não na Inglaterra do século XVIII.",
+        "wrongExplanation": "A informação histórica de que a Primeira Revolução Industrial iniciou-se na Inglaterra no século XVIII está correta."
+      },
+      {
+        "id": "c",
+        "text": "A introdução erra ao afirmar que o lixo eletrônico merece atenção da sociedade.",
+        "wrongExplanation": "O tema do descarte de resíduos eletrônicos é relevante; o defeito está na falta de conexão entre o episódio histórico e o problema atual."
+      },
+      {
+        "id": "d",
+        "text": "Não é permitido mencionar séculos passados em temas sobre tecnologia digital.",
+        "wrongExplanation": "Processos industriais passados podem contextualizar muito bem o avanço tecnológico e o consumo atual, desde que haja ponte argumentativa clara."
+      },
+      {
+        "id": "e",
+        "text": "O conector 'Dessa forma' só pode ser utilizado após citações de livros literários.",
+        "wrongExplanation": "Conectores conclusivos podem ser usados após qualquer contextualização, desde que haja relação lógica de decorrência entre as ideias."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "Em vez de focar a lógica industrial de produção em massa e geração crescente de resíduos, o parágrafo descreve detalhes históricos isolados e salta abruptamente para o lixo eletrônico sem construir relação lógica.",
+    "didacticTip": "Ao resumir um fato histórico na introdução, destaque apenas o aspecto que explica o tema atual (por exemplo, o início da produção em larga escala e do consumo intensivo).",
+    "practicalExample": "Desde a Revolução Industrial, o modelo produtivo consolidou a extração intensiva de recursos e o consumo acelerado. Como desdobramento contemporâneo dessa lógica, o descarte irregular de lixo eletrônico cresce no Brasil pela obsolescência programada e pela precariedade da logística reversa."
+  },
+  {
+    "id": "contextualizacao-historica-cultural-social-07",
+    "topicId": "contextualizacao-historica-cultural-social",
+    "difficulty": "intermediario",
+    "theme": "Combate ao preconceito linguístico no Brasil",
+    "prompt": "Qual alternativa apresenta uma contextualização cultural mais pertinente e bem articulada para uma introdução sobre o preconceito linguístico no Brasil?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A língua portuguesa surgiu do latim falado pelos soldados romanos na Península Ibérica há mais de dois mil anos. Portanto, ninguém deve zombar do sotaque alheio nas escolas.",
+        "wrongExplanation": "A origem romana do português não explica por si só por que certas variedades brasileiras são estigmatizadas socialmente hoje."
+      },
+      {
+        "id": "b",
+        "text": "A cultura brasileira associa historicamente a norma urbana de prestígio ao status social, estigmatizando falares regionais e populares. Esse julgamento excludente alimenta o preconceito linguístico, sustentado pela desigualdade educacional e pela intolerância cultural."
+      },
+      {
+        "id": "c",
+        "text": "No Brasil, as pessoas gostam muito de usar gírias na internet e de abreviar palavras em mensagens rápidas. Assim, a língua está sempre mudando.",
+        "wrongExplanation": "A observação reduz o debate a gírias digitais e não problematiza a discriminação social contra variedades linguísticas."
+      },
+      {
+        "id": "d",
+        "text": "Muitos escritores importantes publicaram romances famosos no século XIX usando vocabulário culto. Logo, a gramática normativa é essencial para todos os cidadãos.",
+        "wrongExplanation": "O trecho valoriza apenas o padrão culto sem contextualizar a exclusão sofrida por falantes de variedades não prestigiadas."
+      },
+      {
+        "id": "e",
+        "text": "Em diversos países do mundo existem vários idiomas diferentes falados pela população local. Desse modo, aprender línguas estrangeiras abre oportunidades profissionais.",
+        "wrongExplanation": "O texto desvia para o multilinguismo internacional e o ensino de idiomas estrangeiros, fugindo do preconceito linguístico interno."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A opção contextualiza o fenômeno cultural da hierarquização social das variedades da língua e articula diretamente essa base cultural à tese e a dois argumentos claros.",
+    "didacticTip": "Em temas ligados a estigmas e preconceitos, mostre como a cultura associa determinado traço a prestígio ou inferioridade social.",
+    "practicalExample": "Na cultura brasileira, a valorização exclusiva da norma de prestígio costuma ser associada à superioridade intelectual, marginalizando variedades regionais e periféricas. Esse cenário perpetua o preconceito linguístico devido à desigualdade escolar e à intolerância à diversidade cultural."
+  },
+  {
+    "id": "contextualizacao-historica-cultural-social-08",
+    "topicId": "contextualizacao-historica-cultural-social",
+    "difficulty": "intermediario",
+    "theme": "Envelhecimento da população brasileira e desafios previdenciários e urbanos",
+    "excerpt": "Nas últimas décadas, a ampliação do acesso à saúde básica e a redução das taxas de natalidade alteraram profundamente a pirâmide etária brasileira, elevando a expectativa de vida da população. Diante dessa transformação demográfica e social, o Brasil ainda falha em assegurar plena inclusão à pessoa idosa, em virtude da falta de acessibilidade urbana e da fragilidade nas políticas de cuidado.",
+    "prompt": "Por que a contextualização social presente na primeira frase torna essa introdução consistente?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque lista todos os países europeus que envelheceram antes do Brasil no século XX.",
+        "wrongExplanation": "O trecho não cita países europeus; concentra-se diretamente na transição demográfica brasileira."
+      },
+      {
+        "id": "b",
+        "text": "Porque substitui a necessidade de mencionar o recorte específico da pessoa idosa na tese.",
+        "wrongExplanation": "A segunda frase menciona explicitamente 'plena inclusão à pessoa idosa' e apresenta dois argumentos delimitados."
+      },
+      {
+        "id": "c",
+        "text": "Porque fundamenta o debate em uma mudança demográfica real e diretamente ligada às demandas atuais de inclusão."
+      },
+      {
+        "id": "d",
+        "text": "Porque prova que o Brasil já resolveu todos os problemas de saúde pública e saneamento.",
+        "wrongExplanation": "Reconhecer avanços na expectativa de vida não significa afirmar que todos os problemas sanitários foram resolvidos, mas sim situar o envelhecimento populacional."
+      },
+      {
+        "id": "e",
+        "text": "Porque adota uma perspectiva puramente afetiva sobre a convivência familiar com avós.",
+        "wrongExplanation": "A abordagem é sociodemográfica e estrutural (saúde, natalidade, acessibilidade urbana, políticas de cuidado), não afetiva ou sentimental."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Contextualizar a transição demográfica (queda da natalidade e aumento da longevidade) explica socialmente por que o tema da inclusão da pessoa idosa se tornou urgente no país.",
+    "didacticTip": "Contextualizações sociais não precisam ser antigas: transformações demográficas, laborais ou tecnológicas recentes são excelentes pontos de partida quando ligadas ao tema.",
+    "practicalExample": "A transição demográfica brasileira, marcada pelo aumento da expectativa de vida, tem ampliado expressivamente a parcela idosa da população. Contudo, a integração digna desse grupo ainda enfrenta barreiras devido ao etarismo social e à infraestrutura urbana pouco acessível."
+  },
+  {
+    "id": "contextualizacao-historica-cultural-social-09",
+    "topicId": "contextualizacao-historica-cultural-social",
+    "difficulty": "intermediario",
+    "theme": "Combate à intolerância religiosa no Brasil",
+    "excerpt": "Durante o período colonial brasileiro, a Constituição de 1988 garantiu a liberdade de culto, mas ainda assim houve perseguição às religiões de matriz africana. Hoje, essa intolerância persiste na sociedade devido ao racismo estrutural e à falta de efetivação das leis de proteção.",
+    "prompt": "Qual erro factual ou histórico compromete a credibilidade da contextualização nessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Afirmar que houve perseguição histórica às religiões de matriz africana no Brasil.",
+        "wrongExplanation": "A perseguição histórica às religiões afro-brasileiras é um fato histórico amplamente documentado."
+      },
+      {
+        "id": "b",
+        "text": "Relacionar a intolerância religiosa contemporânea ao racismo estrutural.",
+        "wrongExplanation": "A relação entre intolerância contra religiões de matriz africana e racismo estrutural é pertinente e reconhecida."
+      },
+      {
+        "id": "c",
+        "text": "Mencionar falhas na efetivação das leis de proteção como argumento.",
+        "wrongExplanation": "Apontar a distância entre previsão legal e efetivação prática é um argumento válido na tese."
+      },
+      {
+        "id": "d",
+        "text": "Cometer anacronismo histórico ao situar a Constituição de 1988 no período colonial brasileiro."
+      },
+      {
+        "id": "e",
+        "text": "Iniciar a segunda frase com o advérbio temporal 'Hoje' para retomar o problema.",
+        "wrongExplanation": "Usar 'Hoje' ou 'Atualmente' na segunda frase é recurso comum para trazer o contexto histórico até o presente."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "A Constituição de 1988 pertence ao Brasil republicano contemporâneo (redemocratização), não ao período colonial (1500-1822). Misturar períodos distintos gera anacronismo grave.",
+    "didacticTip": "Sempre confira a coerência cronológica das suas referências históricas antes de finalizar a introdução, separando claramente período colonial, império e república.",
+    "practicalExample": "Desde o período colonial, religiões de matriz africana sofreram repressão institucional e estigmatização no Brasil. Embora a Constituição de 1988 assegure hoje a liberdade de crença, a intolerância religiosa persiste devido ao racismo estrutural e à impunidade."
+  },
+  {
+    "id": "contextualizacao-historica-cultural-social-10",
+    "topicId": "contextualizacao-historica-cultural-social",
+    "difficulty": "intermediario",
+    "theme": "Cultura da automedicação e riscos à saúde pública",
+    "prompt": "Qual das introduções abaixo integra a contextualização cultural à tese com maior concisão e objetividade, sem se alongar em relatos narrativos desnecessários?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Na Idade Média, as pessoas usavam ervas medicinais nas aldeias europeias e muitos curandeiros faziam misturas em caldeirões, até que surgiram as primeiras farmácias modernas na Europa e depois no Brasil império. Assim, hoje muita gente toma remédio sem receita.",
+        "wrongExplanation": "O trecho gasta espaço contando uma narrativa histórica superficial e distante em vez de construir uma tese articulada."
+      },
+      {
+        "id": "b",
+        "text": "Todo mundo já sentiu dor de cabeça alguma vez na vida e foi até a gaveta de casa procurar um comprimido rápido para voltar logo às tarefas do dia a dia sem perder tempo no posto de saúde.",
+        "wrongExplanation": "A abertura adota tom narrativo cotidiano e pessoal ('todo mundo já sentiu'), inadequado ao registro formal dissertativo."
+      },
+      {
+        "id": "c",
+        "text": "Antigamente não existia internet para pesquisar sintomas médicos e as famílias perguntavam aos vizinhos mais velhos quais remédios deveriam comprar na farmácia do bairro.",
+        "wrongExplanation": "Trata-se de uma descrição anedótica e imprecisa que não delimita nem problematiza o tema da automedicação."
+      },
+      {
+        "id": "d",
+        "text": "A saúde é um bem precioso que acompanha a humanidade desde a Antiguidade Clássica, passando por Hipócrates e pelos avanços da medicina moderna até os hospitais contemporâneos.",
+        "wrongExplanation": "A frase faz um passeio histórico panorâmico e genérico sem sequer mencionar a cultura da automedicação."
+      },
+      {
+        "id": "e",
+        "text": "Na cultura contemporânea marcada pelo imediatismo, a busca por alívio rápido frequentemente substitui o acompanhamento médico adequado. Esse hábito reflete-se na naturalização da automedicação no Brasil, agravada pela facilidade de acesso a fármacos sem prescrição e pelas dificuldades de atendimento na rede de saúde."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "Em apenas duas frases equilibradas, o texto apresenta uma contextualização cultural precisa (cultura do imediatismo), delimita o tema no Brasil e antecipa dois argumentos claros.",
+    "didacticTip": "Limite a contextualização inicial a uma ou duas frases diretas; ela deve funcionar como trampolim para a tese, nunca ocupar quase todo o parágrafo.",
+    "practicalExample": "Pautada pelo imediatismo cotidiano, parte da sociedade brasileira recorre a soluções rápidas para desconfortos físicos. Essa cultura normaliza a automedicação, impulsionada pelo acesso facilitado a medicamentos e pela morosidade no atendimento clínico."
+  },
+  {
+    "id": "contextualizacao-historica-cultural-social-11",
+    "topicId": "contextualizacao-historica-cultural-social",
+    "difficulty": "intermediario",
+    "theme": "Exclusão digital e acesso a serviços públicos essenciais",
+    "excerpt": "Com a digitalização acelerada de serviços bancários, previdenciários e educacionais no Brasil recente, a conexão à internet tornou-se condição prática para o exercício cotidiano da cidadania. Entretanto, milhões de brasileiros ainda permanecem à margem desse processo, em razão da desigualdade de infraestrutura regional e da baixa literacia digital.",
+    "prompt": "Como a contextualização social da primeira frase favorece a construção da tese nesse parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ela mostra que a internet deixou de ser mero lazer para se tornar requisito de acesso a direitos básicos, tornando mais grave a exclusão."
+      },
+      {
+        "id": "b",
+        "text": "Ela defende que os bancos e escolas deveriam abandonar imediatamente qualquer atendimento digital.",
+        "wrongExplanation": "A introdução constata a digitalização como realidade social para problematizar quem ficou de fora, sem propor o fim dos serviços digitais."
+      },
+      {
+        "id": "c",
+        "text": "Ela comprova que apenas estudantes do Ensino Médio precisam de acesso à rede no Brasil.",
+        "wrongExplanation": "Ao citar serviços bancários, previdenciários e educacionais, o texto abrange diferentes faixas etárias e esferas da vida cidadã."
+      },
+      {
+        "id": "d",
+        "text": "Ela dispensa a apresentação de causas para a exclusão digital na segunda frase do parágrafo.",
+        "wrongExplanation": "Pelo contrário, a segunda frase apresenta explicitamente duas causas: desigualdade de infraestrutura regional e baixa literacia digital."
+      },
+      {
+        "id": "e",
+        "text": "Ela limita a análise a aspectos históricos do século XIX, evitando discutir o cenário atual.",
+        "wrongExplanation": "O foco da primeira frase é justamente a transformação social contemporânea da digitalização de serviços no Brasil."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "Ao situar que serviços essenciais migraram para o meio digital, a contextualização social eleva o peso argumentativo do problema: ficar desconectado significa perder acesso concreto à cidadania.",
+    "didacticTip": "Contextualizações sociais ganham força quando mostram como uma mudança recente da sociedade criou uma nova exigência que aprofunda desigualdades já existentes.",
+    "practicalExample": "A migração de serviços essenciais para plataformas virtuais transformou a conectividade em condição básica de participação social. Todavia, a exclusão digital persiste no Brasil devido às disparidades regionais de infraestrutura e à falta de capacitação tecnológica."
+  },
+  {
+    "id": "contextualizacao-historica-cultural-social-12",
+    "topicId": "contextualizacao-historica-cultural-social",
+    "difficulty": "dificil",
+    "theme": "Desvalorização do trabalho doméstico e heranças sociais no Brasil",
+    "excerpt": "No Brasil colonial e imperial, as tarefas domésticas e de cuidado recaíam majoritariamente sobre mulheres negras escravizadas, consolidando uma associação social entre trabalho doméstico e subalternidade. Embora o país tenha avançado na legislação trabalhista contemporânea, a desvalorização dessas trabalhadoras persiste como herança estrutural, sustentada pelo racismo histórico e pela informalidade recorrente no setor.",
+    "prompt": "Qual característica explica a eficácia argumentativa dessa contextualização histórico-social?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O texto restringe o problema ao período imperial, isentando a sociedade atual de responsabilidade.",
+        "wrongExplanation": "O trecho usa o período colonial e imperial para explicar a raiz do estigma que 'persiste como herança estrutural' no presente."
+      },
+      {
+        "id": "b",
+        "text": "Ela estabelece continuidade causal entre uma estrutura histórica específica e os dois fatores contemporâneos apresentados na tese."
+      },
+      {
+        "id": "c",
+        "text": "A introdução evita mencionar qualquer grupo social específico para manter neutralidade absoluta.",
+        "wrongExplanation": "A introdução identifica com precisão histórica o papel imposto às mulheres negras escravizadas, o que enriquece a análise social."
+      },
+      {
+        "id": "d",
+        "text": "O segundo período nega a influência do passado ao citar o avanço da legislação trabalhista.",
+        "wrongExplanation": "O conector 'Embora' reconhece o avanço legal justamente para destacar que, apesar dele, a herança histórica continua produzindo desvalorização."
+      },
+      {
+        "id": "e",
+        "text": "A referência histórica substitui a necessidade de tese e de apresentação de argumentos.",
+        "wrongExplanation": "A segunda frase contém claramente a tese ('persiste como herança estrutural') e dois argumentos ('racismo histórico' e 'informalidade recorrente')."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A contextualização não funciona como mero enfeite cronológico: ela explica a origem simbólica da subalternidade do trabalho doméstico e conecta diretamente essa raiz ao racismo histórico e à informalidade atual.",
+    "didacticTip": "Para que a história trabalhe a favor da sua tese, mostre o mecanismo que nasceu no passado e sobrevive no presente (como uma associação simbólica, desigualdade ou modelo econômico).",
+    "practicalExample": "A herança escravocrata brasileira consolidou a naturalização da subalternidade no trabalho doméstico realizado sobretudo por mulheres negras. Apesar dos marcos legais recentes, essa desvalorização perdura em razão do racismo estrutural e da elevada informalidade laboral."
+  },
+  {
+    "id": "contextualizacao-historica-cultural-social-13",
+    "topicId": "contextualizacao-historica-cultural-social",
+    "difficulty": "dificil",
+    "theme": "Discursos de ódio e intolerância nas redes sociais",
+    "excerpt": "No século XVIII, o Iluminismo europeu valorizou a razão científica, a separação entre Igreja e Estado e o fim dos privilégios absolutistas na França. No Brasil atual, os discursos de ódio nas redes sociais crescem devido ao anonimato digital e à polarização afetiva.",
+    "prompt": "Considerando a articulação entre contextualização histórica e tema, qual falha sutil enfraquece a coesão desse parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O Iluminismo não ocorreu no século XVIII e não defendeu a razão científica.",
+        "wrongExplanation": "O Iluminismo realmente ocorreu no século XVIII e valorizou a razão científica e a crítica ao absolutismo."
+      },
+      {
+        "id": "b",
+        "text": "Os dois fatores finais (anonimato digital e polarização afetiva) não têm relação com redes sociais.",
+        "wrongExplanation": "Ambos os fatores são pertinentes à dinâmica dos discursos de ódio nas redes sociais; o problema está na transição com a primeira frase."
+      },
+      {
+        "id": "c",
+        "text": "Falta explicitar qual princípio iluminista (como a tolerância e o debate racional) entra em contraste com a intolerância digital atual."
+      },
+      {
+        "id": "d",
+        "text": "Não é possível comparar a Europa do século XVIII com a sociedade brasileira contemporânea em nenhuma circunstância.",
+        "wrongExplanation": "Comparar ideais iluministas (como liberdade com respeito e tolerância) com dilemas atuais no Brasil é válido quando a ponte lógica é explicitada."
+      },
+      {
+        "id": "e",
+        "text": "A introdução deveria ter três parágrafos separados para explicar primeiro a Revolução Francesa.",
+        "wrongExplanation": "A introdução deve compor um único parágrafo conciso; detalhar a Revolução Francesa só aumentaria o desvio."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Ao citar aspectos iluministas sem destacar a tolerância e o diálogo racional, e passar bruscamente para 'No Brasil atual', o texto cria duas frases paralelas sem ponte lógica explícita.",
+    "didacticTip": "Sempre que usar um movimento histórico como o Iluminismo, selecione o conceito exato dele que dialoga com seu tema e marque a transição com um conector claro.",
+    "practicalExample": "O Iluminismo do século XVIII consolidou a defesa da tolerância e do debate racional como pilares da convivência pública. Contudo, nas redes sociais brasileiras, a propagação de discursos de ódio contraria esse ideal, impulsionada pela sensação de anonimato e pela polarização algorítmica."
+  },
+  {
+    "id": "contextualizacao-historica-cultural-social-14",
+    "topicId": "contextualizacao-historica-cultural-social",
+    "difficulty": "dificil",
+    "theme": "Desafios da preservação das línguas e culturas indígenas no Brasil",
+    "prompt": "Qual opção apresenta uma contextualização histórico-cultural concisa, precisa e organicamente integrada à tese sobre o risco de desaparecimento das línguas indígenas no Brasil?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Quando os portugueses chegaram em 1500, encontraram muitos povos que falavam diversas línguas, usavam arcos, viviam em ocas e pescavam nos rios. Hoje, muitas línguas indígenas correm risco de sumir porque há poucos investimentos.",
+        "wrongExplanation": "A primeira frase apresenta detalhes etnográficos genéricos ('arcos', 'ocas', 'pescavam') sem focar o processo histórico de apagamento linguístico."
+      },
+      {
+        "id": "b",
+        "text": "Todas as línguas do planeta evoluem com o passar do tempo e algumas palavras antigas deixam de ser usadas pelos jovens. Assim, o desaparecimento de idiomas indígenas é um fenômeno natural e inevitável.",
+        "wrongExplanation": "Tratar a perda de línguas indígenas como mero fenômeno natural apaga a violência histórica e as falhas de proteção estatal."
+      },
+      {
+        "id": "c",
+        "text": "O Brasil possui uma enorme biodiversidade florestal que precisa ser protegida por leis ambientais rigorosas. Dessa forma, os idiomas indígenas devem ser ensinados em todas as faculdades.",
+        "wrongExplanation": "A abertura trata apenas de biodiversidade florestal e salta para uma proposta escolar sem contextualizar o problema linguístico."
+      },
+      {
+        "id": "d",
+        "text": "Desde o processo colonizador, a imposição do português como língua dominante reprimiu diversos idiomas originários no Brasil. Como reflexo dessa trajetória, a preservação das línguas indígenas segue ameaçada pela fragilidade da educação escolar diferenciada e pelas pressões sobre seus territórios."
+      },
+      {
+        "id": "e",
+        "text": "A língua portuguesa é falada por milhões de pessoas em vários continentes graças às grandes navegações. Portanto, preservar línguas indígenas ajuda o turismo cultural.",
+        "wrongExplanation": "A contextualização valoriza a expansão do português sem problematizar o apagamento indígena e reduz a questão ao turismo."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "A alternativa sintetiza em uma frase o processo histórico de imposição linguística colonial e o articula diretamente aos dois eixos atuais que ameaçam as línguas indígenas: lacunas na educação diferenciada e pressões territoriais.",
+    "didacticTip": "Em temas sobre grupos historicamente vulnerabilizados, identifique o mecanismo histórico de exclusão ou apagamento em uma frase objetiva antes de trazer a tese.",
+    "practicalExample": "A hegemonia linguística imposta desde a colonização marginalizou centenas de idiomas originários no território brasileiro. Ainda hoje, a sobrevivência dessas línguas é ameaçada pela insuficiência do ensino bilíngue diferenciado e pela invasão de terras indígenas."
+  },
+  {
+    "id": "contextualizacao-historica-cultural-social-15",
+    "topicId": "contextualizacao-historica-cultural-social",
+    "difficulty": "dificil",
+    "theme": "Estigma social em torno do ensino técnico e profissionalizante no Brasil",
+    "excerpt": "Desde a sociedade escravocrata brasileira, consolidou-se culturalmente a divisão hierárquica entre o trabalho intelectual, reservado às elites, e o trabalho manual, associado à subalternidade. Ainda que a economia contemporânea demande intensa qualificação técnica, esse preconceito histórico-cultural persiste sobre o ensino profissionalizante, reforçado pela valorização exclusiva do diploma universitário tradicional e pela carência de integração entre escolas técnicas e mundo produtivo.",
+    "prompt": "Qual avaliação analisa corretamente a construção da contextualização nessa introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A introdução comete erro ao relacionar cultura elitista do passado ao preconceito atual contra cursos técnicos.",
+        "wrongExplanation": "A sociologia e a história da educação no Brasil reconhecem amplamente a relação entre o passado escravocrata e o estigma histórico sobre ofícios manuais e técnicos."
+      },
+      {
+        "id": "b",
+        "text": "O trecho é incoerente porque afirma que o ensino técnico não tem utilidade na economia atual.",
+        "wrongExplanation": "O texto afirma exatamente o contrário: que 'a economia contemporânea demande intensa qualificação técnica'."
+      },
+      {
+        "id": "c",
+        "text": "A contextualização falha por não citar o nome de nenhuma instituição técnica específica do país.",
+        "wrongExplanation": "Não é necessário citar siglas ou nomes de instituições específicas para construir uma contextualização histórico-cultural consistente."
+      },
+      {
+        "id": "d",
+        "text": "A última frase foge do tema ao mencionar a carência de integração com o mundo produtivo.",
+        "wrongExplanation": "A integração entre formação técnica e mercado produtivo é um dos argumentos mais pertinentes ao debate sobre valorização do ensino profissionalizante."
+      },
+      {
+        "id": "e",
+        "text": "O parágrafo articula de forma coesa a origem histórico-cultural do estigma sobre ofícios manuais às barreiras contemporâneas enfrentadas pelo ensino técnico."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "A introdução combina com precisão a dimensão histórica (legado escravocrata) e cultural (hierarquia entre trabalho intelectual e manual), contrastando-a à demanda atual e apresentando dois argumentos sólidos.",
+    "didacticTip": "Unir 'origem histórica' + 'valor cultural resultante' + 'contraste com a demanda atual' produz introduções de alta maturidade argumentativa.",
+    "practicalExample": "A herança colonial brasileira associou historicamente o trabalho manual à subalternidade e o saber acadêmico ao privilégio. Embora o mercado atual valorize competências tecnológicas, o ensino técnico ainda sofre estigma social devido a essa hierarquia cultural e à baixa articulação entre escola e setor produtivo."
+  }
+]

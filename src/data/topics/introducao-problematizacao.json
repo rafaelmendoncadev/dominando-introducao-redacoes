@@ -1,0 +1,630 @@
+[
+  {
+    "id": "introducao-problematizacao-01",
+    "topicId": "introducao-problematizacao",
+    "difficulty": "facil",
+    "theme": "Mobilidade urbana sustentável nas grandes cidades",
+    "excerpt": "Embora o transporte coletivo seja essencial para o deslocamento diário da população trabalhadora, a baixa qualidade da frota e o alto custo das tarifas nas metrópoles brasileiras agravam os congestionamentos e ampliam a exclusão socioespacial.",
+    "prompt": "O que caracteriza a estratégia de problematização nesse parágrafo introdutório?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A explicitação do conflito entre a importância social do transporte coletivo e a realidade precária enfrentada pelos usuários."
+      },
+      {
+        "id": "b",
+        "text": "A descrição neutra da história dos ônibus e trens sem indicar nenhum impacto negativo na vida urbana."
+      ,
+        "wrongExplanation": "O trecho não é neutro nem histórico; ele denuncia a baixa qualidade da frota, o custo alto e a exclusão socioespacial."
+      },
+      {
+        "id": "c",
+        "text": "A apresentação de uma opinião pessoal sem apontar consequências concretas do problema nas cidades."
+      ,
+        "wrongExplanation": "O texto aponta consequências específicas e verificáveis, como congestionamentos e exclusão socioespacial."
+      },
+      {
+        "id": "d",
+        "text": "A defesa de que o transporte individual resolve todos os entraves de deslocamento nas metrópoles."
+      ,
+        "wrongExplanation": "O foco crítico recai sobre as falhas do transporte coletivo e seus reflexos urbanos, sem defender o transporte individual."
+      },
+      {
+        "id": "e",
+        "text": "O uso de uma pergunta direcionada diretamente ao leitor para que ele decida se o trânsito é ruim."
+      ,
+        "wrongExplanation": "Não há pergunta ao leitor; o parágrafo afirma diretamente o problema em um período declarativo."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "Problematizar na introdução consiste em evidenciar uma contradição ou falha concreta, mostrando por que o tema exige análise crítica e não é apenas uma descrição informativa.",
+    "didacticTip": "Mostre logo na introdução o choque entre o que deveria ocorrer e o que prejudica a sociedade na prática.",
+    "practicalExample": "Apesar de a mobilidade urbana ser condição básica para o acesso à cidade, a precarização do transporte público no Brasil penaliza trabalhadores com longas esperas e tarifas elevadas."
+  },
+  {
+    "id": "introducao-problematizacao-02",
+    "topicId": "introducao-problematizacao",
+    "difficulty": "facil",
+    "theme": "Inclusão digital e acesso à internet nas escolas",
+    "prompt": "Qual opção exemplifica uma introdução verdadeiramente problematizadora, e não meramente expositiva?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A internet surgiu no século XX e hoje conecta computadores, celulares e tablets em diversos países do mundo."
+      ,
+        "wrongExplanation": "Essa frase apenas informa um fato geral sobre a criação da internet, sem apresentar conflito, falha ou tese crítica."
+      },
+      {
+        "id": "b",
+        "text": "Apesar de a tecnologia ampliar possibilidades de aprendizagem, a falta de conectividade em escolas públicas acentua a desigualdade educacional no Brasil."
+      },
+      {
+        "id": "c",
+        "text": "Muitos estudantes utilizam celulares diariamente para acessar redes sociais, jogos eletrônicos e plataformas de vídeo."
+      ,
+        "wrongExplanation": "Trata-se de uma constatação cotidiana descritiva, sem indicar qual é o impasse social ou educacional a ser debatido."
+      },
+      {
+        "id": "d",
+        "text": "O ambiente virtual reúne grande quantidade de sites educativos, enciclopédias digitais e dicionários disponíveis gratuitamente."
+      ,
+        "wrongExplanation": "A frase apenas enumera recursos da rede, mantendo um tom informativo positivo sem problematização."
+      },
+      {
+        "id": "e",
+        "text": "A informática é uma área do conhecimento que evoluiu bastante nas últimas décadas em todo o planeta."
+      ,
+        "wrongExplanation": "Essa declaração vaga e óbvia não recorta o tema escolar nem apresenta tensão argumentativa."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A formulação correta confronta o potencial positivo da tecnologia com a carência de acesso na rede pública, destacando uma desigualdade concreta que sustenta a discussão.",
+    "didacticTip": "Evite aberturas apenas informativas; transforme a constatação em um impasse social claro usando conectivos de contraste.",
+    "practicalExample": "Ainda que o ensino contemporâneo dependa cada vez mais de ferramentas digitais, a ausência de internet de qualidade nas escolas periféricas aprofunda o fosso entre estudantes."
+  },
+  {
+    "id": "introducao-problematizacao-03",
+    "topicId": "introducao-problematizacao",
+    "difficulty": "facil",
+    "theme": "Cyberbullying entre adolescentes",
+    "excerpt": "O ambiente virtual tornou-se espaço central de socialização para crianças e adolescentes brasileiros. No entanto, sob a falsa sensação de anonimato nas telas, casos de agressão psicológica e perseguição digital multiplicam-se, gerando sofrimento emocional e evasão escolar.",
+    "prompt": "Em qual elemento do parágrafo se concentra a problematização construída pelo autor?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Na afirmação inicial de que jovens utilizam a internet para conversar com amigos."
+      ,
+        "wrongExplanation": "A primeira frase apenas contextualiza o papel das redes na socialização, antes de introduzir o conflito."
+      },
+      {
+        "id": "b",
+        "text": "Na indicação de que as escolas brasileiras oferecem acesso irrestrito a computadores."
+      ,
+        "wrongExplanation": "O trecho não faz essa afirmação; ele trata do impacto das agressões virtuais sobre a permanência escolar."
+      },
+      {
+        "id": "c",
+        "text": "Na denúncia de que o suposto anonimato online favorece agressões virtuais com graves danos emocionais e escolares."
+      },
+      {
+        "id": "d",
+        "text": "Na recomendação técnica de aplicativos para bloquear mensagens indesejadas no celular."
+      ,
+        "wrongExplanation": "Não há menção a aplicativos ou ferramentas técnicas de bloqueio no parágrafo apresentado."
+      },
+      {
+        "id": "e",
+        "text": "Na comparação estatística entre violências ocorridas em diferentes estados do país."
+      ,
+        "wrongExplanation": "O texto não traz estatísticas nem comparações regionais entre estados brasileiros."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Após contextualizar a importância das telas, o autor usa 'No entanto' para expor a face problemática: o uso do anonimato para praticar violências que prejudicam a saúde emocional e a vida escolar.",
+    "didacticTip": "Depois de situar o tema no primeiro período, revele o lado crítico do fenômeno indicando quem sofre e por quê.",
+    "practicalExample": "As redes sociais aproximam jovens de diferentes lugares, mas também servem de palco para hostilidades anônimas. Esse cenário transforma o cyberbullying em grave ameaça à saúde mental juvenil."
+  },
+  {
+    "id": "introducao-problematizacao-04",
+    "topicId": "introducao-problematizacao",
+    "difficulty": "facil",
+    "theme": "Consumo de álcool entre jovens",
+    "excerpt": "(Trecho de redação estudantil) O álcool é uma droga lícita vendida em mercados e bares do Brasil. Os jovens gostam de ir a festas nos fins de semana. Será que isso é bom ou ruim para a sociedade?",
+    "prompt": "Qual defeito prejudica a problematização nessa introdução estudantil?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A menção ao fato de o álcool ser uma substância legalmente comercializada no país."
+      ,
+        "wrongExplanation": "Informar que o álcool é lícito é um dado verdadeiro e pertinente; o problema está na condução rasa e na pergunta final."
+      },
+      {
+        "id": "b",
+        "text": "O fato de o parágrafo mencionar adolescentes e jovens em um tema sobre juventude."
+      ,
+        "wrongExplanation": "Manter o foco nos jovens respeita o recorte temático proposto e não configura defeito."
+      },
+      {
+        "id": "c",
+        "text": "A presença de períodos curtos em vez de uma única frase extensa de seis linhas."
+      ,
+        "wrongExplanation": "Frases curtas favorecem a leitura; o defeito real está na falta de análise crítica e de posicionamento."
+      },
+      {
+        "id": "d",
+        "text": "A simplificação do comportamento juvenil somada a uma pergunta vaga que deixa a tese indefinida."
+      },
+      {
+        "id": "e",
+        "text": "O emprego excessivo de termos científicos da medicina sobre o metabolismo hepático."
+      ,
+        "wrongExplanation": "O trecho não usa termos médicos ou científicos; ao contrário, peca pela superficialidade coloquial."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "Dizer que 'os jovens gostam de ir a festas' reduz um problema de saúde pública a um estereótipo, e encerrar com 'Será que isso é bom ou ruim?' evita assumir uma tese clara.",
+    "didacticTip": "Se usar pergunta na introdução, nunca termine o parágrafo nela de forma vaga; responda com seu ponto de vista.",
+    "practicalExample": "Embora a venda de bebidas alcoólicas a menores seja proibida por lei, a naturalização do consumo precoce em eventos sociais e a exposição publicitária agravam riscos à saúde juvenil."
+  },
+  {
+    "id": "introducao-problematizacao-05",
+    "topicId": "introducao-problematizacao",
+    "difficulty": "facil",
+    "theme": "Poluição dos oceanos por resíduos plásticos",
+    "excerpt": "A praticidade das embalagens descartáveis impulsionou o uso cotidiano de plásticos em larga escala. Contudo, o descarte inadequado e a baixa taxa de reciclagem convertem esse material em ameaça persistente à biodiversidade marinha e às comunidades costeiras.",
+    "prompt": "Qual palavra ou expressão marca a virada da contextualização para a problematização no texto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "'em larga escala'"
+      ,
+        "wrongExplanation": "Essa locução apenas intensifica a dimensão do uso cotidiano do plástico na frase inicial."
+      },
+      {
+        "id": "b",
+        "text": "'A praticidade'"
+      ,
+        "wrongExplanation": "'A praticidade' inicia a contextualização apresentando o lado funcional do uso de embalagens descartáveis."
+      },
+      {
+        "id": "c",
+        "text": "'uso cotidiano'"
+      ,
+        "wrongExplanation": "Essa expressão faz parte da constatação inicial sobre o hábito de consumo antes do contraste crítico."
+      },
+      {
+        "id": "d",
+        "text": "'biodiversidade marinha'"
+      ,
+        "wrongExplanation": "Essa expressão nomeia um dos elementos afetados pelo problema, já no final da frase."
+      },
+      {
+        "id": "e",
+        "text": "'Contudo'"
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "O conector adversativo 'Contudo' sinaliza a mudança de perspectiva, contrapondo a praticidade inicial aos impactos ambientais graves do descarte incorreto.",
+    "didacticTip": "Conjunções adversativas como 'contudo', 'entretanto' e 'todavia' são ferramentas diretas para iniciar a problematização.",
+    "practicalExample": "O plástico revolucionou a conservação de alimentos e produtos. Contudo, a dependência de descartáveis somada à coleta seletiva insuficiente compromete os ecossistemas marinhos."
+  },
+  {
+    "id": "introducao-problematizacao-06",
+    "topicId": "introducao-problematizacao",
+    "difficulty": "intermediario",
+    "theme": "Valorização dos professores da educação básica",
+    "excerpt": "O reconhecimento social da docência contrasta fortemente com as condições reais enfrentadas em grande parte das escolas brasileiras. Baixos salários, jornadas exaustivas e sobrecarga administrativa desestimulam novos profissionais e comprometem a qualidade do ensino básico.",
+    "prompt": "Como o segundo período aprofunda a problematização anunciada na primeira frase?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Especifica fatores concretos da crise docente e aponta seus reflexos diretos na atratividade da carreira e no ensino."
+      },
+      {
+        "id": "b",
+        "text": "Apresenta uma citação filosófica para explicar a origem histórica das escolas na Grécia Antiga."
+      ,
+        "wrongExplanation": "Não há citação filosófica nem referência à Grécia Antiga no segundo período do parágrafo."
+      },
+      {
+        "id": "c",
+        "text": "Contradiz a primeira frase ao afirmar que os professores brasileiros trabalham em condições ideais."
+      ,
+        "wrongExplanation": "O segundo período confirma o contraste apontado inicialmente, listando dificuldades reais da carreira."
+      },
+      {
+        "id": "d",
+        "text": "Limita-se a repetir a palavra 'contrasta' sem esclarecer quais dificuldades os professores enfrentam."
+      ,
+        "wrongExplanation": "O período detalha três problemas claros: baixos salários, jornadas exaustivas e sobrecarga administrativa."
+      },
+      {
+        "id": "e",
+        "text": "Desvia o assunto para discutir a infraestrutura das universidades privadas no exterior."
+      ,
+        "wrongExplanation": "O texto mantém o foco estrito nos docentes e na qualidade do ensino básico no Brasil."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A primeira frase apresenta o contraste geral, enquanto a segunda materializa a problematização ao listar fatores objetivos (salários, jornadas, sobrecarga) e suas consequências.",
+    "didacticTip": "Não pare na frase de efeito dizendo que 'há um contraste'; mostre quais fatos comprovam esse problema.",
+    "practicalExample": "Embora o discurso público exalte a importância do professor, a prática cotidiana revela desvalorização salarial e falta de suporte pedagógico, fatores que afastam jovens talentos da licenciatura."
+  },
+  {
+    "id": "introducao-problematizacao-07",
+    "topicId": "introducao-problematizacao",
+    "difficulty": "intermediario",
+    "theme": "Etarismo no mercado de trabalho",
+    "prompt": "Um estudante deseja iniciar uma redação sobre etarismo no mercado de trabalho usando uma pergunta problematizadora. Qual alternativa apresenta esse recurso de maneira eficaz na introdução?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Você já parou para pensar nos idosos que trabalham? Eles sofrem muito preconceito hoje em dia."
+      ,
+        "wrongExplanation": "O uso de 'você' conversa diretamente com o leitor em tom informal e apresenta uma constatação vaga sem tese sólida."
+      },
+      {
+        "id": "b",
+        "text": "Diante do envelhecimento populacional brasileiro, por que profissionais maduros ainda enfrentam barreiras para permanecer no mercado? Essa exclusão reflete estigmas culturais sobre produtividade e reduz o aproveitamento de experiências valiosas."
+      },
+      {
+        "id": "c",
+        "text": "O que é o mercado de trabalho e quantas pessoas têm mais de sessenta anos no mundo atualmente?"
+      ,
+        "wrongExplanation": "Essa é uma pergunta meramente informativa de curiosidade, que não problematiza o preconceito etário nem encaminha tese."
+      },
+      {
+        "id": "d",
+        "text": "Será que as empresas contratam pessoas mais velhas ou preferem apenas jovens recém-formados?"
+      ,
+        "wrongExplanation": "A pergunta fica em aberto, sem resposta argumentativa nem explicação das causas sociais do preconceito."
+      },
+      {
+        "id": "e",
+        "text": "Como podemos resolver rapidamente todos os problemas das pessoas idosas no Brasil inteiro?"
+      ,
+        "wrongExplanation": "Essa pergunta apela para uma resposta simplista e genérica sem antes delimitar o problema do etarismo profissional."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "A construção correta formula uma pergunta crítica ancorada na realidade demográfica e, imediatamente, responde a ela com uma tese clara que aponta estigmas culturais e consequências sociais.",
+    "didacticTip": "A pergunta problematizadora só funciona na dissertação formal se for impessoal e seguida de uma resposta que funciona como tese.",
+    "practicalExample": "Se o país envelhece rapidamente, por que trabalhadores acima dos cinquenta anos são descartados das seleções? A persistência do etarismo decorre de preconceitos sobre adaptação tecnológica e prejudica toda a economia."
+  },
+  {
+    "id": "introducao-problematizacao-08",
+    "topicId": "introducao-problematizacao",
+    "difficulty": "intermediario",
+    "theme": "Sedentarismo e saúde na adolescência",
+    "excerpt": "O avanço das rotinas urbanas e o tempo prolongado diante de telas têm reduzido drasticamente a prática regular de atividades físicas entre adolescentes brasileiros. Como resultado desse cenário, crescem os riscos de doenças crônicas precoces e de comprometimento do bem-estar físico e emocional dessa geração.",
+    "prompt": "Qual estratégia de problematização predomina nesse parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Citação literal de um médico esportivo seguida de um diálogo informal entre estudantes."
+      ,
+        "wrongExplanation": "Não há citação direta nem diálogo no trecho; o texto é inteiramente impessoal e analítico."
+      },
+      {
+        "id": "b",
+        "text": "Contraposição entre uma legislação esportiva antiga e as Olimpíadas modernas."
+      ,
+        "wrongExplanation": "O parágrafo não menciona leis nem competições olímpicas, concentrando-se na rotina juvenil atual."
+      },
+      {
+        "id": "c",
+        "text": "Encadeamento entre causas contemporâneas do sedentarismo e seus impactos prejudiciais sobre a saúde juvenil."
+      },
+      {
+        "id": "d",
+        "text": "Definição dicionarial do substantivo 'sedentarismo' sem relação com o uso de telas."
+      ,
+        "wrongExplanation": "O termo 'sedentarismo' nem sequer aparece no trecho, que aborda o fenômeno por suas causas e consequências."
+      },
+      {
+        "id": "e",
+        "text": "Exaltação dos benefícios do entretenimento digital sem apontar nenhuma desvantagem física."
+      ,
+        "wrongExplanation": "O parágrafo destaca justamente os prejuízos do excesso de telas para a prática de atividades físicas e a saúde."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Problematizar também pode ser feito pela relação causa-consequência: mostrar o que provoca o fenômeno (rotinas urbanas e telas) e por que seus efeitos (doenças precoces) são preocupantes.",
+    "didacticTip": "Relacionar causas concretas a consequências graves logo na introdução demonstra domínio crítico do problema.",
+    "practicalExample": "A sobrecarga acadêmica e a dependência de dispositivos digitais têm afastado jovens dos exercícios físicos, elevando a vulnerabilidade a agravos cardiovasculares e emocionais."
+  },
+  {
+    "id": "introducao-problematizacao-09",
+    "topicId": "introducao-problematizacao",
+    "difficulty": "intermediario",
+    "theme": "Desafios da reciclagem de lixo eletrônico",
+    "excerpt": "A rápida substituição de celulares e computadores impulsionada pela obsolescência programada multiplica a geração de lixo eletrônico no Brasil. ______, a ausência de pontos de descarte acessíveis e a falta de informação sobre os riscos tóxicos desses componentes agravam a contaminação do solo e da água.",
+    "prompt": "Qual expressão articula corretamente o agravamento do problema entre o primeiro e o segundo período?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Por conseguinte, felizmente"
+      ,
+        "wrongExplanation": "'Felizmente' expressa avaliação positiva, contradizendo o agravamento da contaminação ambiental descrito na frase."
+      },
+      {
+        "id": "b",
+        "text": "Em oposição a isso"
+      ,
+        "wrongExplanation": "A segunda frase soma fatores que pioram o descarte de lixo eletrônico, não havendo oposição ao primeiro período."
+      },
+      {
+        "id": "c",
+        "text": "Em resumo final"
+      ,
+        "wrongExplanation": "'Em resumo final' é inadequado para iniciar o segundo período da introdução, pois a discussão ainda está sendo aberta."
+      },
+      {
+        "id": "d",
+        "text": "Somado a esse quadro"
+      },
+      {
+        "id": "e",
+        "text": "Apesar da melhoria ambiental"
+      ,
+        "wrongExplanation": "O texto não menciona nenhuma melhoria ambiental; essa expressão criaria incoerência com o conteúdo do parágrafo."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "'Somado a esse quadro' adiciona novos fatores agravantes (falta de pontos de descarte e desinformação) ao problema da obsolescência programada já apresentado.",
+    "didacticTip": "Quando o segundo período acrescenta novas causas ao problema anunciado no primeiro, use conectores de adição ou soma.",
+    "practicalExample": "A troca frequente de aparelhos eletrônicos aumenta o volume de resíduos tecnológicos. Somado a esse quadro, o desconhecimento sobre o descarte correto eleva os riscos de poluição por metais pesados."
+  },
+  {
+    "id": "introducao-problematizacao-10",
+    "topicId": "introducao-problematizacao",
+    "difficulty": "intermediario",
+    "theme": "Invisibilidade das doenças raras no sistema de saúde",
+    "excerpt": "Embora milhões de brasileiros convivam com algum tipo de doença rara, o diagnóstico tardio e o custo elevado de tratamentos continuam impondo obstáculos severos a esses pacientes. Essa invisibilidade institucional revela lacunas na atenção especializada e na garantia do direito universal à saúde.",
+    "prompt": "Qual é o papel da expressão 'Essa invisibilidade institucional' na construção da problematização?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Negar que existam milhões de brasileiros afetados por enfermidades raras."
+      ,
+        "wrongExplanation": "A expressão retoma e reforça a gravidade da situação enfrentada por esses milhões de pacientes."
+      },
+      {
+        "id": "b",
+        "text": "Mudar o assunto para a falta de hospitais veterinários em áreas rurais do país."
+      ,
+        "wrongExplanation": "O parágrafo trata exclusivamente de pacientes humanos com doenças raras e da atenção especializada em saúde."
+      },
+      {
+        "id": "c",
+        "text": "Concluir o texto afirmando que nenhum paciente precisa de diagnóstico especializado."
+      ,
+        "wrongExplanation": "O trecho critica justamente as lacunas na atenção especializada e no direito universal à saúde."
+      },
+      {
+        "id": "d",
+        "text": "Introduzir um exemplo ficcional de personagem literário com sintomas desconhecidos."
+      ,
+        "wrongExplanation": "Não há personagem literário nem ficção; o foco é uma análise objetiva da realidade institucional."
+      },
+      {
+        "id": "e",
+        "text": "Sintetizar criticamente os entraves citados antes e elevá-los a uma falha estrutural do direito à saúde."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "Ao nomear o diagnóstico tardio e o alto custo como 'Essa invisibilidade institucional', o autor transforma sintomas isolados em uma crítica estrutural consistente na tese.",
+    "didacticTip": "Rotular o problema com um substantivo crítico ('essa invisibilidade', 'tal negligência') fortalece o tom argumentativo da introdução.",
+    "practicalExample": "A demora na identificação de doenças raras e a escassez de centros de referência isolam milhares de famílias. Tal omissão estrutural fere o princípio constitucional da universalidade no atendimento."
+  },
+  {
+    "id": "introducao-problematizacao-11",
+    "topicId": "introducao-problematizacao",
+    "difficulty": "intermediario",
+    "theme": "Consumo consciente e impactos da moda rápida",
+    "excerpt": "A indústria da moda rápida popularizou tendências a preços baixos e renovação constante de coleções. Todavia, por trás dessa aparência de acesso democrático ao vestuário, ocultam-se a exploração de trabalhadores vulneráveis e a geração acelerada de resíduos têxteis.",
+    "prompt": "Que tipo de movimento argumentativo caracteriza a problematização nesse trecho?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Desconstrução de uma aparência positiva inicial para revelar custos sociais e ambientais ocultos."
+      },
+      {
+        "id": "b",
+        "text": "Aceitação acrítica de que roupas baratas trazem apenas benefícios aos consumidores."
+      ,
+        "wrongExplanation": "O termo 'Todavia' rompe justamente com a visão apenas positiva, expondo exploração e poluição."
+      },
+      {
+        "id": "c",
+        "text": "Enumeração de marcas comerciais famosas de vestuário sem análise crítica."
+      ,
+        "wrongExplanation": "Nenhuma marca comercial é citada no texto; a abordagem trata do modelo produtivo da moda rápida."
+      },
+      {
+        "id": "d",
+        "text": "Justificativa moral de que consumidores nunca têm responsabilidade pelos resíduos gerados."
+      ,
+        "wrongExplanation": "O trecho não isenta consumidores; ele destaca os problemas ocultos por trás da lógica da renovação constante."
+      },
+      {
+        "id": "e",
+        "text": "Comparação entre uniformes escolares brasileiros e vestimentas tradicionais europeias."
+      ,
+        "wrongExplanation": "Não há comparação entre uniformes escolares e trajes europeus em nenhum momento do parágrafo."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": "A introdução utiliza a técnica de desmascarar a aparência benéfica ('aparência de acesso democrático') para revelar os problemas reais ('exploração' e 'resíduos têxteis'), gerando forte problematização.",
+    "didacticTip": "Mostrar 'o outro lado' de algo que parece apenas positivo é uma excelente forma de problematizar temas ligados a consumo e tecnologia.",
+    "practicalExample": "Os aplicativos de entrega rápida oferecem comodidade imediata aos consumidores urbanos. Por trás dessa conveniência, porém, persistem jornadas extensas e insegurança financeira para entregadores."
+  },
+  {
+    "id": "introducao-problematizacao-12",
+    "topicId": "introducao-problematizacao",
+    "difficulty": "dificil",
+    "theme": "Acesso à leitura e fechamento de bibliotecas públicas",
+    "excerpt": "(Texto 1) Ler livros é muito importante para melhorar o vocabulário e a criatividade das pessoas. No Brasil, muitas cidades deveriam ter mais bibliotecas públicas para ajudar os jovens a estudar.\n(Texto 2) Embora a leitura seja indispensável à formação crítica e à cidadania, o fechamento progressivo de bibliotecas públicas e a concentração do mercado editorial afastam populações periféricas do acesso ao livro no Brasil.",
+    "prompt": "Qual análise explica com precisão por que o Texto 2 problematiza o tema de maneira superior ao Texto 1?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O Texto 1 problematiza melhor porque já sugere o que as cidades deveriam construir sem precisar analisar causas."
+      ,
+        "wrongExplanation": "Sugerir soluções vagas logo na introdução sem diagnosticar os entraves reais enfraquece a análise problematizadora."
+      },
+      {
+        "id": "b",
+        "text": "O Texto 2 substitui conselhos genéricos pela contradição entre o valor cidadão da leitura e barreiras concretas de acesso."
+      },
+      {
+        "id": "c",
+        "text": "O Texto 2 evita mencionar qualquer grupo social afetado pela falta de livros para manter a neutralidade."
+      ,
+        "wrongExplanation": "O Texto 2 delimita explicitamente as 'populações periféricas' como grupo mais afetado pela barreira de acesso."
+      },
+      {
+        "id": "d",
+        "text": "O Texto 1 é mais crítico porque emprega o adjetivo 'muito importante', que traz maior rigor analítico."
+      ,
+        "wrongExplanation": "Expressões como 'muito importante' são genéricas e imprecisas em comparação com 'indispensável à formação crítica e à cidadania'."
+      },
+      {
+        "id": "e",
+        "text": "Ambos os textos falham igualmente porque não começam com uma citação de autor estrangeiro."
+      ,
+        "wrongExplanation": "Não é obrigatório iniciar a introdução com citação estrangeira; a concessão crítica bem construída do Texto 2 é plenamente válida."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctExplanation": "O Texto 1 fica no lugar-comum ('ler é muito importante') e num conselho vago ('deveriam ter'), enquanto o Texto 2 constrói tensão entre valor formativo e obstáculos reais (fechamento de bibliotecas e concentração editorial).",
+    "didacticTip": "Substitua frases prescritivas vagas ('deveria haver mais...') na introdução pela análise das causas concretas do problema.",
+    "practicalExample": "Apesar de o contato com a literatura ampliar o repertório cultural dos estudantes, o alto preço dos livros e a escassez de bibliotecas comunitárias restringem esse hábito a parcelas privilegiadas."
+  },
+  {
+    "id": "introducao-problematizacao-13",
+    "topicId": "introducao-problematizacao",
+    "difficulty": "dificil",
+    "theme": "Privacidade infantil e exposição de crianças nas redes sociais",
+    "excerpt": "A prática de pais compartilharem rotinas de filhos na internet tornou-se comum como forma de registrar memórias afetivas. Entretanto, a superexposição infantil sem discernimento transforma a intimidade de crianças em mercadoria digital, expondo-as a riscos de segurança e à violação precoce de sua privacidade.",
+    "prompt": "Em relação à eficácia da problematização, qual afirmação descreve corretamente a construção do segundo período?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Desqualifica todo vínculo afetivo familiar ao afirmar que registrar memórias é sempre ilegal."
+      ,
+        "wrongExplanation": "O texto não chama o registro afetivo de ilegal; ele critica especificamente a 'superexposição infantil sem discernimento'."
+      },
+      {
+        "id": "b",
+        "text": "Abandona o tema da privacidade infantil para discutir apenas os lucros das empresas de telefonia."
+      ,
+        "wrongExplanation": "O foco permanece diretamente sobre a privacidade, a segurança e a exposição da intimidade das crianças."
+      },
+      {
+        "id": "c",
+        "text": "Contrasta a intenção cotidiana aparentemente inofensiva com a gravidade ética e protetiva da exposição infantil."
+      },
+      {
+        "id": "d",
+        "text": "Evita tomar posição ao afirmar que os riscos de segurança digital são apenas hipóteses sem importância."
+      ,
+        "wrongExplanation": "O trecho afirma categoricamente que a superexposição expõe crianças a riscos de segurança e violação de privacidade."
+      },
+      {
+        "id": "e",
+        "text": "Limita a discussão a regras escolares sobre proibição de celulares durante as aulas."
+      ,
+        "wrongExplanation": "O problema tratado é a exposição familiar da imagem de crianças na internet, sem referência a normas escolares."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctExplanation": "Problematizar um comportamento naturalizado exige mostrar o risco por trás do hábito comum: de um gesto visto como inofensivo ('registrar memórias'), passa-se à denúncia da mercantilização e vulnerabilidade infantil.",
+    "didacticTip": "Em temas sobre hábitos cotidianos naturalizados, comece reconhecendo sua motivação comum e depois exponha suas consequências críticas.",
+    "practicalExample": "Publicar momentos familiares nas redes sociais parece um hábito inofensivo de convivência. Contudo, a exposição excessiva de menores compromete sua privacidade futura e amplia riscos virtuais."
+  },
+  {
+    "id": "introducao-problematizacao-14",
+    "topicId": "introducao-problematizacao",
+    "difficulty": "dificil",
+    "theme": "Desigualdade no acesso ao esporte como instrumento social",
+    "excerpt": "Reconhecido internacionalmente por revelar grandes atletas, o Brasil convive com um paradoxo estrutural no campo esportivo. ______",
+    "prompt": "Qual período finaliza essa introdução consolidando a problematização do tema proposto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Por isso, todas as escolas públicas e privadas já possuem quadras cobertas e programas esportivos completos."
+      ,
+        "wrongExplanation": "Essa frase contradiz a ideia de 'paradoxo estrutural' anunciada no primeiro período e nega a desigualdade de acesso."
+      },
+      {
+        "id": "b",
+        "text": "Dessa maneira, o futebol masculino conquista títulos relevantes em torneios internacionais desde o século passado."
+      ,
+        "wrongExplanation": "Citar títulos do futebol masculino apenas repete o prestígio esportivo, sem apresentar o outro lado do paradoxo."
+      },
+      {
+        "id": "c",
+        "text": "Nesse contexto, assistir a competições pela televisão tornou-se um passatempo popular nos fins de semana."
+      ,
+        "wrongExplanation": "Falar sobre audiência televisiva não problematiza o esporte como direito nem dialoga com a desigualdade de acesso."
+      },
+      {
+        "id": "d",
+        "text": "Enquanto o país celebra conquistas de elite, a carência de espaços públicos e de incentivo escolar priva milhões de jovens do esporte como direito social."
+      },
+      {
+        "id": "e",
+        "text": "Logo, os atletas profissionais treinam diariamente durante muitas horas para melhorar seu desempenho físico."
+      ,
+        "wrongExplanation": "Essa observação descritiva sobre a rotina de atletas ignora a contradição social anunciada pelo termo 'paradoxo'."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctExplanation": "Quando o primeiro período anuncia um 'paradoxo estrutural', o segundo precisa explicitar os dois polos em conflito: o brilho do esporte de alto rendimento frente à falta de acesso básico para a juventude.",
+    "didacticTip": "Se você prometer um 'paradoxo', 'impasse' ou 'contradição' na primeira frase, certifique-se de apresentar os dois lados opostos na segunda.",
+    "practicalExample": "O Brasil projeta-se mundialmente como potência esportiva, mas vive um nítido paradoxo: faltam quadras públicas e políticas escolares contínuas que democratizem o esporte nas periferias."
+  },
+  {
+    "id": "introducao-problematizacao-15",
+    "topicId": "introducao-problematizacao",
+    "difficulty": "dificil",
+    "theme": "Impactos da poluição sonora nos centros urbanos",
+    "excerpt": "Frequentemente tratada como incômodo secundário diante de outras questões ambientais, a poluição sonora nos centros urbanos brasileiros atinge níveis prejudiciais à saúde física e mental da população. A naturalização do ruído excessivo e a fiscalização insuficiente perpetuam distúrbios do sono, estresse crônico e perda auditiva, sobretudo em áreas de maior vulnerabilidade urbana.",
+    "prompt": "Por que a primeira frase desempenha papel estratégico na problematização de um tema pouco visibilizado?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque afirma que a poluição sonora é irrelevante e não merece atenção da sociedade."
+      ,
+        "wrongExplanation": "O trecho critica exatamente o fato de o problema ser tratado como secundário, demonstrando seus danos reais à saúde."
+      },
+      {
+        "id": "b",
+        "text": "Porque compara decibéis de diferentes regiões industriais usando tabelas estatísticas complexas."
+      ,
+        "wrongExplanation": "Não há tabelas, números de decibéis nem comparações industriais no parágrafo."
+      },
+      {
+        "id": "c",
+        "text": "Porque isenta a fiscalização e atribui o barulho urbano exclusivamente ao clima das cidades."
+      ,
+        "wrongExplanation": "O segundo período responsabiliza explicitamente a naturalização do ruído e a fiscalização insuficiente."
+      },
+      {
+        "id": "d",
+        "text": "Porque restringe a poluição sonora apenas a casas de shows noturnas, ignorando a saúde mental."
+      ,
+        "wrongExplanation": "O parágrafo fala de centros urbanos em geral e destaca claramente prejuízos à saúde física e mental."
+      },
+      {
+        "id": "e",
+        "text": "Porque combate a invisibilidade do problema ao contrapor sua subestimação cotidiana aos graves danos reais à saúde."
+      }
+    ],
+    "correctOptionId": "e",
+    "correctExplanation": "Em temas frequentemente negligenciados pelo senso comum, destacar logo na abertura essa subestimação ('tratada como incômodo secundário') e provar sua gravidade médica e social cria uma problematização madura.",
+    "didacticTip": "Quando o tema parecer 'menor' para o senso comum, use a introdução para desconstruir essa banalização e provar sua gravidade.",
+    "practicalExample": "Embora muitas vezes reduzida a um mero desconforto passageiro, a poluição sonora nas grandes cidades compromete a saúde cardiovascular e o descanso dos trabalhadores, exigindo debate sério."
+  }
+]
